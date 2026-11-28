@@ -1,19 +1,19 @@
 {
- "atualizado": "2026-11-28 15:26",
+ "atualizado": "2026-11-28 21:53",
  "dia": "2026-11-28",
- "corte": "15:26",
+ "corte": "21:53",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 15:26, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 21:53, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [],
  "momentum": [
   {
-   "area": "Presidência",
-   "hoje": 14,
-   "mediana": 12.5,
-   "limiar": 21.4,
-   "excesso": 1.5,
-   "variacao_pct": 12,
+   "area": "Assuntos Parlamentares",
+   "hoje": 8,
+   "mediana": 6.0,
+   "limiar": 17.9,
+   "excesso": 2.0,
+   "variacao_pct": 33,
    "dias_base": 28,
    "tempestade": false
   }
