@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-29 03:24",
+ "gerado": "2026-11-29 15:52",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -820,12 +820,6 @@
    "pct": 80,
    "lado": "negativas"
   },
-  "2026-11-28|Justiça": {
-   "texto": "No dia 28 de novembro de 2026, registaram-se múltiplos acontecimentos na área da Justiça. O Ministério Público voltou a solicitar a condenação de um cuidador responsável pela ocultação de uma vítima no pinhal de Ofir, enquanto a oposição acusou o Ministro da Justiça de alegada omissão na entrega de relatórios relativos a elevadores. Adicionalmente, verificou-se uma condenação do Banco de Portugal ao pagamento de 1,8 milhões de euros a uma empresa devido a falhas de supervisão, reiterada em múltiplas notícias do Jornal de Negócios e Jornal Económico. Paralelamente, a imprensa noticiou a rejeição por um tribunal internacional de um pedido argentino para impedir a perfuração petrolífera nas Malvinas, e a discussão entre a Ucrânia e o Conselho da Europa sobre a criação de um tribunal especial para julgar crimes cometidos pela Rússia.",
-   "n": 16,
-   "pct": 81,
-   "lado": "negativas"
-  },
   "2026-11-23|Negócios Estrangeiros|+": {
    "texto": "No domínio dos Negócios Estrangeiros, registaram-se três tipos de acontecimentos distintos. A União Europeia formalizou um acordo de pesca com a Mauritânia, reforçando a cooperação bilateral. Paralelamente, o IRS para emigrantes reformados que regressem a Portugal foi reduzido ou isento, através do alargamento do \"Programa Regressar\", abrangendo agora pensionistas. Por fim, a NATO promoveu uma reunião de ministros em Berlim, evidenciando a coordenação transatlântica. O tema dominante é, portanto, a cooperação internacional em matéria de migrações e segurança.",
    "n": 16,
@@ -838,10 +832,28 @@
    "pct": 50,
    "lado": "positivas"
   },
+  "2026-11-28|Justiça": {
+   "texto": "No dia 28 de novembro de 2026, a área da Justiça registou múltiplos acontecimentos, predominantemente de natureza investigativa e judicial. Destacam-se a contradição entre o Presidente da Carris e o Ministro das Finanças relativamente ao envio de relatórios ao Ministério Público, a reabertura de processos contra um cuidador que enterrou uma vítima no pinhal de Ofir, e a condenação do Banco de Portugal ao pagamento de 1,8 milhões de euros por falhas de supervisão. Adicionalmente, verificaram-se processos criminais de elevada gravidade, como a acusação de um indivíduo por venda de produtos tóxicos em fóruns sobre suicídio, e a condenação da multinacional Tetra Pak pelo Tribunal Supremo da China a uma indemnização recorde.",
+   "n": 17,
+   "pct": 82,
+   "lado": "negativas"
+  },
   "2026-11-28|Presidência|+": {
-   "texto": "No dia 28 de novembro de 2026, a Polícia Marítima portuguesa efetuou o resgate de 111 migrantes ao largo da Grécia, num acontecimento que se repete com o resgate de mais 29 indivíduos na ilha de Gavdos. Estes resgates, assim como operações similares noticiadas por outros meios, refletem a atividade contínua de salvamento marítimo de migrantes, com um total superior a mil pessoas resgatadas na região durante o fim de semana. A cobertura mediática deste dia, excecionalmente focada em ações de salvamento, evidencia um tema dominante de cooperação e assistência humanitária no Mediterrâneo. Adicionalmente, foi noticiado um acordo de reforço de segurança e cooperação migratória entre o México e a Guatemala, embora este facto não esteja diretamente relacionado com as operações em território grego.",
+   "texto": "No dia 28 de novembro de 2026, a Polícia Marítima portuguesa efetuou o resgate de 111 migrantes ao largo da ilha de Gavdos, na Grécia, num acontecimento que se destaca pela sua magnitude face a outras operações de menor escala realizadas nas mesmas águas. Adicionalmente, a mesma força realizou o resgate de 29 migrantes na sexta-feira, demonstrando uma atividade contínua de salvaguarda de vidas humanas no mar. O tema dominante é a ação de resgate de migrantes em águas gregas, com a Polícia Marítima portuguesa a ser o agente central nestas operações. Não foram reportados acordos ou reconhecimentos específicos relacionados com a área governativa da Presidência neste conjunto de notícias.",
+   "n": 11,
+   "pct": 55,
+   "lado": "positivas"
+  },
+  "2026-11-29|Cultura, Juventude e Desporto|+": {
+   "texto": "No domínio da cultura e do cinema, regista-se a estreia em salas portuguesas do filme \"Aqui\", de Tiago Guedes, prevista para 7 de janeiro, com múltiplas referências em diversos órgãos de comunicação social. No âmbito do património natural e da educação ambiental, crianças e jovens participaram em ações de reflorestação na Mata Nacional dos Sete Montes. A Bienal de arte organizada nas Terras de Trás-os-Montes mobilizou 160 artistas e 14 exposições, evidenciando um esforço de dinamização cultural regional. Adicionalmente, foi inaugurado um estúdio e laboratório criativo no Gerês, com o objetivo de articular arte e gastronomia, representando uma iniciativa de fomento cultural e territorial. O tema dominante é a promoção da cultura, do património e da educação ambiental.",
    "n": 10,
-   "pct": 52,
+   "pct": 62,
+   "lado": "positivas"
+  },
+  "2026-11-29|Educação, Ciência e Inovação|+": {
+   "texto": "No âmbito da educação ambiental, foi promovida a participação de crianças e jovens na plantação de árvores na Mata Nacional dos Sete Montes. No setor da educação não formal, foi desenvolvido um jogo de tabuleiro com o objetivo de combinar o divertimento com a aprendizagem, visando o reforço pedagógico. No âmbito da ação social, a Misericórdia da Ribeira Grande concretizou um investimento de 226 mil euros para a modernização dos seus ATL, melhorando as condições de apoio à frequência escolar. O tema dominante é a educação e a formação, abrangendo iniciativas de ensino, investigação científica e apoio social.",
+   "n": 6,
+   "pct": 55,
    "lado": "positivas"
   }
  }
