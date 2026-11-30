@@ -1,59 +1,59 @@
 {
- "atualizado": "2026-11-30 14:59",
+ "atualizado": "2026-11-30 19:01",
  "dia": "2026-11-30",
- "corte": "14:59",
+ "corte": "19:01",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 14:59, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 19:01, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [],
  "momentum": [
   {
    "area": "Trabalho, Solidariedade e Segurança Social",
-   "hoje": 66,
-   "mediana": 49.0,
-   "limiar": 105.3,
-   "excesso": 17.0,
-   "variacao_pct": 35,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Educação, Ciência e Inovação",
-   "hoje": 47,
-   "mediana": 38.5,
-   "limiar": 80.0,
-   "excesso": 8.5,
-   "variacao_pct": 22,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Reforma do Estado",
-   "hoje": 23,
-   "mediana": 14.5,
-   "limiar": 26.4,
-   "excesso": 8.5,
-   "variacao_pct": 59,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Administração Interna",
-   "hoje": 35,
-   "mediana": 31.0,
-   "limiar": 57.7,
-   "excesso": 4.0,
-   "variacao_pct": 13,
+   "hoje": 91,
+   "mediana": 60.0,
+   "limiar": 147.5,
+   "excesso": 31.0,
+   "variacao_pct": 52,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Justiça",
-   "hoje": 45,
-   "mediana": 41.5,
-   "limiar": 80.0,
-   "excesso": 3.5,
-   "variacao_pct": 8,
+   "hoje": 87,
+   "mediana": 60.0,
+   "limiar": 116.3,
+   "excesso": 27.0,
+   "variacao_pct": 45,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Educação, Ciência e Inovação",
+   "hoje": 71,
+   "mediana": 54.5,
+   "limiar": 122.7,
+   "excesso": 16.5,
+   "variacao_pct": 30,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Administração Interna",
+   "hoje": 57,
+   "mediana": 45.0,
+   "limiar": 85.0,
+   "excesso": 12.0,
+   "variacao_pct": 27,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Reforma do Estado",
+   "hoje": 27,
+   "mediana": 19.5,
+   "limiar": 34.3,
+   "excesso": 7.5,
+   "variacao_pct": 38,
    "dias_base": 28,
    "tempestade": false
   }
