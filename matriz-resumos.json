@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-30 03:37",
+ "gerado": "2026-11-30 10:10",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -820,12 +820,6 @@
    "pct": 50,
    "lado": "positivas"
   },
-  "2026-11-28|Justiça": {
-   "texto": "No dia 28 de novembro de 2026, a área da Justiça registou múltiplos acontecimentos, predominantemente de natureza investigativa e judicial. Destacam-se a contradição entre o Presidente da Carris e o Ministro das Finanças relativamente ao envio de relatórios ao Ministério Público, a reabertura de processos contra um cuidador que enterrou uma vítima no pinhal de Ofir, e a condenação do Banco de Portugal ao pagamento de 1,8 milhões de euros por falhas de supervisão. Adicionalmente, verificaram-se processos criminais de elevada gravidade, como a acusação de um indivíduo por venda de produtos tóxicos em fóruns sobre suicídio, e a condenação da multinacional Tetra Pak pelo Tribunal Supremo da China a uma indemnização recorde.",
-   "n": 17,
-   "pct": 82,
-   "lado": "negativas"
-  },
   "2026-11-28|Presidência|+": {
    "texto": "No dia 28 de novembro de 2026, a Polícia Marítima portuguesa efetuou o resgate de 111 migrantes ao largo da ilha de Gavdos, na Grécia, num acontecimento que se destaca pela sua magnitude face a outras operações de menor escala realizadas nas mesmas águas. Adicionalmente, a mesma força realizou o resgate de 29 migrantes na sexta-feira, demonstrando uma atividade contínua de salvaguarda de vidas humanas no mar. O tema dominante é a ação de resgate de migrantes em águas gregas, com a Polícia Marítima portuguesa a ser o agente central nestas operações. Não foram reportados acordos ou reconhecimentos específicos relacionados com a área governativa da Presidência neste conjunto de notícias.",
    "n": 11,
@@ -855,6 +849,18 @@
    "n": 15,
    "pct": 58,
    "lado": "positivas"
+  },
+  "2026-11-28|Justiça": {
+   "texto": "No dia 28 de novembro de 2026, a área da Justiça registou múltiplos acontecimentos, predominantemente de natureza investigativa e judicial. Destacam-se a contradição entre o Presidente da Carris e o Ministro das Finanças relativamente ao envio de relatórios ao Ministério Público, a reiteração de pedidos de condenação por parte do Ministério Público no caso do cuidador que enterrou uma vítima no pinhal de Ofir e a rejeição por um tribunal internacional da tentativa argentina de impedir a exploração petrolífera nas Malvinas. Adicionalmente, verificaram-se condenações do Banco de Portugal ao pagamento de 1,8 milhões de euros a empresas devido a falhas de supervisão, e processos judiciais envolvendo casos de crimes económicos e ambientais, incluindo a condenação da multinacional sueca Tetra Pak na China.",
+   "n": 17,
+   "pct": 83,
+   "lado": "negativas"
+  },
+  "2026-11-30|Administração Interna": {
+   "texto": "No dia 2026-11-30, a GNR emitiu diversos alertas sobre burlas na compra online de pellets para aquecimento, divulgados por diversos órgãos de comunicação social. Os avisos referem esquemas que oferecem preços atrativos, que resultam em encomendas não entregues ou em situações de pressão para pagamento. O tema dominante é a fraude digital e a proteção dos consumidores face a práticas ilícitas no comércio eletrónico. Não foram reportados, nos títulos analisados, outros acontecimentos concretos na área da Administração Interna para além destas burlas.",
+   "n": 7,
+   "pct": 78,
+   "lado": "negativas"
   }
  }
 }
