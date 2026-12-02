@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02 12:15",
+ "gerado": "2026-12-02 16:36",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -862,17 +862,17 @@
    "pct": 84,
    "lado": "negativas"
   },
-  "2026-12-02|Justiça": {
-   "texto": "No dia 2 de dezembro de 2026, verificou-se uma greve de 24 horas da Função Pública em Portugal, com impacto em escolas, unidades de saúde e tribunais, conforme noticiado por diversos órgãos de comunicação social. Adicionalmente, registou-se uma condenação judicial em Itália contra a Netflix, motivada por uma piada num filme com Ryan Reynolds que envolvia a escultura \"David\" de Miguel Ângelo. Paralelamente, foram reportados constrangimentos em diversos serviços públicos devido a obras paradas por falta de verbas, nomeadamente em centros educativos. O tema dominante foi, assim, a greve da Função Pública e as suas consequências nos serviços essenciais, complementado por um incidente legal envolvendo um militar americano.",
-   "n": 14,
-   "pct": 83,
-   "lado": "negativas"
-  },
   "2026-12-01|Agricultura e Mar|+": {
    "texto": "Luís Montenegro foi designado para presidir a um debate da Organização das Nações Unidas (ONU) dedicado à segurança alimentar, com o objetivo de promover a cooperação internacional face aos desafios da produção e acesso a alimentos. Este evento, noticiado por diversos meios de comunicação social, constitui uma iniciativa diplomática portuguesa no âmbito da política agrícola e alimentar a nível global. O tema dominante é a segurança alimentar, enquadrado no reforço da resiliência das cadeias de abastecimento e na resposta a crises alimentares.",
    "n": 4,
    "pct": 50,
    "lado": "positivas"
+  },
+  "2026-12-02|Justiça": {
+   "texto": "No dia 2 de dezembro de 2026, verificou-se uma greve de 24 horas da Função Pública, que afetou a prestação de serviços essenciais, nomeadamente escolas, unidades de saúde e tribunais, em todo o território nacional. Paralelamente, registou-se um caso de violação de medidas de coação, com a aplicação de prisão preventiva a um suspeito de violência doméstica. Adicionalmente, o Tribunal italiano condenou a Netflix por piadas sobre a obra de Miguel Ângelo, aplicando multas por violação de direitos de imagem. Por fim, um tribunal indiano ordenou a remoção de uma árvore plantada em 1877 para combater a desertificação, motivando um litígio relativo à proteção ambiental.",
+   "n": 18,
+   "pct": 80,
+   "lado": "negativas"
   }
  }
 }
