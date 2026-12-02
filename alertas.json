@@ -1,82 +1,61 @@
 {
- "atualizado": "2026-12-02 11:55",
+ "atualizado": "2026-12-02 16:00",
  "dia": "2026-12-02",
- "corte": "11:55",
+ "corte": "16:00",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 11:55, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 16:00, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [
-  {
-   "area": "Negócios Estrangeiros",
-   "hoje": 29,
-   "mediana": 14.5,
-   "limiar": 26.4,
-   "excesso": 14.5,
-   "variacao_pct": 100,
-   "dias_base": 28,
-   "tempestade": true
-  },
-  {
-   "area": "Primeiro-Ministro",
-   "hoje": 20,
-   "mediana": 6.0,
-   "limiar": 14.0,
-   "excesso": 14.0,
-   "variacao_pct": 233,
-   "dias_base": 28,
-   "tempestade": true
-  }
- ],
+ "tempestades": [],
  "momentum": [
   {
-   "area": "Infraestruturas e Habitação",
+   "area": "Cultura, Juventude e Desporto",
+   "hoje": 68,
+   "mediana": 40.0,
+   "limiar": 69.7,
+   "excesso": 28.0,
+   "variacao_pct": 70,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Trabalho, Solidariedade e Segurança Social",
+   "hoje": 77,
+   "mediana": 52.5,
+   "limiar": 120.7,
+   "excesso": 24.5,
+   "variacao_pct": 47,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Defesa Nacional",
+   "hoje": 73,
+   "mediana": 54.5,
+   "limiar": 99.0,
+   "excesso": 18.5,
+   "variacao_pct": 34,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Finanças",
    "hoje": 53,
    "mediana": 34.5,
-   "limiar": 79.0,
+   "limiar": 86.4,
    "excesso": 18.5,
    "variacao_pct": 54,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Finanças",
-   "hoje": 39,
-   "mediana": 22.0,
-   "limiar": 54.6,
-   "excesso": 17.0,
-   "variacao_pct": 77,
+   "area": "Primeiro-Ministro",
+   "hoje": 30,
+   "mediana": 12.0,
+   "limiar": 31.3,
+   "excesso": 18.0,
+   "variacao_pct": 150,
    "dias_base": 28,
    "tempestade": false
-  },
-  {
-   "area": "Trabalho, Solidariedade e Segurança Social",
-   "hoje": 48,
-   "mediana": 31.5,
-   "limiar": 81.9,
-   "excesso": 16.5,
-   "variacao_pct": 52,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Defesa Nacional",
-   "hoje": 49,
-   "mediana": 33.0,
-   "limiar": 62.7,
-   "excesso": 16.0,
-   "variacao_pct": 48,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Negócios Estrangeiros",
-   "hoje": 29,
-   "mediana": 14.5,
-   "limiar": 26.4,
-   "excesso": 14.5,
-   "variacao_pct": 100,
-   "dias_base": 28,
-   "tempestade": true
   }
  ],
  "historico": [
@@ -1493,20 +1472,6 @@
    "hoje": 31,
    "mediana": 12.5,
    "limiar": 30.3
-  },
-  {
-   "data": "2026-12-02",
-   "area": "Negócios Estrangeiros",
-   "hoje": 29,
-   "mediana": 14.5,
-   "limiar": 26.4
-  },
-  {
-   "data": "2026-12-02",
-   "area": "Primeiro-Ministro",
-   "hoje": 20,
-   "mediana": 6.0,
-   "limiar": 14.0
   }
  ]
 }
