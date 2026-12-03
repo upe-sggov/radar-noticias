@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-02 17:40",
+ "gerado": "2026-12-03 07:21",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -796,12 +796,6 @@
    "pct": 50,
    "lado": "positivas"
   },
-  "2026-11-25|Justiça": {
-   "texto": "No dia 25 de novembro de 2026, registaram-se múltiplos acontecimentos judiciais de natureza diversa. Destacam-se a detenção de um fugitivo procurado por agressão sexual em Ourense, a aplicação de prisão preventiva a um suspeito do desaparecimento de um menor em Vendas Novas, e a condenação de quatro ex-funcionárias de uma creche em Rabo de Peixe por maus-tratos, com penas de prisão efetivas confirmadas pelo Supremo. Adicionalmente, verificaram-se detenções de reclusos com droga na prisão da Guarda, condenações de futebolistas e norte-americanos por crimes de trânsito e violência doméstica, e a declaração de insolvência do canal Conta Lá. Um tema dominante é a aplicação de penas de prisão, tanto preventivas como efetivas, e a confirmação de sentenças judiciais.",
-   "n": 40,
-   "pct": 80,
-   "lado": "negativas"
-  },
   "2026-11-26|Presidência|+": {
    "texto": "1. A justiça anulou centenas de ordens de expulsão de imigrantes emitidas pela Agência para a Integração, Migrações e Asilo (AIMA), permitindo a permanência de um número significativo de pessoas em território nacional.\n\n2. A futura gigafábrica de inteligência artificial recebeu autorização para ligação à rede elétrica, um passo fundamental para o arranque das operações e produção de energia limpa.\n\n3. A Associação Renovar a Mouraria promoveu aulas de português exclusivas para mulheres migrantes, visando a integração linguística e cultural.\n\n4. A AIMA respondeu a quase 300 mil e-mails em três meses e anunciou a construção de um novo centro de contacto para melhorar a prestação de serviços aos cidadãos.\n\nTema dominante: Ações de proteção de imigrantes, integração social e melhoria da prestação de serviços públicos.",
    "n": 7,
@@ -868,10 +862,16 @@
    "pct": 50,
    "lado": "positivas"
   },
-  "2026-12-02|Justiça": {
-   "texto": "No dia 2 de dezembro de 2026, registaram-se múltiplos acontecimentos relacionados com a área da justiça e da administração pública. Quatro dos cinco indivíduos detidos na Figueira da Foz por tráfico de droga ficaram sujeitos a prisão preventiva, enquanto um suspeito de violência doméstica que violou medidas de coação também foi colocado sob custódia. Adicionalmente, a greve da função pública, com impacto previsto em escolas, unidades de saúde e tribunais, gerou constrangimentos no funcionamento destes serviços. Um tema dominante, transversal a algumas notícias, foi a paralisação de serviços essenciais devido à greve.",
-   "n": 20,
-   "pct": 81,
+  "2026-11-25|Justiça": {
+   "texto": "No dia 25 de novembro de 2026, registaram-se múltiplos acontecimentos na área da justiça, com destaque para detenções e condenações. Um fugitivo procurado por agressão sexual foi detido em Ourense, enquanto um suspeito do desaparecimento de um menor em Vendas Novas ficou em prisão preventiva. Adicionalmente, dois engenheiros foram condenados a oito anos de prisão por um incêndio num centro de formação no Brasil, resultando na morte de dez adolescentes. Paralelamente, houve detenções de reclusos com droga, condenações de condutores perigosos e confirmação de penas de prisão por violência doméstica, incluindo a validação de testemunhos de \"ouvir dizer\" em alguns casos. Um tema dominante foi a persistência de divergências contabilísticas e irregularidades financeiras, evidenciadas em processos relacionados com o Estado moçambicano e a gestão de fundos públicos.",
+   "n": 40,
+   "pct": 78,
+   "lado": "negativas"
+  },
+  "2026-12-03|Defesa Nacional": {
+   "texto": "No dia 2026-12-03, a cobertura noticiosa da Defesa Nacional centrou-se na escalada do conflito na Ucrânia, com particular destaque para a agressividade dos ataques russos. O Ministro dos Negócios Estrangeiros, Paulo Rangel, manifestou \"grande preocupação\" face ao aumento do número e da violência destes ataques, referindo um agravamento da situação no terreno. Adicionalmente, foram noticiados dados que indicam que a Rússia afirma ter abatido 918 drones ucranianos, evidenciando a intensificação da guerra aérea. O tema dominante da cobertura foi, assim, a crescente dimensão e violência do conflito, com implicações para a segurança regional e internacional.",
+   "n": 7,
+   "pct": 88,
    "lado": "negativas"
   }
  }
