@@ -1,59 +1,59 @@
 {
- "atualizado": "2026-12-02 17:22",
- "dia": "2026-12-02",
- "corte": "17:22",
+ "atualizado": "2026-12-03 07:00",
+ "dia": "2026-12-03",
+ "corte": "07:00",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 17:22, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 07:00, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [],
  "momentum": [
   {
-   "area": "Trabalho, Solidariedade e Segurança Social",
-   "hoje": 87,
-   "mediana": 55.5,
-   "limiar": 145.9,
-   "excesso": 31.5,
-   "variacao_pct": 57,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Cultura, Juventude e Desporto",
-   "hoje": 73,
-   "mediana": 46.5,
-   "limiar": 83.6,
-   "excesso": 26.5,
-   "variacao_pct": 57,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Administração Interna",
-   "hoje": 58,
-   "mediana": 39.5,
-   "limiar": 79.5,
-   "excesso": 18.5,
-   "variacao_pct": 47,
+   "area": "Defesa Nacional",
+   "hoje": 12,
+   "mediana": 6.0,
+   "limiar": 14.9,
+   "excesso": 6.0,
+   "variacao_pct": 100,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Finanças",
-   "hoje": 56,
-   "mediana": 37.5,
-   "limiar": 99.8,
-   "excesso": 18.5,
-   "variacao_pct": 49,
+   "hoje": 9,
+   "mediana": 5.0,
+   "limiar": 13.9,
+   "excesso": 4.0,
+   "variacao_pct": 80,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Defesa Nacional",
-   "hoje": 80,
-   "mediana": 62.0,
-   "limiar": 115.4,
-   "excesso": 18.0,
-   "variacao_pct": 29,
+   "area": "Reforma do Estado",
+   "hoje": 6,
+   "mediana": 2.0,
+   "limiar": 10.0,
+   "excesso": 4.0,
+   "variacao_pct": 200,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Justiça",
+   "hoje": 8,
+   "mediana": 6.0,
+   "limiar": 14.9,
+   "excesso": 2.0,
+   "variacao_pct": 33,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Primeiro-Ministro",
+   "hoje": 3,
+   "mediana": 2.0,
+   "limiar": 10.0,
+   "excesso": 1.0,
+   "variacao_pct": 50,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1472,6 +1472,13 @@
    "hoje": 31,
    "mediana": 12.5,
    "limiar": 30.3
+  },
+  {
+   "data": "2026-12-02",
+   "area": "Assuntos Parlamentares",
+   "hoje": 20,
+   "mediana": 6.0,
+   "limiar": 14.9
   }
  ]
 }
