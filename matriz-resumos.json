@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-05 23:02",
+ "gerado": "2026-12-06 03:24",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -838,23 +838,11 @@
    "pct": 78,
    "lado": "negativas"
   },
-  "2026-11-28|Justiça": {
-   "texto": "No dia 28 de novembro de 2026, a área da Justiça registou múltiplos acontecimentos, predominantemente de natureza investigativa e judicial. Destacam-se a contradição entre o Presidente da Carris e o Ministro das Finanças relativamente ao envio de relatórios ao Ministério Público, a reabertura de processos contra um cuidador que enterrou uma vítima no pinhal de Ofir, e a condenação do Banco de Portugal ao pagamento de 1,8 milhões de euros por falhas de supervisão. Adicionalmente, verificaram-se processos criminais de elevada gravidade, como a acusação de um indivíduo por venda de produtos tóxicos em fóruns sobre suicídio, e a condenação da multinacional Tetra Pak pelo Tribunal Supremo da China a uma indemnização recorde.",
-   "n": 17,
-   "pct": 83,
-   "lado": "negativas"
-  },
   "2026-12-01|Defesa Nacional": {
    "texto": "No dia 1 de dezembro de 2026, a cobertura noticiosa focou-se predominantemente em ataques russos contra a Ucrânia, resultando em vítimas mortais e feridos em várias cidades, incluindo Kiev. Estes ataques, que incluíram alvos residenciais e infraestruturas civis, foram acompanhados por declarações de condenação por parte de Portugal e da NATO, enfatizando a necessidade de unidade e dissuasão. Adicionalmente, a análise dos orçamentos militares revelou um aumento significativo das despesas russas, com previsões que indicam um reforço das capacidades militares, incluindo a potencial utilização de armas nucleares no espaço.",
    "n": 49,
    "pct": 84,
    "lado": "negativas"
-  },
-  "2026-11-28|Presidência|+": {
-   "texto": "No dia 28 de novembro de 2026, a Polícia Marítima portuguesa efetuou o resgate de 111 migrantes ao largo da ilha de Gavdos, na Grécia, e de mais 29 migrantes na mesma zona geográfica, resultando num total de 140 pessoas socorridas em operações distintas. Estas ações inserem-se num contexto europeu de resgate de migrantes no Mediterrâneo, com a Grécia a registar um elevado número de intervenções nesse dia. O evento dominante é a atividade de resgate marítimo de migrantes, com a Polícia Marítima a desempenhar um papel central nas operações. Adicionalmente, foi noticiado um acordo de reforço de segurança e cooperação migratória entre o México e a Guatemala, embora este facto não esteja diretamente relacionado com os acontecimentos ocorridos em território grego.",
-   "n": 11,
-   "pct": 55,
-   "lado": "positivas"
   },
   "2026-11-29|Cultura, Juventude e Desporto|+": {
    "texto": "O dia foi marcado por múltiplos acontecimentos na área da Cultura, Juventude e Desporto. O filme \"Aqui\", de Tiago Guedes, alcançou o reconhecimento de melhor filme no Festival Internacional de Cinema da Índia, com a sua estreia comercial em Portugal prevista para 7 de janeiro. Paralelamente, Slow J será o primeiro artista português a solo a atuar no Passeio Marítimo de Algés, e a FPF assumiu a presidência da União das Federações de Futebol de Língua Portuguesa. Adicionalmente, a Bienal de arte nas Terras de Trás-os-Montes apresentou 14 exposições de 160 artistas, e crianças e jovens participaram na plantação de árvores na Mata Nacional dos Sete Montes, evidenciando um tema de envolvimento comunitário e sustentabilidade.",
@@ -862,11 +850,29 @@
    "pct": 57,
    "lado": "positivas"
   },
-  "2026-12-05|Justiça": {
-   "texto": "No dia 5 de dezembro de 2026, registaram-se múltiplos acontecimentos judiciais, com destaque para a centralização de direitos televisivos e a recusa de recursos em processos relacionados com execuções penais, nomeadamente o caso de Nidal Hasan, cuja execução foi confirmada por tribunais norte-americanos. Paralelamente, verificaram-se detenções de suspeitos de crimes diversos, incluindo um roubo e agressão a uma idosa, e a prisão preventiva de um homem por ameaça a uma namorada e a forças de segurança. Adicionalmente, a acusação de um ex-secretário de Estado do Mar por alegado favorecimento de amigos em contratos públicos, e a suspensão de uma hasta pública em Lisboa, evidenciam problemas de gestão e potenciais irregularidades no setor da justiça.",
+  "2026-11-28|Administração Interna": {
+   "texto": "No dia 28 de novembro de 2026, a cobertura mediática da área da Administração Interna foi predominantemente negativa, centrando-se em múltiplos incidentes criminais e de segurança. Destacam-se uma operação da PSP na Quinta do Loureiro relacionada com tráfico de droga, um acidente rodoviário com transmissão em direto envolvendo um streamer e um agente da GNR, e uma agressão prolongada a uma mulher por um fuzileiro. Adicionalmente, registaram-se detenções por tráfico de droga (incluindo um total de mais de 1.700 doses apreendidas), um aumento da pena para um fuzileiro que matou um agente da PSP, e a ocorrência de agressões em escolas e na via pública, resultando em detenções e feridos. O tema dominante é a criminalidade violenta e a segurança pública, com particular relevância para a atividade policial e a resposta a incidentes criminais.",
    "n": 19,
-   "pct": 86,
+   "pct": 76,
    "lado": "negativas"
+  },
+  "2026-11-28|Justiça": {
+   "texto": "No dia 28 de novembro de 2026, a área da Justiça registou múltiplos acontecimentos de natureza diversa. Relativamente à administração pública, o Banco de Portugal foi condenado a pagar 1,8 milhões de euros a uma empresa por falhas de supervisão, um caso que se repetiu em diferentes órgãos de comunicação social. No plano penal, a acusação requereu uma pena de 25 anos de prisão para um indivíduo que comercializava produtos tóxicos em fóruns sobre suicídio. Adicionalmente, um cuidador foi alvo de um novo pedido de condenação por ter enterrado uma vítima no pinhal de Ofir. Por fim, o tema dominante foi a discussão internacional sobre a criação de um tribunal especial para julgar crimes de guerra, nomeadamente em relação à Rússia, com desenvolvimentos reportados pelo Conselho da Europa e pela Ucrânia.",
+   "n": 17,
+   "pct": 81,
+   "lado": "negativas"
+  },
+  "2026-12-05|Justiça": {
+   "texto": "No dia 2026-12-05, a área da Justiça registou múltiplos acontecimentos, destacando-se a suspensão de uma hasta pública em Lisboa devido a questões processuais, e a confirmação da execução de Nidal Hasan nos Estados Unidos, após a rejeição do último recurso pelo Supremo Tribunal. Adicionalmente, verificou-se a acusação de um ex-secretário de Estado do Mar por alegado favorecimento de amigos em contratos públicos de elevado montante, e a detenção de suspeitos de envolvimento num desembarque de lancha em Setúbal, com aplicação de prisão preventiva. Observou-se ainda um aumento de litígios relacionados com o Imposto Municipal sobre Imóveis (IMI) agravado para devolutos, com um tribunal arbitral a ter pendentes 26 processos, e a manutenção de processos judiciais em curso, incluindo ameaças a terceiros e potenciais condenações criminais.",
+   "n": 21,
+   "pct": 88,
+   "lado": "negativas"
+  },
+  "2026-11-28|Presidência|+": {
+   "texto": "No dia 28 de novembro de 2026, a Polícia Marítima portuguesa efetuou o resgate de 111 migrantes ao largo da ilha de Gavdos, na Grécia, e de mais 29 migrantes na mesma zona geográfica, resultando num total de 140 pessoas socorridas em operações distintas. Estas ações inserem-se num contexto europeu de resgate de migrantes no Mediterrâneo, com a Grécia a registar um elevado número de intervenções nesse dia. O evento dominante é a atividade de resgate marítimo de migrantes, com a Polícia Marítima a desempenhar um papel central nas operações. Adicionalmente, foi noticiado um acordo de reforço de segurança e cooperação migratória entre o México e a Guatemala, embora este facto não esteja diretamente relacionado com os acontecimentos ocorridos em território grego.",
+   "n": 11,
+   "pct": 52,
+   "lado": "positivas"
   }
  }
 }
