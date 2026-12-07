@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-07 17:49",
+ "gerado": "2026-12-07 19:32",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -826,12 +826,6 @@
    "pct": 78,
    "lado": "negativas"
   },
-  "2026-12-01|Agricultura e Mar|+": {
-   "texto": "Luís Montenegro foi designado para presidir a um debate da Organização das Nações Unidas (ONU) dedicado à segurança alimentar, com o objetivo de promover a cooperação internacional face aos desafios da produção e acesso a alimentos. Este evento, noticiado por diversos meios de comunicação social, constitui uma iniciativa diplomática portuguesa no âmbito da política agrícola e alimentar a nível global. O tema dominante é a segurança alimentar, enquadrado no reforço da resiliência das cadeias de abastecimento e na resposta a crises alimentares.",
-   "n": 4,
-   "pct": 50,
-   "lado": "positivas"
-  },
   "2026-11-25|Justiça": {
    "texto": "No dia 25 de novembro de 2026, registaram-se múltiplos acontecimentos na área da justiça, com destaque para detenções e condenações. Um fugitivo procurado por agressão sexual foi detido em Ourense, enquanto um suspeito do desaparecimento de um menor em Vendas Novas ficou em prisão preventiva. Adicionalmente, dois engenheiros foram condenados a oito anos de prisão por um incêndio num centro de formação no Brasil, resultando na morte de dez adolescentes. Paralelamente, houve detenções de reclusos com droga, condenações de condutores perigosos e confirmação de penas de prisão por violência doméstica, incluindo a validação de testemunhos de \"ouvir dizer\" em alguns casos. Um tema dominante foi a persistência de divergências contabilísticas e irregularidades financeiras, evidenciadas em processos relacionados com o Estado moçambicano e a gestão de fundos públicos.",
    "n": 40,
@@ -887,21 +881,27 @@
    "lado": "positivas"
   },
   "2026-12-07|Justiça": {
-   "texto": "No dia 2026-12-07, a área da Justiça registou múltiplos acontecimentos de natureza diversa. Destacaram-se a prisão preventiva de suspeitos de tráfico de droga em Ponta Delgada e a anulação da avaliação fiscal da barragem de Miranda do Douro. Adicionalmente, ocorreram casos de fuga de prisão, nomeadamente um recluso belga que trocou de roupa com a filha de 15 anos para escapar pela porta principal, e a condenação e fuga subsequente de uma mulher belga responsável por homicídio, com a ajuda da filha adolescente. Por fim, registou-se um elevado volume de processos judiciais na AIMA, ultrapassando os 159 mil, e a contestação por parte da Altri de decisões administrativas relativas a projetos industriais na Galiza. O tema dominante foi a instabilidade e os desafios no sistema prisional, bem como a complexidade dos processos administrativos e fiscais.",
-   "n": 29,
-   "pct": 85,
+   "texto": "No dia 2026-12-07, a área da Justiça registou múltiplos acontecimentos, predominantemente de natureza criminal e administrativa. Destacaram-se a prisão preventiva de suspeitos de tráfico de droga em Ponta Delgada, a reagendamento de julgamentos relacionados com a derrocada em Borba e a anulação da avaliação fiscal da barragem de Miranda do Douro. Adicionalmente, registaram-se casos de fuga de prisões, nomeadamente de uma reclusa belga que trocou roupa com a filha de 15 anos, e a condenação de uma mulher a 30 anos de prisão por homicídio, que fugiu da prisão. Observou-se ainda uma elevada atividade processual na AIMA, com mais de 159 mil processos em curso, e contendas legais envolvendo a Altri relativamente a projetos industriais na Galiza.",
+   "n": 33,
+   "pct": 87,
    "lado": "negativas"
   },
-  "2026-12-07|Agricultura e Mar|+": {
-   "texto": "O dia foi marcado por múltiplos desenvolvimentos no setor agrícola e da economia do mar. O Governo reabriu linhas de apoio financeiro, no montante global de 35 milhões de euros, para a instalação de jovens agricultores, simplificando os procedimentos de candidatura. Adicionalmente, foi inaugurado um investimento de 7 milhões de euros numa incubadora em Peniche, destinada a fomentar a economia do mar. Paralelamente, foi reforçado em 105 mil euros o apoio aos agricultores afetados pela doença da língua azul, enquanto projetos de regadio, como os de Reguengos e Alqueva, avançaram com a perspetiva de injetar significativas quantias anuais na economia a partir de 2029.",
-   "n": 10,
-   "pct": 67,
+  "2026-12-07|Cultura, Juventude e Desporto|+": {
+   "texto": "No âmbito da área da Cultura, Juventude e Desporto, registaram-se múltiplos acontecimentos. Destaca-se o aumento de 16,5% no número de espectadores nos cinemas em novembro, bem como a inauguração da Biblioteca Lobo Antunes em Lisboa, com 11 mil obras doadas à Câmara Municipal. Adicionalmente, o Governo reabriu um apoio de 35 milhões de euros para jovens agricultores, simplificando as condições de acesso. Adicionalmente, verificou-se o lançamento de um concurso escolar sobre o Douro, envolvendo 225 jovens em 11 concelhos.",
+   "n": 31,
+   "pct": 50,
    "lado": "positivas"
   },
   "2026-12-07|Ambiente e Energia|+": {
    "texto": "No dia 07 de dezembro de 2026, a União Europeia alcançou duas metas de poluição zero para 2030, enquanto Portugal redefiniu a sua meta de consumo de energias renováveis para 49% até 2030, reforçando simultaneamente as metas de renováveis nos combustíveis e na indústria. Adicionalmente, dez municípios algarvios candidataram-se a mais de 17 milhões de euros para a gestão de resíduos urbanos, demonstrando um foco crescente na gestão sustentável de resíduos. O tema dominante é o avanço das energias renováveis e a redução da poluição, com a União Europeia, o governo português e entidades locais a impulsionarem metas mais ambiciosas.",
    "n": 13,
-   "pct": 57,
+   "pct": 52,
+   "lado": "positivas"
+  },
+  "2026-12-07|Agricultura e Mar|+": {
+   "texto": "O dia foi marcado por um conjunto de medidas de apoio ao setor agrícola e à economia do mar. O Governo reabriu um concurso de 35 milhões de euros para apoiar a instalação de jovens agricultores, simplificando as condições de candidatura. Simultaneamente, foi inaugurado um investimento de 7 milhões de euros numa incubadora para a economia do mar em Peniche, com impacto previsto na criação de emprego e inovação. Adicionalmente, foi reforçado em 105 mil euros o apoio aos agricultores afetados pela língua azul, enquanto se iniciou a construção de um novo regadio em Reguengos, com potencial para gerar até 190 milhões de euros anuais a partir de 2029. O tema dominante foi o reforço do investimento e apoio a jovens e projetos estratégicos para o desenvolvimento sustentável do setor.",
+   "n": 14,
+   "pct": 68,
    "lado": "positivas"
   }
  }
