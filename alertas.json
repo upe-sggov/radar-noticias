@@ -1,12 +1,23 @@
 {
- "atualizado": "2026-12-06 22:46",
- "dia": "2026-12-06",
- "corte": "22:46",
+ "atualizado": "2026-12-07 03:14",
+ "dia": "2026-12-07",
+ "corte": "03:14",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 22:46, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 03:14, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [],
- "momentum": [],
+ "momentum": [
+  {
+   "area": "Agricultura e Mar",
+   "hoje": 1,
+   "mediana": 0.0,
+   "limiar": 8.0,
+   "excesso": 1.0,
+   "variacao_pct": null,
+   "dias_base": 28,
+   "tempestade": false
+  }
+ ],
  "historico": [
   {
    "data": "2026-08-11",
