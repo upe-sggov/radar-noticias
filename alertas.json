@@ -1,70 +1,59 @@
 {
- "atualizado": "2026-12-09 06:34",
+ "atualizado": "2026-12-09 09:31",
  "dia": "2026-12-09",
- "corte": "06:34",
+ "corte": "09:31",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 06:34, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 09:31, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [
-  {
-   "area": "Educação, Ciência e Inovação",
-   "hoje": 17,
-   "mediana": 4.0,
-   "limiar": 12.0,
-   "excesso": 13.0,
-   "variacao_pct": 325,
-   "dias_base": 28,
-   "tempestade": true
-  }
- ],
+ "tempestades": [],
  "momentum": [
   {
    "area": "Educação, Ciência e Inovação",
-   "hoje": 17,
-   "mediana": 4.0,
-   "limiar": 12.0,
-   "excesso": 13.0,
-   "variacao_pct": 325,
-   "dias_base": 28,
-   "tempestade": true
-  },
-  {
-   "area": "Finanças",
-   "hoje": 7,
-   "mediana": 3.0,
-   "limiar": 11.0,
-   "excesso": 4.0,
-   "variacao_pct": 133,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Assuntos Parlamentares",
-   "hoje": 2,
-   "mediana": 0.0,
-   "limiar": 8.0,
-   "excesso": 2.0,
-   "variacao_pct": null,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Ambiente e Energia",
-   "hoje": 5,
-   "mediana": 4.0,
-   "limiar": 12.0,
-   "excesso": 1.0,
-   "variacao_pct": 25,
+   "hoje": 33,
+   "mediana": 15.0,
+   "limiar": 37.2,
+   "excesso": 18.0,
+   "variacao_pct": 120,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Saúde",
-   "hoje": 5,
-   "mediana": 4.0,
-   "limiar": 12.0,
-   "excesso": 1.0,
-   "variacao_pct": 25,
+   "hoje": 20,
+   "mediana": 12.5,
+   "limiar": 28.8,
+   "excesso": 7.5,
+   "variacao_pct": 60,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Finanças",
+   "hoje": 19,
+   "mediana": 12.0,
+   "limiar": 32.8,
+   "excesso": 7.0,
+   "variacao_pct": 58,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Cultura, Juventude e Desporto",
+   "hoje": 19,
+   "mediana": 13.5,
+   "limiar": 29.8,
+   "excesso": 5.5,
+   "variacao_pct": 41,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Justiça",
+   "hoje": 19,
+   "mediana": 14.0,
+   "limiar": 25.9,
+   "excesso": 5.0,
+   "variacao_pct": 36,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1497,13 +1486,6 @@
    "hoje": 36,
    "mediana": 19.0,
    "limiar": 32.3
-  },
-  {
-   "data": "2026-12-09",
-   "area": "Educação, Ciência e Inovação",
-   "hoje": 17,
-   "mediana": 4.0,
-   "limiar": 12.0
   }
  ]
 }
