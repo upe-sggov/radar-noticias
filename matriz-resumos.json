@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-13 21:41",
+ "gerado": "2026-12-14 10:19",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -964,9 +964,21 @@
    "pct": 56,
    "lado": "positivas"
   },
+  "2026-12-13|Infraestruturas e Habitação": {
+   "texto": "No dia 13 de dezembro de 2026, registaram-se múltiplos acontecimentos relacionados com a área da habitação e infraestruturas. Em Lisboa, mantiveram-se protestos pela habitação, com manifestantes a confrontar-se com a polícia e a permanecer em frente à Câmara Municipal, motivados pela recusa de retirada de baias. Adicionalmente, verificou-se um incidente grave em Molede, onde um veículo caiu sobre a Linha do Minho, sendo atingido por um comboio de mercadorias, e um acidente insólito causou ferimentos a um jovem. Paralelamente, ocorreram danos em habitações devido a explosões numa fábrica de explosivos na Sérvia, embora não se confirme a ligação direta com território nacional. No plano da infraestrutura, a burocracia e obras nas linhas ferroviárias atrasaram a certificação de novos comboios da CP.",
+   "n": 21,
+   "pct": 75,
+   "lado": "negativas"
+  },
   "2026-12-13|Administração Interna": {
-   "texto": "No dia 13 de dezembro de 2026, a cobertura noticiosa da área da Administração Interna evidenciou múltiplos acontecimentos, agrupados em dois temas principais. Relativamente à Acampada de Lisboa, a PSP realizou intervenções na Praça do Município, removendo tendas e dispersando manifestantes, conforme noticiado por diversos órgãos de comunicação social. Adicionalmente, verificaram-se casos de violência e infrações disciplinares, nomeadamente a condenação de uma cidadã brasileira por agressão a militares da GNR e a punição de um sargento por não ter denunciado uma situação de utilização indevida de um veículo da GNR. Por fim, registou-se um pedido de arquivamento de processos por parte do autarca de Vizela, no âmbito de um alegado crime.",
-   "n": 14,
+   "texto": "No dia 13 de dezembro de 2026, a Administração Interna registou múltiplos acontecimentos de natureza urbana e de segurança pública. Destacam-se a intervenção da PSP na Praça do Município, em Lisboa, com a remoção de tendas de um acampamento de manifestantes, e a subsequente apreensão de equipamento associado. Adicionalmente, verificaram-se detenções de manifestantes, a condenação de uma agressora a militares da GNR e a ocorrência de detenções por violência na via pública e residência. O tema dominante foi a gestão de protestos e a atuação das forças de segurança.",
+   "n": 20,
+   "pct": 85,
+   "lado": "negativas"
+  },
+  "2026-12-14|Administração Interna": {
+   "texto": "Nos primeiros onze meses de 2026, a Polícia de Segurança Pública (PSP) deteve mais de duas mil pessoas em situação irregular, maioritariamente estrangeiros, no âmbito de operações de fiscalização migratória. Adicionalmente, a PSP efetuou detenções de manifestantes durante acampadas urbanas, nomeadamente em Lisboa, resultando em confrontos e denúncias de uso de força \"ilegal e excessiva\" por parte da Amnistia Internacional. O tema dominante que emerge da cobertura noticiosa é a utilização de força pela PSP no controlo de protestos e na gestão de fluxos migratórios irregulares.",
+   "n": 19,
    "pct": 79,
    "lado": "negativas"
   }
