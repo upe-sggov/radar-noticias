@@ -1,61 +1,82 @@
 {
- "atualizado": "2026-12-14 12:30",
+ "atualizado": "2026-12-14 15:42",
  "dia": "2026-12-14",
- "corte": "12:30",
+ "corte": "15:42",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 12:30, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 15:42, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [],
+ "tempestades": [
+  {
+   "area": "Educação, Ciência e Inovação",
+   "hoje": 99,
+   "mediana": 43.0,
+   "limiar": 87.5,
+   "excesso": 56.0,
+   "variacao_pct": 130,
+   "dias_base": 28,
+   "tempestade": true
+  },
+  {
+   "area": "Assuntos Parlamentares",
+   "hoje": 14,
+   "mediana": 5.0,
+   "limiar": 13.0,
+   "excesso": 9.0,
+   "variacao_pct": 180,
+   "dias_base": 28,
+   "tempestade": true
+  }
+ ],
  "momentum": [
   {
    "area": "Educação, Ciência e Inovação",
-   "hoje": 56,
-   "mediana": 28.0,
-   "limiar": 56.2,
-   "excesso": 28.0,
-   "variacao_pct": 100,
+   "hoje": 99,
+   "mediana": 43.0,
+   "limiar": 87.5,
+   "excesso": 56.0,
+   "variacao_pct": 130,
    "dias_base": 28,
-   "tempestade": false
+   "tempestade": true
   },
   {
    "area": "Administração Interna",
-   "hoje": 32,
-   "mediana": 22.0,
-   "limiar": 48.7,
-   "excesso": 10.0,
-   "variacao_pct": 45,
+   "hoje": 56,
+   "mediana": 34.0,
+   "limiar": 71.1,
+   "excesso": 22.0,
+   "variacao_pct": 65,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Defesa Nacional",
-   "hoje": 42,
-   "mediana": 34.5,
-   "limiar": 65.6,
-   "excesso": 7.5,
-   "variacao_pct": 22,
+   "hoje": 67,
+   "mediana": 51.5,
+   "limiar": 93.0,
+   "excesso": 15.5,
+   "variacao_pct": 30,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Justiça",
-   "hoje": 33,
-   "mediana": 27.0,
-   "limiar": 49.2,
-   "excesso": 6.0,
-   "variacao_pct": 22,
+   "area": "Cultura, Juventude e Desporto",
+   "hoje": 51,
+   "mediana": 41.0,
+   "limiar": 79.5,
+   "excesso": 10.0,
+   "variacao_pct": 24,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Economia e Coesão Territorial",
-   "hoje": 37,
-   "mediana": 31.5,
-   "limiar": 65.6,
-   "excesso": 5.5,
-   "variacao_pct": 17,
+   "area": "Assuntos Parlamentares",
+   "hoje": 14,
+   "mediana": 5.0,
+   "limiar": 13.0,
+   "excesso": 9.0,
+   "variacao_pct": 180,
    "dias_base": 28,
-   "tempestade": false
+   "tempestade": true
   }
  ],
  "historico": [
@@ -1514,6 +1535,20 @@
    "hoje": 22,
    "mediana": 7.5,
    "limiar": 19.4
+  },
+  {
+   "data": "2026-12-14",
+   "area": "Assuntos Parlamentares",
+   "hoje": 14,
+   "mediana": 5.0,
+   "limiar": 13.0
+  },
+  {
+   "data": "2026-12-14",
+   "area": "Educação, Ciência e Inovação",
+   "hoje": 99,
+   "mediana": 43.0,
+   "limiar": 87.5
   }
  ]
 }
