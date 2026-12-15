@@ -1,70 +1,59 @@
 {
- "atualizado": "2026-12-15 16:00",
+ "atualizado": "2026-12-15 19:19",
  "dia": "2026-12-15",
- "corte": "16:00",
+ "corte": "19:19",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 16:00, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 19:19, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [
-  {
-   "area": "Reforma do Estado",
-   "hoje": 29,
-   "mediana": 15.5,
-   "limiar": 28.8,
-   "excesso": 13.5,
-   "variacao_pct": 87,
-   "dias_base": 28,
-   "tempestade": true
-  }
- ],
+ "tempestades": [],
  "momentum": [
   {
    "area": "Educação, Ciência e Inovação",
-   "hoje": 74,
-   "mediana": 44.0,
-   "limiar": 90.0,
-   "excesso": 30.0,
-   "variacao_pct": 68,
+   "hoje": 110,
+   "mediana": 57.5,
+   "limiar": 122.7,
+   "excesso": 52.5,
+   "variacao_pct": 91,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Economia e Coesão Territorial",
-   "hoje": 71,
+   "area": "Justiça",
+   "hoje": 81,
    "mediana": 57.5,
-   "limiar": 103.5,
-   "excesso": 13.5,
-   "variacao_pct": 23,
+   "limiar": 94.6,
+   "excesso": 23.5,
+   "variacao_pct": 41,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Administração Interna",
-   "hoje": 49,
-   "mediana": 35.5,
-   "limiar": 72.6,
-   "excesso": 13.5,
+   "hoje": 62,
+   "mediana": 45.0,
+   "limiar": 89.5,
+   "excesso": 17.0,
    "variacao_pct": 38,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Reforma do Estado",
-   "hoje": 29,
-   "mediana": 15.5,
-   "limiar": 28.8,
-   "excesso": 13.5,
-   "variacao_pct": 87,
+   "area": "Economia e Coesão Territorial",
+   "hoje": 86,
+   "mediana": 69.5,
+   "limiar": 128.8,
+   "excesso": 16.5,
+   "variacao_pct": 24,
    "dias_base": 28,
-   "tempestade": true
+   "tempestade": false
   },
   {
-   "area": "Negócios Estrangeiros",
+   "area": "Reforma do Estado",
    "hoje": 35,
-   "mediana": 24.5,
-   "limiar": 52.7,
-   "excesso": 10.5,
-   "variacao_pct": 43,
+   "mediana": 19.0,
+   "limiar": 36.8,
+   "excesso": 16.0,
+   "variacao_pct": 84,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1532,13 +1521,6 @@
    "hoje": 141,
    "mediana": 67.0,
    "limiar": 138.2
-  },
-  {
-   "data": "2026-12-15",
-   "area": "Reforma do Estado",
-   "hoje": 29,
-   "mediana": 15.5,
-   "limiar": 28.8
   }
  ]
 }
