@@ -1,70 +1,59 @@
 {
- "atualizado": "2026-12-17 14:43",
+ "atualizado": "2026-12-17 19:00",
  "dia": "2026-12-17",
- "corte": "14:43",
+ "corte": "19:00",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 14:43, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 19:00, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [
-  {
-   "area": "Administração Interna",
-   "hoje": 67,
-   "mediana": 29.5,
-   "limiar": 63.6,
-   "excesso": 37.5,
-   "variacao_pct": 127,
-   "dias_base": 28,
-   "tempestade": true
-  }
- ],
+ "tempestades": [],
  "momentum": [
   {
    "area": "Administração Interna",
-   "hoje": 67,
-   "mediana": 29.5,
-   "limiar": 63.6,
-   "excesso": 37.5,
-   "variacao_pct": 127,
+   "hoje": 83,
+   "mediana": 43.5,
+   "limiar": 89.5,
+   "excesso": 39.5,
+   "variacao_pct": 91,
    "dias_base": 28,
-   "tempestade": true
+   "tempestade": false
   },
   {
    "area": "Educação, Ciência e Inovação",
-   "hoje": 65,
-   "mediana": 39.5,
-   "limiar": 78.0,
-   "excesso": 25.5,
-   "variacao_pct": 65,
+   "hoje": 76,
+   "mediana": 56.5,
+   "limiar": 120.3,
+   "excesso": 19.5,
+   "variacao_pct": 35,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Negócios Estrangeiros",
+   "hoje": 43,
+   "mediana": 30.0,
+   "limiar": 62.6,
+   "excesso": 13.0,
+   "variacao_pct": 43,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Infraestruturas e Habitação",
-   "hoje": 58,
-   "mediana": 41.0,
-   "limiar": 89.9,
-   "excesso": 17.0,
-   "variacao_pct": 41,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Defesa Nacional",
-   "hoje": 61,
-   "mediana": 44.5,
-   "limiar": 81.6,
-   "excesso": 16.5,
-   "variacao_pct": 37,
+   "hoje": 69,
+   "mediana": 57.0,
+   "limiar": 131.1,
+   "excesso": 12.0,
+   "variacao_pct": 21,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Ambiente e Energia",
-   "hoje": 37,
-   "mediana": 23.0,
-   "limiar": 48.2,
-   "excesso": 14.0,
-   "variacao_pct": 61,
+   "hoje": 44,
+   "mediana": 32.5,
+   "limiar": 72.5,
+   "excesso": 11.5,
+   "variacao_pct": 35,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1553,13 +1542,6 @@
    "hoje": 121,
    "mediana": 69.0,
    "limiar": 119.4
-  },
-  {
-   "data": "2026-12-17",
-   "area": "Administração Interna",
-   "hoje": 67,
-   "mediana": 29.5,
-   "limiar": 63.6
   }
  ]
 }
