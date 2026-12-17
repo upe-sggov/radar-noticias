@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-17 02:25",
+ "gerado": "2026-12-17 09:57",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -988,16 +988,34 @@
    "pct": 62,
    "lado": "positivas"
   },
+  "2026-12-17|Administração Interna": {
+   "texto": "No dia 17 de dezembro de 2026, a Administração Interna registou múltiplos acontecimentos de natureza distinta, mas com um tema dominante de segurança pública e ordem urbana. Destacam-se, em primeiro lugar, as operações policiais de retirada de pessoas que ocupavam ilegalmente edifícios, nomeadamente na Baixa de Lisboa, onde a PSP efetuou detenções em múltiplas notícias. Em segundo lugar, a GNR divulgou alertas sobre uma \"subida preocupante\" de acidentes rodoviários em Portugal, com particular incidência na véspera das operações de Natal e Ano Novo. Por fim, verificou-se um caso de alegada falsidade perante a PSP, envolvendo reparações em veículos da GNR.",
+   "n": 17,
+   "pct": 77,
+   "lado": "negativas"
+  },
+  "2026-12-17|Ambiente e Energia": {
+   "texto": "No dia 17 de dezembro de 2026, a cobertura noticiosa da área governativa do Ambiente e Energia evidenciou predominantemente desafios relacionados com a segurança energética e a gestão de resíduos. Observou-se um alerta sobre a potencial perda de vantagem competitiva portuguesa na eletricidade, bem como um aumento global do consumo de carvão, impulsionado por conflitos no Médio Oriente que afetaram a produção energética mundial. Adicionalmente, a Agência Portuguesa do Ambiente (APA) manifestou preocupação com a estagnação da reciclagem e o aumento da deposição de resíduos em aterro, refletindo um problema persistente na gestão de resíduos urbanos.",
+   "n": 7,
+   "pct": 78,
+   "lado": "negativas"
+  },
   "2026-12-16|Agricultura e Mar|+": {
-   "texto": "A União Europeia, através de um acordo alcançado a 16 de dezembro de 2026, estabeleceu quotas de pesca para 2027, permitindo aos pescadores portugueses aumentar a captura em 8.400 toneladas. Este aumento, avaliado em mais de 19 milhões de euros, resulta de um acordo que visa reforçar a atividade piscatória e a economia associada. Paralelamente, o Governo dos Açores registou um aumento das quotas de pesca concedidas, e o Governo da Madeira reportou um crescimento de 50% no rendimento dos agricultores nos últimos quatro anos, refletindo a eficácia de políticas de apoio ao setor. Adicionalmente, o Laboratório Vivo da AJAP introduziu novas tecnologias de monitorização agrícola, como drones e inteligência artificial, no âmbito da agricultura circular.",
-   "n": 22,
-   "pct": 56,
+   "texto": "No dia 16 de dezembro de 2026, foi alcançado um acordo da União Europeia sobre quotas de pesca para 2027, permitindo aos pescadores portugueses capturar mais 8.400 toneladas de peixe, o que se traduz num reforço financeiro de 19 milhões de euros para o setor. Paralelamente, o Governo Regional da Madeira anunciou um aumento de 50% no rendimento dos agricultores nos últimos quatro anos, enquanto que Moçambique prevê a criação de 400 mil empregos com um programa de apoio à agricultura. Adicionalmente, foi divulgado um reforço do orçamento para a área da Agricultura e Pescas em 2027, no montante de 86,7 milhões de euros, e o Laboratório Vivo da AJAP introduziu novas tecnologias como drones e inteligência artificial para promover a agricultura circular.",
+   "n": 23,
+   "pct": 58,
    "lado": "positivas"
   },
   "2026-12-16|Presidência|+": {
-   "texto": "O Conselho de Ministros aprovou, em 16 de dezembro de 2026, o Plano Nacional de Integração de Imigrantes, um documento estratégico que visa consolidar políticas de acolhimento e integração. Adicionalmente, foi confirmado um aumento de 50 euros no salário mínimo nacional, elevando-o para 970 euros, e foi anunciado um pagamento extraordinário de abono de família para todas as crianças, reforçando o apoio às famílias vulneráveis. Estes eventos, agrupados em medidas de política social e laboral, refletem um tema dominante de reforço do rendimento e proteção social.",
+   "texto": "No dia 16 de dezembro de 2026, o Governo aprovou o Plano Nacional de Integração de Imigrantes, um documento estratégico que visa reforçar a integração social e económica dos imigrantes em território nacional. Paralelamente, o Conselho de Ministros confirmou um aumento de 50 euros no salário mínimo nacional e deu luz verde a aumentos salariais para a Função Pública e para o salário mínimo, fixando-o em 970 euros. Adicionalmente, foi anunciado um pagamento extraordinário de abono de família, com reforço da prioridade para os agregados familiares mais vulneráveis. Estes eventos refletem um tema dominante de melhoria das condições de vida e de proteção social, com particular atenção às famílias e trabalhadores de baixos rendimentos.",
    "n": 10,
-   "pct": 60,
+   "pct": 62,
+   "lado": "positivas"
+  },
+  "2026-12-17|Negócios Estrangeiros|+": {
+   "texto": "No dia 17 de dezembro de 2026, António Costa anunciou um novo pacote de sanções contra a Rússia, reforçando a posição da União Europeia face à situação geopolítica. Paralelamente, Zelensky reuniu-se em Bruxelas com os líderes europeus, procurando reforçar o apoio político e militar à Ucrânia. A União Europeia iniciou um debate sobre a adesão da Ucrânia, com a possibilidade de uma decisão formal até ao fim do ano, enquanto a questão da assistência financeira continua em análise pelos 27 Estados-membros. O tema dominante foi a resposta da União Europeia à guerra na Ucrânia e à instabilidade regional, nomeadamente no Sudão, onde Guterres expressou preocupação com o risco de escalada.",
+   "n": 5,
+   "pct": 56,
    "lado": "positivas"
   }
  }
