@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-18 12:32",
+ "atualizado": "2026-12-18 17:02",
  "dia": "2026-12-18",
- "corte": "12:32",
+ "corte": "17:02",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 12:32, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 17:02, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [
   {
    "area": "Presidência",
-   "hoje": 60,
-   "mediana": 9.5,
-   "limiar": 19.9,
-   "excesso": 50.5,
-   "variacao_pct": 532,
+   "hoje": 109,
+   "mediana": 17.0,
+   "limiar": 25.0,
+   "excesso": 92.0,
+   "variacao_pct": 541,
    "dias_base": 28,
    "tempestade": true
   }
@@ -20,51 +20,51 @@
  "momentum": [
   {
    "area": "Presidência",
-   "hoje": 60,
-   "mediana": 9.5,
-   "limiar": 19.9,
-   "excesso": 50.5,
-   "variacao_pct": 532,
+   "hoje": 109,
+   "mediana": 17.0,
+   "limiar": 25.0,
+   "excesso": 92.0,
+   "variacao_pct": 541,
    "dias_base": 28,
    "tempestade": true
   },
   {
    "area": "Trabalho, Solidariedade e Segurança Social",
-   "hoje": 65,
-   "mediana": 30.0,
-   "limiar": 93.8,
-   "excesso": 35.0,
-   "variacao_pct": 117,
+   "hoje": 97,
+   "mediana": 48.0,
+   "limiar": 137.0,
+   "excesso": 49.0,
+   "variacao_pct": 102,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Infraestruturas e Habitação",
-   "hoje": 47,
-   "mediana": 29.5,
-   "limiar": 60.6,
-   "excesso": 17.5,
-   "variacao_pct": 59,
+   "hoje": 73,
+   "mediana": 49.0,
+   "limiar": 114.2,
+   "excesso": 24.0,
+   "variacao_pct": 49,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Administração Interna",
-   "hoje": 30,
-   "mediana": 22.5,
-   "limiar": 53.6,
-   "excesso": 7.5,
-   "variacao_pct": 33,
+   "hoje": 57,
+   "mediana": 37.0,
+   "limiar": 78.5,
+   "excesso": 20.0,
+   "variacao_pct": 54,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Educação, Ciência e Inovação",
-   "hoje": 32,
-   "mediana": 28.0,
-   "limiar": 54.7,
-   "excesso": 4.0,
-   "variacao_pct": 14,
+   "area": "Justiça",
+   "hoje": 61,
+   "mediana": 48.5,
+   "limiar": 87.0,
+   "excesso": 12.5,
+   "variacao_pct": 26,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1557,9 +1557,9 @@
   {
    "data": "2026-12-18",
    "area": "Presidência",
-   "hoje": 60,
-   "mediana": 9.5,
-   "limiar": 19.9
+   "hoje": 109,
+   "mediana": 17.0,
+   "limiar": 25.0
   }
  ]
 }
