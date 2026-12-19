@@ -1,19 +1,39 @@
 {
- "atualizado": "2026-12-19 10:14",
+ "atualizado": "2026-12-19 11:55",
  "dia": "2026-12-19",
- "corte": "10:14",
+ "corte": "11:55",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 10:14, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 11:55, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [],
  "momentum": [
   {
+   "area": "Trabalho, Solidariedade e Segurança Social",
+   "hoje": 29,
+   "mediana": 26.5,
+   "limiar": 85.8,
+   "excesso": 2.5,
+   "variacao_pct": 9,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
    "area": "Presidência",
-   "hoje": 8,
-   "mediana": 6.0,
-   "limiar": 14.0,
-   "excesso": 2.0,
-   "variacao_pct": 33,
+   "hoje": 10,
+   "mediana": 8.5,
+   "limiar": 18.9,
+   "excesso": 1.5,
+   "variacao_pct": 18,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Administração Interna",
+   "hoje": 21,
+   "mediana": 20.5,
+   "limiar": 48.7,
+   "excesso": 0.5,
+   "variacao_pct": 2,
    "dias_base": 28,
    "tempestade": false
   }
