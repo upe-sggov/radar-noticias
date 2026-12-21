@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20 17:31",
+ "gerado": "2026-12-21 01:21",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -916,18 +916,6 @@
    "pct": 56,
    "lado": "positivas"
   },
-  "2026-12-13|Administração Interna": {
-   "texto": "No dia 13 de dezembro de 2026, a Administração Interna registou múltiplos acontecimentos de natureza urbana e de segurança pública. Destacam-se a intervenção da PSP na Praça do Município, em Lisboa, com a remoção de tendas de um acampamento de manifestantes, e a subsequente apreensão de equipamento associado. Adicionalmente, verificaram-se detenções de manifestantes, a condenação de uma agressora a militares da GNR e a ocorrência de detenções por violência na via pública e residência. O tema dominante foi a gestão de protestos e a atuação das forças de segurança.",
-   "n": 20,
-   "pct": 85,
-   "lado": "negativas"
-  },
-  "2026-12-13|Infraestruturas e Habitação": {
-   "texto": "No dia 13 de dezembro de 2026, registaram-se múltiplos acontecimentos relacionados com a área da habitação e infraestruturas. Em Lisboa, mantiveram-se protestos pela habitação, com manifestantes a confrontar-se com a polícia e a permanecer em frente à Câmara Municipal, motivados pela recusa de retirada de baias. Adicionalmente, verificou-se um incidente grave em Molede, onde um veículo caiu sobre a Linha do Minho, sendo atingido por um comboio de mercadorias, e um acidente insólito causou ferimentos a um jovem. Paralelamente, ocorreram danos em habitações devido a explosões numa fábrica de explosivos na Sérvia, embora não se confirme a ligação direta com território nacional. No plano da infraestrutura, a burocracia e obras nas linhas ferroviárias atrasaram a certificação de novos comboios da CP.",
-   "n": 21,
-   "pct": 77,
-   "lado": "negativas"
-  },
   "2026-12-07|Justiça": {
    "texto": "No dia 2026-12-07, registaram-se múltiplos acontecimentos na área da Justiça, predominantemente relacionados com a segurança e funcionamento do sistema judicial. O Ministério da Justiça sofreu um ataque informático que comprometeu o seu site, levando à sua indisponibilidade temporária e suscitando preocupações de segurança. Paralelamente, no Cais do Sodré, a PSP deteve 12 seguranças privados, tendo sido aplicada a prisão preventiva a dois deles e medidas de coação a outros, em ligação com suspeitas de corrupção e violência. Adicionalmente, verificaram-se incidentes de violência física contra figuras públicas, nomeadamente empresários e o professor em questão, no contexto de processos judiciais, e uma fuga insólita de uma prisão belga através de troca de roupas com a filha, originando alertas de segurança. A nível administrativo, a AIMA foi alvo de um elevado volume de processos judiciais e a barragem de Miranda do Douro teve a sua avaliação fiscal anulada.",
    "n": 52,
@@ -1011,6 +999,18 @@
    "n": 13,
    "pct": 54,
    "lado": "positivas"
+  },
+  "2026-12-13|Administração Interna": {
+   "texto": "No dia 13 de dezembro de 2026, a Polícia de Segurança Pública (PSP) realizou diversas intervenções em Lisboa, relacionadas com a Acampada na Praça do Município. Foram retiradas tendas e detidos manifestantes, com a apreensão de material de acampamento. Adicionalmente, registaram-se detenções em operações policiais no bairro da Cova da Moura e episódios de violência pública, culminando na apreensão de tendas pela PSP. O tema dominante foi a resposta das autoridades à ocupação pública e manifestações, com controvérsia sobre a utilização da força.",
+   "n": 20,
+   "pct": 87,
+   "lado": "negativas"
+  },
+  "2026-12-20|Trabalho, Solidariedade e Segurança Social": {
+   "texto": "No dia 20 de dezembro de 2026, decorreu uma greve de maquinistas da CP, com impacto predominante nos serviços urbanos de Lisboa, que resultou na supressão de mais de 450 comboios entre o sábado e o domingo. A paralisação, iniciada por reivindicações sindicais, gerou perturbações significativas na mobilidade urbana e foi acompanhada de acusações mútuas entre as partes sobre a divulgação e interpretação dos dados relativos à adesão e ao impacto da greve. Adicionalmente, registou-se uma detenção de um jornalista, alvo de crítica por parte do partido Chega.",
+   "n": 33,
+   "pct": 75,
+   "lado": "negativas"
   }
  }
 }
