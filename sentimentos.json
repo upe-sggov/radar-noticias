@@ -1,1444 +1,9 @@
 {
- "gerado": "2026-12-20 21:41",
+ "gerado": "2026-12-21 01:12",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "estado": "em validação — avaliações automáticas, leitura humana em curso",
  "criterio": "Tom do acontecimento noticiado (positivo, neutro, negativo), comunicação social nacional apenas, uma avaliação por notícia.",
  "avaliacoes": {
-  "https://www.publico.pt/2026/11/15/opiniao/opiniao/falta-habitacao-acessivel-ordenamento-territorio-nao-ha-milagres-2194596": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdTBZdFFDaE1mVUJLRndaZktHM2lIMUVrWklmVWVaTVZrbHpNdTUxS2xsSEpSeWVIU0dqeFQ1TWl1REswdUJvMHVtVUtfQ3Z0d3poRnk0WExYenYwLWVaQVJ1eGduUE1TWWxlSmQtdTVpc09naHVJSjNzeEpBTmNzMFR0QmFaQmxHa3NaMElFNA?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/opiniao/opiniao/paz-voz-mulher-2193591": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/opiniao/opiniao/repente-ficaram-fascistas-2194594": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPR1M5bi14VTYzMjlqZlpuaVg0ZWtWQ1Q2cll5S2M4TV9uWVh2aHlGY3MySUU2blU0cUI5Nkh4aXlXekhtdXRhY1ROazJjNU1haEk0MjRVQVI3Wkh6VW9EU3dUbVpFQXJXel9ydFlKbFRwb0dSWmhUSklaMXpLNjJUZkVDR2xzeXdfcWlFcXZ3VkdPVmQ3OE9ZcDc2Q2d4UkhreDh1dHZPRm5Zc3M?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/opiniao/golden-visa-portugal-precisa-de-investimento-mas-acima-de-tudo-de-confianca/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORk8wOXZOT3NsU2gtV1FnZEVWN1BOeXhaUWhmcjFjX2tFSFU0SlBHQVAtaUUxXzd1c3ZUUTY1R1Nib3ZBeWZoUWtqeFk4SEJNb1VYTVZxMnJGUmg3RnZfLXFNZ1Bkb1dsYUlpTmhWNG55Y19KZlNxTVpNeWRtVEdoSjgwZV9CZzR4Y1RlLWtiSEw4eUJDQTBTb19DREVWT3p1YXB0UWdkbDRQSXlFTEFoTDFXTExLRVFRQjB6d05YZEN2aWlFTFdneldPMGdlYzk3SEwxd3RaSVZIYjB3Vy1ZVC1R?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084337/militares-presos-na-venezuela-protestam-por-irregularidades#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-da-1h-2446/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/economia/habitacao-manifestantes-montam-tendas-nos-restauradores_e1779157": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/2026/11/15/comissao-de-trabalhadores-da-autoeuropa-reeleita-diz-que-emprego-e-futuro-da-fabrica-de-palmela-sao-prioridades/": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTVUzVXh2UEdOV1Vhc3AzMm1GTjVtQnZvcjU3bFFYTkxscEd3cUxNN2FwNlNqdzBpdWsyT2pVQnVOSGdIM0I2dGwyTEdLU0N1TFZra210aFBLeEdKVGt2RmhmMFFsbDI1cmd5Vm5SakJkd0h0RnQtRFFSSkNMbnl6ODYza3RVNWM0THlwQXlxVDdlWkRkN0RiSzhpWnNiV1owcXlrZTlKMkhrZENJTmRYUjJCaUNhajlvV3laTVZ5NA?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMixwFBVV95cUxNT21mV0t3cnJWUG5vYTNIZkVJVzU2Qk11bkhONk0wZW15UV9mZUFBdnp3amxDTjlkZEIyQk1hZVM1U2ktM2xoYzJWcWRybmxGa2hJWG5JUUxGV1BEczZzVGYxNWdPVmZ3NnZKcWcwNUpqcVVESWh4WFJPeHNUdmFmMUtlZnNPWklDMnRaOXVxblNLeUtWVTNDb0JIMDhzMEtmb291YlZlVi1Jc1VUSmJmSmpBQXI2WlRMdGRPYkxrNm0zck9Fbld3?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.acorianooriental.pt/noticia/estudo-reforca-a-importancia-da-avaliacao-nutricional-nos-doentes-oncologicos-382079": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://cnnportugal.iol.pt/videos/a-estrategia-dos-eua-e-a-estrategia-possivel-os-eua-falharam-na-questao-militar-e-trump-nao-teve-nem-condicoes-nem-coragem-para-uma-intervencao-maior/6af9a49e0cf2aafa0453e924": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084433/aproveitaram-tragedia-ferroviaria-para-assaltar-ourivesaria-ha-6-detidos#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084435/canada-investe-560-milhoes-de-dolares-para-proteger-florestas-tropicais#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-12h-2496/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWW1EbXlSeHJvRTZLRW5JWTZNZUxzaFpaNjJUUENNYk1CdlpoSTdIRnIwRDBFV2p2M0t2NjhoendMWjdFQVFJOFo0b25ocnRSMllweVJvaUw4WnhWRnZjWXVCNGVLMlItelVPdXlzMWQtTkhDbVl4a01hRkYwaEN3cExuS3UwQzE5MEhqcjdwUzE2TmRNNHc?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://visao.pt/opiniao/2026-11-15-universidades-as-propinas-sao-mesmo-necessarias/?utm_source=rss&utm_medium=rss&utm_campaign=universidades-as-propinas-sao-mesmo-necessarias": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMTQ0Z1lreDR6ZUttdlhJQzJzajVuZGRNRHBiaW1xclBvQXdJeFNPNGJZREY0aHlYRzg2Q1dlSmdsbFBaMEc3UUYxQTJzdmFSdV9McmMwMVZIQm1YTk9SOGN5bTBJSTlvWWVqWVM1WnVzTTQ4Q2UzcjRTNHp2TW54Qk1xVzFQckFpaTlVR0MyR0dTWDdZS2pwVFlNeTZma0EteVdmWURWc0xldlpoQUNiWVBmUTVWamRmQTVwQ3N3?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/sociedade/noticia/noite-tranquila-restauradores-lisboa-cerca-40-tendas-montadas-2195028": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOEtBaWRZbEZnaE13NVZfT003ZEpYQ0FIOGVpZDE1SWZvc1Q3bmVJUnBoSmJLS3pmSUZNMXBlWS11Rjg0cDE4ZnIzdDF0aXVHbmR2cDdBdEdoUXAwU3BadzlhaTA1M01sVVc4UWRabUQ4b2l2WllHVUZ4dHUyYlk0SFQzNEl6NjNtNkNSeG8xYVZCQU01S3Rwb2szRHlQQllUc21wQTdFbEpHNVBpZGppbVF3amRuN0FFcE5iRl9XOGVHVGJIZUZrMk1RWGY?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/trabalhadores-da-metro-transportes-do-sul-em-greve-amanha/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb2Y5cUVNT01DT2ZLbGRiV2VoZmk2OVRjTWQ2Y1QxbnM5ODZzZlIyM19CMkVFRWdld1VQSE1QVGFBWldja3ZMTkN3MkxaX00xMkZ1ejlHY211c1Vybkh0YnlHaUJQZ25FOFk3dnZjVHNDXzJtVFJKalZ0Rml2VTFGTThLWUpCM3BXWHo1c2xJWS1tRU5OTGJyN3BRdGZhMTByZ3Fydkdn?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/a-arte-da-guerra-hoje-em-dia-a-palavra-dos-estados-unidos-nao-vale-muito/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUnJia3VheFhwM2VjNUFXUXY5SWFWWGlWUjVvc0JVZEc3eUlsMDRvNlozUmVYanNLQWNTNERGQ19KMlJYWmlTTjg2NVprLXJUelB1a2pNaHl2R0JfNDM0S3M4WDFZX3pPV0hVcWZoNjJCdUd5Q0Q3RmtHNVUybG1GREktTjd6dEd3M3VIOWJ1NjVpb2JGaEFvZENGY0JaMWE2ODZHdWRmT29DcVBFbTlIRndBZVVXZzhrZm4yLU11R2NIUjM5ZnhhSVlfNGlNdFgyY092akZCQQ?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/mundo/drones-ucranianos-atingem-zona-industrial-no-centro-da-russia_n1779299": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084426/pais-detidos-apos-festa-com-centenas-de-jovens-alcoolizados-em-casa#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/mundo/ucrania-russia-critica-comissao-europeia-e-exclui-tregua-como-condicao-previa_n1779298": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGlvcjlZTmpHR242V1NBR1RFVGNqM29qQVE3TG1rWE1CTmZ4Rkd5OHF0QUwzQVVfOEpiU0ZsQTB0ZHhqLTRuMmxhRmlQWFVRVkZWX1EtM2NFbmpHUmpaNWx1MG02cXpjQ3ZfdEw2X3NTLUU3VERqVEswWDFkQVQxU3dSU3J3SDZHenJ3V3NsaG5Mdkpyd2tFR2JndElNOTdtQ3FBeEJDVEZHLXhZaV92XzQxOEdRUzVuV3N30gG7AUFVX3lxTE90aW9yOVlOakdHbjZXU0FHVEVUY2ozb2pBUTdMbWtYTUJOZnhGR3k4cXRBTDNBVV84SmJTRmxBMHRkeGotNG4ybGFGaVBYVVFWRlZfUS0zY0VuakdSalo1bHUwbTZxemNDdl90TDZfc1MtRTdURGpUSzBYMWRBVDFTd1JTcndINkd6cndXc2xobkx2SnJ3a0VHYmd0SU05N21DcUF4QkNURkcteFlpX3ZfNDE4R1FTNW5Xc3c?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/2026/11/15/trabalhadores-da-metro-transportes-do-sul-em-greve-a-partir-das-0400-de-segunda-feira/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOXzNlTUFSYXlULW5BRldkU0EwSFdZalJTWUFDUE41cFZyTXRpQ2lGRUpnbzRWUFFYazhQSFRMOXJBQmJ6RHlWaTBVYVR4Z1RGeUR3Y2dYWXBpVmtvaGc1VnVEOGZIX2l0YTh2RklOQlE2SDV0eHJ1dW5tampEc2F4Q1NMSlo1Sks2c3F3VUpTajJlRVlQbjc3SmtabjYwOEFQYThzZVozRFNyenNfU0p3amlRbmNmN1FuNVNr?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQak5NczFOejllY2s1QXU3M0N3aS1GeUh0aldSNWRmbko5YTdqZzJ1X1prU25EZVRyMXJteUtmcEs5N3lrVWw4WXZhOHotb3k3dDhMamVoZWdmWlVxMm9Hb2VZa3ZLTjV5Rk9ScW8zT29Ldl83UWdrYlMzUEhROXhXMzZ4VWg5TE02SktMS0ZwSm5rLXliVVZjd1JtVTQtREdBbzlfeElhS09FR0t3SW5yZWNydGNMVjh1UG8w?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUF9jdXl2WEdjMnAzc0JlSGw2b3FBa28wTXNqaGNjTW9SaUg3RjdtMDRxMGdXSkJjaDVUdkJBYnRBcUpFNnFldHY4NV9nc2YzUEZwOF9iRFJWWktEZmo0WUdkaGpHbDhFajU4Q285eDdsWE9TUUNnUG0tRW1CYVljRHZYRkxBemZSU3ZZWjhoX2pSbk1aV3QybWxoWEpvTnJQNUtsekVmQm5MUVpPbnd3N3NSSDd2YVFqV0Z3ZFBuUzNad9IBwgFBVV95cUxPUF9jdXl2WEdjMnAzc0JlSGw2b3FBa28wTXNqaGNjTW9SaUg3RjdtMDRxMGdXSkJjaDVUdkJBYnRBcUpFNnFldHY4NV9nc2YzUEZwOF9iRFJWWktEZmo0WUdkaGpHbDhFajU4Q285eDdsWE9TUUNnUG0tRW1CYVljRHZYRkxBemZSU3ZZWjhoX2pSbk1aV3QybWxoWEpvTnJQNUtsekVmQm5MUVpPbnd3N3NSSDd2YVFqV0Z3ZFBuUzNadw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQcmVXS2sxbFg2VHN0dXRHbWJuWTRzZXZheDF5WExFRUZWUkxDeUx6OThnVFJfR3k0NFMzVC0wbGZvWlJQSWw5ZlZ1WW5mVl9DUWpqQWRqZTY2TUtsakphaTBQWk5iUE9raWZRVWF3V1dNbXJ1clB5YXBobVpYaU9EQ1BTMGRuVHYzakRCa0ZfV2xRb1Zocmhlc1BPZFBBVnJYWENiYVNrVVg2OXZjS3VZajNnaXprS0RfZS1NUUZhQ3IyS09fbUZWVlZwNVlMemtNTmZ1bC1BZTd0MHdPbkJCZWI2Zk9vQ3ZhY0JlVWNzUEFIdzZGM3B3MHhqdw?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMimgFBVV95cUxNU1NaSDgyYzFhMkRUaHNiU0VvdnlWb1NGTjl6eUF6RzQ2ZzVzOUtXazJXRE9WTDB3bUlJclBBU3ctczlNb0FiVlJhQlZpMDNNSXhjRkxEdVdGdGdhdWhXMldaZlJ6UWxRakxUVWhLUWpKdU5FeUtlcGJzbG54ZVFrZjRXeEh2RjZVVGU0NHVvLUlEVldnY3JsVVB3?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/liveblogs/irao-reivindica-ataque-contra-base-militar-dos-estados-unidos-no-bahrein/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/mundo/irao-teerao-reivindica-ataque-contra-base-militar-dos-estados-unidos-no-bahrein_n1779273": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVl9LUk1kQmdJZnA5ZzM2ZldFUGszVVQzMGE4UndYRWRWbDdNazBFMG9IWjZ2SlBrSHktWkh2ajJQTGVqRUR0eXM4aHk1U1BCS014WTRrcHliNFBwVnp6cWl1VUUzZXF5RXR6aVpPVElKX3Y5c0lBOUNYNGFRS3d1Z0o2VUY0cGpsbUstN0hucWJMdEpkZkVzQ3M4MUFZOUluTUZzVWVvWTVzdVk1ajB2VlVtdDk4eU1sQkV5Y1ZOVEp4Q2dIQTZFMzVhcGJmSlp3MmVDU0xLX3IxR2ZGOC10SUlTcnBZRk9LYUExU0ZWQWZGVUhXYjAyOGJrcXVCaUo5X1V3blVB?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUmJMbGhhZFhZems3a3pPRVVlMU5hUVg3MmdCd05odXhCeVdTV2tBRmhmc2QtdE1Mb292ZU9IOUVrdkFBUEZxNjBFaDVKWjB6X1YxaEF5cURjdlpoQ0ZDdlhRZTBCZ25wU2N6Wl8zeGxlUE1zUG9RQlVuSHFhMlJNdWJibUlzUjVFdHF2aS1WRVZDRUpxT3RiOU5maENaZ1BFVElVeTY5Y0wtU0dFRWZQdVl6TGdkajJ2eFluSnkxbEx4Y0dJMXloVlBwcVFZRTN0SGs5SEZnVWZaWU82MldEYzdYOFlHVjhpbkJjeGlBcnptXzBiOEFLY05n?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZWMtRy1idUtRaDFXM1lwMFBaeVBhVTgxeVdJRUtQeGdJNm10cEEyb0J5NnNsaUxDZ19YUVc3OXRRd3JWY3BsNkkweFRnc3IydElQMkp0RW1EamtzMWJFUXNTZ2RCNVY3RDhWd3RiUWdxTUFSM0w5N3hDTVR3bTVqTWk0N2lrQW5uUkxKQ0J4azJjNEtMTDcyRm9saWM4NnFkQVVWaTZibjFKZnhRdDl3NFczLXhRMzVDYmNGWFA4dE1aZXhwbmpLQ1ZVMm5xZTJLRWpqR3BJS2otZkpuSy1MUEJaU09CZ29aakRBTV9aTjBOU1I4?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU2Rhd1c0Nzh6bVlUek5GakR6NUp1bFFWYS1sZ3NjTXltOWZYRnhfVUt0cnVocVRESHFDbkhDOGdxMF9YWVg0OFlYNE1DQzg2RUtGM1hORjkwbnc5dzZBZjZCSjNTSldYUUtCR3ZxUDFpeFRvNW45clBBQ3dVOUd2dHZGRzNWRE41VWR1NUNtay15U1pIZ0JFSVlObFEwZ2o3ZkNBNWlIMjk?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-11h-1338/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQVlQNmNpRC1PUXJOTUdmYThXRGppV2JZQUlXNk43WlR0MEU0RUJHMEh4LVVCeDhrbmx5UkdaMnVsWlBKZWpIRkRJcVY5bVhLai1kRURoRTFTV3dxZUdSd01ReUtuS2xWa3NXcFBhTlM2eVBjVE9fUDBKdTBCNS1keEpOSEZCdkcyVWhoUlRWbFdGQ1JZZWpfUVk1amRlb3g2MWpSVTBkZ3MxYlU5UlEyWUs3eldYbUdoS21RdzJJQ0Q3aHJ3LVZ1dExFWnNfQ1N2OUEzRNIBzwFBVV95cUxPSk5KWVhTeTdxTGxWdzEtLVpjanYyUlZmOE5qUWxtNWtwSHR4M3M0dHkwLTRnSGs3OUw2TnBRLU9UaXJSaWNrWURldFZ3YWVMeUlOVjhpNGdRRE1YVGVCU2hpMUZTVG9xeVZNcVFzYUNKVlpDaGVrTUZtaUJNOGJlWkF5ak9ONWp1dFdWeTVaQ2RPLTlNMTQ0dWhFLWdrWkdCNFdSbFgzNlRBbHhaZ1lrMHNZTDlqR3FURXBubDJGX05pSXdldXNuSGlIMGM5Smc?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeGN3cXVDUVhWV2doUzVlemJlZGJ3cGtDQXVoVHI5dHN5Mi0yYkpNbEpFSXpHTlJQa2NURl9wa2tJSkJSVHJNYTNoR1FZWUxDR242Wnl6T05sM0kyM09TalUtY09ScTQ5RGkzN0dsR1B3VWx5NDctNzhrUXhXNm40ZUU1ZlRXb1N0ZTZFSTU5cVJjcWFINXRpdG83T0JOV3VtUVFnQlA3V3A0ZkxaTFdVSmhmZE9NT1dJNloxNkpuVkx6QnpzR2g2MkF1NA?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZWRDZ1RLV29Sc2Q1WkhycHFadE5OcGdycFMtelI4Q05IUzNPUGt1X0VHTHdBdExGVGU1ZldQN2RGZF9NWTdCMHB1ODhvTFdacngwLVNUOTZzVmx6Q29HWkExNUhZQUlXWUdWbnc2RlMySnVHaGNYZ09sMnlNNGhBMlZKV2RaSmxxcjY2MVBsdE9hYlp4M1VWUGdTLVQ4VjA?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/economia/detalhe/seria-abuso-dizer-que-estamos-preparados-para-outra-kristin": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/gabinete-de-guerra/a-china-vai-a-frente-na-inteligencia-artificial/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY210LWhnYVp3OFFNZm5vZ3BDYm51TVJRaGRjNnlLM2ZQUlZKeEhkY28wX2pldXRQVG1xSlRwaHRhUXNua1N4d3BOak1jd2ZIclJfRzNITWh6SFpEUDZHTmVzQTJibWItWmkyd1duT3UzVm5BdzhJcjQ4dE15WWgtQVNUcVU2bEZuNzFrWU9jSWhpRlRGa2RXYW42a3J3RV9rSVgyaHVGa05kWVZ3bGpYeE53X3locGs?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/economia/reaberto-transito-na-en35-apos-colisao-entre-tres-automoveis-na-golega_n1779292": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://cnnportugal.iol.pt/videos/mais-do-que-discutir-substituicao-da-ministra-da-saude-deviamos-discutir-condicoes-de-trabalho-no-sns/6af98c340cf2cb2507aa8b26": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/pais/3084413/trabalhadores-da-metro-transportes-do-sul-em-greve-a-partir-das-0400-de-segunda-feira#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mU2JTZ0w5UzhfWDVjRGNQWDVJWjQ4aHJDMlliWHB1NE5zNERaT2ZTVXRiZ003dFd5czEtd04xbk5GNjJkelNwUFc4NXpsU2t5ejNVdGhFWFlnOHlKcXBDX3Vn?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQkFtVmVwNWhwRUhSelJOcGQteTRINUV6SkZiMUQyTVlfNkFqMDBTTk5LdlNibmF3LUpYUDRobml3Z3pFNU1zNW5XSFhuakVFMGxSZ1MtREhxWU1hSnhleXRNakJwYTBGckhJWEpkX0VDU3ZVVUJmRHVvdHE0aC16X1FjSGtXUmtEZmpiQ01UWnRtQTJzZy1wSWRkSnUzOGY1dEptcU56WlRWZTR5M1p1ZThGUXRKU2JxQ2pIMnljU29LTG83LWFFeXdOUEF4Y0djdFN1bmIxaw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/pais/bastonario-dos-medicos-diz-ser-inadmissivel-mortes-em-portimao_v1779291": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiwANBVV95cUxOZDRQS0tzVDk1Sm5hamtxdGp3Nmtnend5ZUtpaWlZS2I1amlnLUhITm5XMld5R0dHTUlDNlVQalRQUnM5MlZYWTFGOFNRUUhxRkJSSTRLa3owLWZIS29XWW1VVjBNZ2c4dGR2MG5LOEwyS2RxQkJpTG50N3hvX1BTXzJwRW9TbWlpcVA5Mk05LXcwOVlLUVZzMDdYVXUxLWhCdDBJNEtHMkpEQjNZLVpxVDBmMHNMal8wODd1a0xpV3JNRkhwcDlLalM5SXlqYlo0Z1c0TVFuSHRKcjNka2dDdElveUtEZnFacExZVWRkTjBDNmhmWnJEX0lndGkyNlpBNzVrb1NlSDdHdGhJWFZudkVfNm55VXM5a2FtVFFaZEtfR3RyT2VFdzRSZnZCejdtSlhXd0NfRXVLaGNIa3pSUmx6cllwbFQzYjlydWJXQnJwQko5bHVQUjJRc1Vma3d6M09QMU1qNl9sMXhOd2tZSE1FZnlwMl9IU2ppNmpNNUtRd3FhOUVKYzI2UnZINjZ1YmhzMTk3UFBZWjhKOWM5cjkxbGtSYjlSYzZzT2FteTlKdkF4VzlkT0VULWVEZkxX?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/economia/detalhe/acampada-mudou-de-morada-agora-esta-na-praca-dos-restauradores": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084406/comboio-de-mercadorias-descarrila-atrasos-na-linha-madrid-avila#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://sol.iol.pt/sociedade/noticias/acampada-pelo-direito-a-habitacao-regressa-a-lisboa-tendas-vao-ser-montadas-esta-noite-nos-restauradores/20261115/6af9834f0cf235b99ef5100d": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR3FZTEhDbGo0SUpZUU5HN21KZV9SUmVPRjZaV00tTlpoZ0JQWVg3U2ZUVHQxMy1yMDhrbUJGaE01MW1vc3hQU044dUhsa1dWV1pHRWJRaDJQenNodTRsN0JycnVxTk8zTVdRRGNfX1lHdG9CYTIyNVRwWnN1eEFWTW4wZVRqYnlzc25hUXhZVzlQLUNETm5FN21ZNzBabTlDTmw3TGd5VGE2REtQbW0wVkJtdjNuRllsbk5vOHgyUTBnb1pLb1lsMDZKSVpOcnBrMmJMVWlISE5zY2JkWGctaVV3?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQSDhPTm5hTk1NTVF2TlpZdWs5Z2FEcGtDb1hSczZpTzdpUFRSc25TUFNTZHJOcF9aNTd3akdwbDBZQkFTX1lkeGlGcVdTNk5FYVBPU1NJM052NlRINldHTzNFUE5RWEtMTzFobm11cDIxYlc3dGpzcHVHV1FCX1otaEJrTEdiY0JYQndJbE9KZS14STVINHRKRzZQcnJfYVgxbXpHNDFUb3NWWWlCWEtrY2M0U0txTVpLTnpmRC0yaVUwM1RBS1JhYWFLTDdBSEZtMkhPQnFXcmdveFowQTNmdEF1dHhzRkZPa3JYOVdmNTdhSkE3MWN0WVY0Um90dw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/especiais/filipe-raposo-o-pianista-inquieto-o-meu-trajeto-e-o-meu-maior-desafio/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMkZpQjJSV2xuLU4zaEhXYzBSc2JnSFZKS1BaRklYbzMwWHRFT1dfSVkzLW9NUUd3N1JNRGZjSGVBR3FoY2FTekhCQ0JSdm9ETGc0ZzRRYkRvSTRmdFd1Q3RiVFNOSm5UOWUzeHpKa3hFUkxHWU1Icm5Ba3BTRWpFU0MtVy1JbV9sdEhTM04wTVFwNm1IbURrczZ2bXhkQl9BWENvWUNlQUhqQ2NmSTRSbnFZTlpubE41TFBnYzVXQWljSWNTWHNrR1Z0RnEyQWNGc0JmNXI1UU1ud2c?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOE13eVVPQTBOSnQ3aWJpdjdvMS1OeFRKb0RKNUhwcUdPdjAycms5RGVWUXZMblJGZE1BMFlxOUFJZ2p3MU1NT1F2SEFJWkFzeGc4MnJnZlFNbEtpVG1SX2pKc2d3QW1YWktnaGgzRHRhUGZxZnFWa1d2TmZYQUpNX3QtZ3o4S1B0Z2JZa29SSWhyT3I2S1pscW51RWpkWnI2dTJROWZ0VHo2LXZkdVliWURuNGlfdXBp?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaWJtOGkwZHRrZFRIYndFek5OWlRaOTFhRkIxOGd4YjNyd1htZ1RkQWtXanE2dkE0MkwxTEhWUUZTMWVzRTJGZXdnWlNuTGg2YWxCOEF6X2gyS0xWVGUyM3k3alNOTnR6Ul9ydmpVQ240TVB0NHBCMDY0VEUwbzJWNkgyVlVTaWtQc2hER2tHNXBNV0poeU0xNVVSdHk2TjZrWnZjbk9pR2pvSlhiQ2NSNGplMC1KcFZKOHc?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQkozV3hpeGpfblZIWG0wZFVoYmFuRmdzNnhaYUhrblFEeXE1S0xOSkRSVFg5ZEVyT041R0FLMU9hUHF4WVVjMENmVDYtRjNtczRkN1VYMUlIVXhsa3AzN0MwQ19tUDhxVXZQZWNzejhvUHlNTVlYZE0tYm53WHhXQm9OOGtiM0JtM2NzUU1jUHdIeWJrR2pYX3Eya3JINzdlRzE0SXBza1FsTHNVa3ZnVFI3XzFZaVBXSDhaRjFtbjRteXhXQ3JELVdRdGM2WlFWUklJNkZB?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/azul/noticia/portugal-preparase-calor-cheias-olhar-mulheres-2194841": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://sol.iol.pt/sociedade/noticias/oficiais-da-psp-querem-lutar-por-habitacao-e-saude/20261115/6af97aed0cf2cb2507aa8b1d": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNFNFd3Z3N3Z4aUg3WGZBeURsb3djRUtZZDJZT2FFWVZVUll2ZU9UdWo2VHdORHE1QmV2U3owTmQ5QlhsRjR5SlVUN1JvTDRrTTl2ME1ZMDdqS3l4MUZMMnZFd3ZEZmsydnA4YlJ0V2lPZC0xcmlxdEFJdVM4RDBtaGZyaWhjdEFYNHdaRGc2dTJvaGZXRy14eXFYNlZ1X3NtWHJLMkdmX2tUZTFzeVVEVjI1ZEg2VTUwdGdSbHlrZS1UYzJ5LVM4TUQwODBIaDQxUUVReFFpVUM?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084398/ucrania-ataca-zona-industrial-no-centro-da-russia-com-drones#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-8h-2578/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb1NXUzA4M1huLVlLMzFxTU5wZFVJU1Fwb0dYTEhyS1daWTVpVEoyNDNZMTVzRi14Vzkzci1ZTUlKbmk4N1p1anM3dVIxZlNQQVNxbHk5alYycHFsYnJRakhiNzZrZ3lmNHdUb3Q2elN0SzUtd0s5d3NjbmhVbEprSTNSQmx1YUNMVkFfWGZ1ZEJHZUdPWXVfUGl0S0w2Z1FFNHZJ?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTDZGMXpjRlN4OVg2NXZELXZ3dHpHaHZjU3ByX1pNOS0xZE5QR3FCSTV0NDR4VlhPUHgtaWVNR3J4NmluSjJxRjBNOW8tQklySF9acXl3Y0dvXzNibGRacnpPT09zQjFIdmQ1Wkh4Zl95YXRWSVVwVXZ4MTdLZU5paWpaczhYd0hEVzJhSWV5TG9tbWNYOTNPRHl2bkpVSE9RTXdNT0NGQ25Rd2V6TEEyNDVZNURscDhGOWNTaHQ0VGEzSk0?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/cultura/3084386/fabio-silva-cinema-e-diaspora-africana-no-centro-da-sua-obra#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ2JRUVpYNkFMUVh5cjloc1Y5VVp1RmRRSUhoWThDN0x0RVBvWU5DRko4MUl2R05qdE1jWXRaVm8wVEZOSzFJc1NpRFlVWWwzaGE5SVU4TmowckFaU19jbElvU1FvZzZqSk10VTZ1Mmhvd0tSWndQVE1iY1duVm5IQnFiQmY2Y3RFWjFSSjFlU28wM3poYjBJb1h2T0tlemhnMU9EVG95eXRWZmZGQTNna3FPcGFHNFdTaXItVjEzZw?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRhYmJwSDUyamI3NmJnZDM5bGpqYkpJQXE5dE1faXZIZkhha09ZbHZkX0ZwTWlrWmh4N3pLSlVOSHMxZHpnazFLLTZ6MXQtWmtxRnhFZElZRzJLWTR2cEFMd0hlMnA1cElSRzhtS3pDeWpVZGIwVlFzQzBfR0NpdmgySVEzcHlJM1pVbXRGTUhzV3gtc1dtZVR6VTBhWDNWZGVWS1hzS1ZnY1lERnc?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/cultura/3084384/mestre-de-shaolin-quer-atrair-alunos-na-era-da-tecnologia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://visao.pt/opiniao/2026-11-15-analise-ameaca-a-confianca-europeia/?utm_source=rss&utm_medium=rss&utm_campaign=analise-ameaca-a-confianca-europeia": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/pais/en365-cortada-ao-transito-apos-colisao-de-tres-veiculos-na-golega_n1779275": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/pais/vice-lider-dos-juizes-pede-enorme-programa-de-reabilitacao-dos-tribunais_n1779271": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/pais/3084360/entrevista-vice-lider-dos-juizes-pede-enorme-programa-de-reabilitacao-dos-tribunais-cfoto-audio-e-video#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxObldGT29aZHNGaVN4UkFJT0NyTmVZaDRKVTd2alNveG1OM3pvUy1BQ2V4M09zcF91QktlRVRjSEJXc3BIM0RzVFpKWTB4YkEzbHBEOGlSamxwZjhjaVRMUmVjdThQQmtBSW1hWkh6a0FGZmJydkJCWGQyc3FHMm5OZlhtYlYxRURMOFBUeWhNUnhZUktZN25zRk9faFRWT25kQ2gxVnJfVVFaU3pBTmtVWTNMNFdJNkU?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/mundo/exercito-israelita-diz-ter-morto-responsavel-do-hamas_n1779262": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://healthnews.pt/2026/11/15/ventura-exige-remodelacao-com-saude-e-administracao-interna-a-cabeca/#utm_source=rss&utm_medium=rss&utm_campaign=ventura-exige-remodelacao-com-saude-e-administracao-interna-a-cabeca": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://healthnews.pt/2026/11/15/carneiro-aponta-silencio-cumplice-de-montenegro-na-saude/#utm_source=rss&utm_medium=rss&utm_campaign=carneiro-aponta-silencio-cumplice-de-montenegro-na-saude": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEFuZmY3RFYwQmFOOTJxM2pmU2NlX0wydVhiX2FEWDNnS2g5Tkx0R19uQl8xVlgycFVUVUJSYjBuTE1zTDRKY3h1WVA5eWR3MXJrd2tmbjJLNjdINHVvUi13dDkzTWNJRVEyTG5ELXF4Um1GUFlaaDlXYklxLTlKRUF4X2c1ZEhocXFjYXRvMjdObXFwU2FsbHNSdG1ZeVVES0RtV3BiYW1fQkNHandXZFhodk1TWEZsMXVrc01n?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZDctU3pyUkc3bDdrQlBrRlBqMnl6dnZHaU04TEMxck54dnlQa2Z0VzF5Q0xZT2Y0WWlCYlhUcDJvaGEyTW9kM3FHYlVBckFHb2tBN05yUUxaZTdlemloUFlQd2x4eFBmMHhyWHR5eWFFeVJUeEFTUTRtbFhsM0dXdTAxX095dEN1aXFSTVB0LTh1VFZtckJHSVlBYjgzSjNab2ljc2UxY2M1a2Fla3B6VnE4ME95OThy?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://healthnews.pt/2026/11/15/homem-em-estado-critico-apos-despiste-na-en260-em-baleizao/#utm_source=rss&utm_medium=rss&utm_campaign=homem-em-estado-critico-apos-despiste-na-en260-em-baleizao": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-7h-2564/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdGlSWWxwa2NfR2FoTlJLbzFNdHk5V0hiT3g4cjhyTi1KNUxyeDVKNHJodEJfeHhwektnSVE4U3RYSHlSYnVDVmRyZ0l5a1kzSklVM1E5aFlEZGw0TFNwaVlVTzd5cy1QZS1TZXhLVWlDZmZwc1ZNNmx1LWJsQzhfZkYzSWdISDFQSWlrazJjVXVuUQ?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxOakxmYzJZUGd1bHIyYTJ5TTIwUDhKR29oa0wyR1g3Ukp1NlVadlNhTjhqRXYySUtPejBrczMtbWUwdXVlaXZMNzRKXzU3R01iWDlWUHFjNVdiOVBNY09WUE50YXVoZ2pnWDE1LTlBX21zUkF4NTh0WVJ6Z2x2c0w0UVBhWTFlTjJRb1RkU0FjaEpkY1B6cnZDaDBpSFN5WkNLTjRaRDZzT3BUdVZvRm9QQg?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS0hpMkk1NE56dHlxemFWZkdBdk9taVJJTDBtV3duNlIxNlo2cTBhY0dEVmhUbUNlT3hLR0FsbXgzMnB3MGhFNVZvc3ZGdkxrZDhNeTVCeGhHN0tNb3JieHRkMm9rNTdRTTdWUDJxcWFyNEhQUjhaNkp5dlZiMGdjWS1YdHFEaF9UdkI0UEt5QnktU1RoU2UwQ1NGWlVCcDNWWjY0SWVaUVZLRktxQXBB?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaWtDUFJDcExTRVk4UXZSbkVOXzlZbC1UUVBqeUpVV2xKajlDUVBfQUNBUi1zREFLYjZLd2F0TzNXVUkyT2I0b05lQTJGS0xWYUl1Z0d1X0VHVTBzTkVpelI1UFowcERUTkZKV3pXeEJ2QVh0ZDgyVm12SFJLOHQ2T3VqT3Jxa0NYZzE4c2RJamFfZ1pPeVVSVXVrOG11bUVHRkdxQTJIc3Z1eDFKanhMVHpuWHZmd0Z2OFFOa3ctRmg4V2Za?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbTNpbnJ2ZDhqVTZmU2lvaFVYcG1lVVFSd0J6SjBva2wyUkhFU1RLbXJHSXU1UGJYVjl5RllQMm9CZW0zVFE1bHdVZVM0SURieGF2M05UNXlYMnZQckFEN0tVQVpxeFY4ZHlMRGtyM3J5QTZJZ3dsZWYyQUc1X3lpY2dSVE5CR0NISXpCLW9ZQUtRYWI0QU5xQ3lVaw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZjA1MHhiVUpoTTZsWUhxeGJRc1BBZ0lHTkJlWHNrVGtyUlVzcVJrSDE0ZlZqdHBSN3hvS2haVUV4U0dRMnBpOUhRdkVhZUxaNHhMenJHeG8zTklqNk5Ic0VLQS1hamdmYkE5MHY3b2FqYXcxakZJR2otdXQ3M1pUV1ZhNXU2YkRTSnBwdDROM1gzSlNXZ0FHamZYN1JSUnVwX09CV0MwSQ?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-5h-1582/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-2h-2469/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1Zmx1eGpFVGpTbkFHLTk3QWstN0NCSllPbVc1VXpkMXItRHRNZ0NhVS1PQ29pa2VfanA3QmxuODM4MEpkMEdZM1NZVzd6cFBIckV2Ymt0UTAtUTdzRzJkOThrOHFQek5ZTEpueHFrZDRMMmk0aXc?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.acorianooriental.pt/noticia/manifestacao-pela-habitacao-ha-quem-viva-em-garagens-remodeladas-e-a-manchete-do-acoriano-oriental-382071": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/pais/3084335/habitacao-psp-diz-que-vai-acompanhar-acampada-com-postura-de-proximidade-e-prevencao#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeHotanp6TUkxWmYtZ3NsM2xLLTYxaTMwNi1oQjVQR0IzMzgxN2w1SEdkT21UcUFRVXdNUFdkX2FaVnk0eGlHY1Z4TXZkYXo1aXNFbm5DcGt3OVVnY25QMkZYdE5wTnQ2RDQ0N29XZHFISlBiOE9XVTZrMEVUVmNWZXdXeDZvSUFyYVVZcWl5MlltNml0MGJRemp1OHg4cVZWMEFzWFNHNWhrcllQ0gGsAUFVX3lxTFB4ei1qenpNSTFaZi1nc2wzbEstNjFpMzA2LWhCNVBHQjMzODE3bDVIR2RPbVRxQVFVd01QV2RfYVpWeTR4aUdjVnhNdmRhejVpc0VubkNwa3c5VWdjblAyRlh0TnBOdDZENDQ3b1dkcUhKUGI4T1dVNmswRVRWY1Zld1d4Nm9JQXJhVVlxaXkyWW02aXQwYlF6anU4eDhxVlYwQXNYU0c1aGtyWVA?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMihwFBVV95cUxPd2E4YzQ0SWhBaUhMQUZEcWhWdzI4bHhIUVBJMlNnbXZoM1dVY3duRTBsNFRHVVlIT09wRVlUaW9jNVFVbkJXY3lUdV9aZHBfTUY4dnNFd2I3VC1YSFA1c0g1emxDbm9pNVFlelVoVXVsODBRS2w5OHRZaFBablJ4YVM4UnhwclnSAYcBQVVfeXFMT3dhOGM0NEloQWlITEFGRHFoVncyOGx4SFFQSTJTZ212aDNXVWN3bkUwbDRUR1VZSE9PcEVZVGlvYzVRVW5CV2N5VHVfWmRwX01GOHZzRXdiN1QtWEhQNXNINXpsQ25vaTVRZXpVaFV1bDgwUUtsOTh0WWhQWm5SeGFTOFJ4cHJZ?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/opiniao/o-preco-certo-demasiado-tarde/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-13h-2506/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/economia/tendas-ocupam-restauradores-manifestantes-pela-habitacao-prometem-continuar-protestos_e1779157": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/pais/procura-por-habitacao-municipal-aumentou-29-nos-ultimos-dois-anos-no-grande-porto_v1779305": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/pais/movimento-acampada-decide-ao-fim-da-tarde-se-mantem-tendas-nos-restauradores_v1779303": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084442/primeiro-barco-com-79-migrantes-chega-a-el-hierro-canarias#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSjJ0WlVqaTVlNGdMc0RNcmVsWTRjc2IwZW9Kb1JscHZ6TnNreDJjRFVrZFEwRnM4ei1sRnVrMHUxcVN5bHRlenB3OUFXZEJlM1B2eGJBQTZtbjVZYi1UakhKNWFXZGdQOVNJUWFneE5QVVJLN2VYVFFCbHFQY3ZFR0prcTF1V2k4bmx1cDIzQVJxM1BINlNzS09tclVWQnUwOVBqRTVIT2JJV1pNVkh0YzVB?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://cnnportugal.iol.pt/grandola/droga/gnr-detem-duas-pessoas-na-a2-em-grandola-e-apreende-6-750-litros-de-gasolina-e-droga/20261115/6af98c8bd34e9ce6f1b4477d": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://cnnportugal.iol.pt/madrid/comboios/linha-madrid-avila-cortada-apos-descarrilamento-de-comboio/20261115/6af9aadbd34e5a653d73445c": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxOWm9NS0d0STNNTF9TZDNPUWtGTkNaTDlJcDRnVVl4dnhBNHVPb1M3X0NzQ053WmNEdC00d2Q1RV80eWV5VG5DUE5EeFJOUVdsWldGUU95RXlYSlJnSmtHRTJMRHd6dzMxM2ROY0RzN2tmS3ctUzlJcUhSdVRYWG1LeWM0eTRkcExTcTBpMi1nWjJlV2RybjNGbW95ZkdxZw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://healthnews.pt/2026/11/15/a-oms-assinala-hoje-o-dia-mundial-da-prematuridade-bebes-prematuros-a-alta-hospitalar-nao-e-o-fim-da-linha/#utm_source=rss&utm_medium=rss&utm_campaign=a-oms-assinala-hoje-o-dia-mundial-da-prematuridade-bebes-prematuros-a-alta-hospitalar-nao-e-o-fim-da-linha": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/2026/11/15/o-que-se-faz-com-a-riqueza-rede-internacional-de-ultra-ricos-chega-a-lisboa/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/carneiro-quer-ps-a-voltar-a-paixao-pela-educacao-e-promete-pacto-para-a-produtividade/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://tek.sapo.pt/extras/site-do-dia/artigos/open-infrastructure-map-rede-eletrica-telecomunicacoes-gas-e-agua-num-mapa-aberto/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://visao.pt/opiniao/ponto-de-vista/2026-11-15-opiniao-a-inteligencia-artificial-ja-e-mais-inteligente-do-que-nos-e-ainda-bem/?utm_source=rss&utm_medium=rss&utm_campaign=opiniao-a-inteligencia-artificial-ja-e-mais-inteligente-do-que-nos-e-ainda-bem": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/empresas/tecnologias/detalhe/rival-britanica-da-nvidia-vale-6-3-mil-milhoes-sem-ter-um-chip-no-mercado": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://dnbrasil.dn.pt/prova-para-obter-para-nacionalidade-portuguesa-impulsiona-venda-de-testes-online": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWdvaEJkQUxzcU9GUGJEU0dKdk9TaE9TOFdHSXVBNWtsQ1U1MTRyQmhlQXN1UzdQdnBGR0p5eUkzNWtRWHZnWWQtWk1uNWFva3lsUm1ZYU4tR0VwSTE4U2xZaklIcGtEWm9LdUNrRDJxNmlDNlRFRWlnMDJsZW1XcjVMU05kb0FMamFQY2xGaWJhNEJPaU5qMVYwLUtnSmVOLV90RG9wajF2V0dPeHBXbmI3LTdQWUZDMDlna3FRWDhtZ1RqNEZmLWVXblJ6M03SAc8BQVVfeXFMTmFnb2hCZEFMc3FPRlBiRFNHSnZPU2hPUzhXR0l1QTVrbENVNTE0ckJoZUFzdVM3UHZwRkdKeXlJMzVrUVh2Z1lkLVpNbjVhb2t5bFJtWWFOLUdFcEkxOFNsWWpJSHBrRFpvS3VDa0QycTZpQzZURUVpZzAybGVtV3I1TFNOZG9BTGphUGNsRmliYTRCT2lOajFWMC1LZ0plTi1fdERvcGoxdldHT3hwV25iNy03UFlGQzA5Z2txUVg4bWdUajRGZi1lV25SejNN?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQTVhN2V4RmNIVmJ4aVFWX1lWN05Pbmd2MzEzekQ5VDJMYzRucU1zMzV3dGxoZmpXRXNlV0dJa3gySHlMU0RuUmpnanhSZHQ2bDlKSXd5Z1B6SDFtR09tTU9vX1lKbUlKU2djTUpOYy1oUS0wcnAxYkMyRFMycGg2Q0FNLXBGVncyeElkY2c4dzVjbkoxZlRJZkVxY3JNYlVKdEhCRjVnUmVCVFFmUlhTa3R4ZFBsRXc5UkxuRG5SZ2phbDE0dVlkcnVXTjdoblU?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUZxMlRlY0gxdG5zS25yNXE2Ym84d3lkMnc1NlJ0THpPbkFPQTZGYkU4Y2ItQzdOdGdiaG1mZ2owSHR3NnZyYWVXY3VwaXYyTzRmWElmUTkycXMzcF9uTGhZRmxxWDF6R3NCVmU4ZEtZS0RzMmlvWEE1MjBBSF9INzBjR2szZ3dibkREZEU0ZWFNSEh5T3FYX0ZpWm1oWkNqaUlHQzFDNTE?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/economia/3083737/explicador-da-semana-quanto-vao-subir-as-pensoes-em-2027-e-ha-bonus#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGtuTXJ2QlR4amRiSHNuUV9HT0ZwZnFfTm5UNUwxMy11N3FiUG5vcG9ZMDFLZHZCdjNwT0U5WjdsUXQ4aVJKeEhQUkhwUVZNTHFEaU12MzVmdG9qalRCOTQ0MzUxU2FxMGFKcnB5VFZkTkN6TWozby1SR3JhbjRuTkh1Qm1VaFVIeHFEbDVhaHY1WEExLTEyYzZ2MVF6QU9lZ1VUNi1IQWZoR2k1NkZITktxRUlkYjJIQ3pCa1NreUgwSjMwSV9YM0lLeFN2QlNqdXfSAcwBQVVfeXFMT1hxOHdjTDNiNGlzZ0Y5ZWVTVVpLbE8wa09PQlJmOFZReE4yRzNTU1Z0QzUzWDF5VWpoQ0F4WXgzUnJIdHRqb1ZKWUlxYkVLbXJuT1ZxVkpkdmNZbllVMlExNnR2VzNrMUx6bkJkdVBVbDd2Y2RjRzJmdjlzckZ0MWM3bDE2Q3c3RmhCWVg5Wi1FTXF2bVRtcmtHU3ptaUxpX25DNEVkNFNnWEZVbW5HMEthamdaUnA0VWpQeFZ1endxQUlTdVRzNkczQndK?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ybmJFZXZzSmhfdk5ZSjdEcTF4WlpXNG5JWGFYb1U5SmZUQnFfNnkzbHhDUkpnTGowUG1YVEhTSWtuYkpQVUhTR1JfNnNvRXNhMDJ6MnZacXZxOE9LVWpUTEY0Y1E0Ujc0NEw5VWprNVltdUFvWVE?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQjFlX1dtMk9IVXo3YjdRVWYwVGt2dXdfNXhWRWwyUFQyeEFDRTZUS05QcDJuYTAwTldKZDhBNTFuSUdJeWFMTFdnejRLTDhubXh2Ry1YTmkzc1lYLU53WkVpT0tTcExPVUYzN0gyaTZWSnQtN2pON1ZMSHRMd056T1JWeGhFelV3NWV5YjhodFM1YzNvLVUzLUxjaFYxdWpQNDJiaEl5UWt1ZnI1TlBnVGxn?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxOai1iWkRleWQtVFdBYnRSQUthckxhOFdXcnFpLUVZM0RVMF92T2tKVmc1bWszNlVSTzJKd09fSEc5RTR6YTFTbjBUald0NjRrX1liNmxnSUlJRTlUMVdBMVlRUTZYWVBXekRra25sTlI4VkNXMGVLbmNqaFVCOHFjaG1nSXExWkIxMmsyWUxkSDlNV2hkMHN4MldmeVZSeEIxZ3JNa0x1ZFNHbXhzbm5EVzV0bmF0a0E?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/estonia-fecha-a-fronteira-com-a-russia-em-1-de-dezembro-apos-alegada-sabotagem/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb25kSklLbEFwckxoQ0Z2NHg3eGhNc1doSW1uMlkwdEJYVlY0aFMwS0E1TGk4OUFkQUhYOGpoYzZfMWpQTm9XMjBMdUtTTmxsdmVuY1lZYndBSGhYbThxQW1odW04QVd3NlhyTkJJQVhvVjZfM0dpTFZ0MWZYWVRjdEh0Mld0TDY4MWd2enNtY25QZ1hoM20xd2I4blRuOGEya2ZfSGJOWTMxdzJvVm9sVk5Qc19DdWVtcWhZdlNrRQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2NyWmZfQ2JEVWNpVnZWVGZkRlo1SlFNNENsYmNZMGFYNW82V0Z1V1U2RmE3dVN1Ql9rZ3FWR3d1VTdHbkpYaTFGbEJCbVN1UGJoNTROUVpqTjVkT2VYaldKc2FYbFQ5YncyUVd1b3BhXzFpVVI4SDlhcGs3eGtPUl9XSjhaajhEbU5mZTdodWN2MV9DWWF4MG5iYVlwc0pPeXFKY09rcFhKM3FQMGxrak9n?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcnltbGR2WWFEaC1MdEZCWHFsSnNwalNBdFAtajdYQXN5WllSbE80ZkJJM2ZIX1FfQW1HbUhPWXlNTU1Tb2tCazFMYVNlQ2RYT29OVThNbnVoS2kyU1FRTWlWeDlQdmdzMTNQNklpQjBpTUgzeVgybmZQS0JndGw5d3Y0bGNqUk1MRjNvZklhQ0JDYjF3MjVfUHdZZHhYQ1dZbXRwVTlBcW5zQzNKbUNPamFvRm9jazhKTzZUWGE2U3l3ckRwaHN3YVJ3TXh2d255SVdn?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc1Q2Z29MNUhJa1B4dFlVZUlVZi1FVHNnUzdkVDJDUEhZRFNpOGJRRWJmdmpHbm5USFVKYi03UklVbUlveHNpVnVqNWNUT0ZGRFA0amtab2RwbUZhZHpPNl9SQlNobTlMdlBVZUdwZHAwdzZ2UjZJN29TRkU2dDhuLS1aREJjU2RUeWNQRkFZVzZtWVhzYlJ4S3hIMnJrcHJjdWc?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZXcxWW1fcTIxUC1ya1hxN185NzJWTnBWUlBIakwtTnB3YXNNN01OWHFITW80Ul9yOGdMYUZKMHgzd0dJUm1xS29vNDNBekVENXdBYjBqU0hFU3Y3MW5CdnRsbWpxN0VWMDF1dC1KWUZwejI1SVphY0FhanFFUkI4d0htd0NjNDF1dXc1MFNGSXVtZ3B6TFdTRW1ZRk5Ya1lqU3UxSEZsWUsxN0ZOOTd0WjhHNUNIb0dkS0E?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/2026/11/15/canada-anuncia-verba-para-fundo-destinado-a-proteger-florestas-tropicais/": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM244R3ZVR19PUFlyUHdSWHZSTHcwakFETmtKNlJ2QzY4WkEzOVVHNG56Z2ZpbTBCajd4MHlLSmU4NFlYQVA1RHlHRmVJWGNZdTlGS2E5WVJfcVg3SGRVN0Rzb2NIdnlwTGdQdXMxakNuMWRzTllxQnR3aGFUMGpCM1ZJWGxjQ01CYnRlU09MYVJzSG4xVENXRDFJTklzcWwtNXVDSldCTVdnQk1oSHF0LU5oZEtUTlNBRHJPODZLWQ?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXdicDlXWkVDQXZqTF9qMmU5MFZQMTg2WmRrUnMxdHRXMmt0c2psdTY4aklRRE9XNklZLXdmVTNRZEs4eTRMbDZvVkZ5RmlKbUpUQmk5d2U3SE8zMFVIbzJjeEFoR1R4bm9YN3A0N3RwWHlNLUJDeDRJaUc1SFRPNWpwWG50ODZDVnluS2RSRGMzYXhuTGQtdXhzbmJiRXZKS2dSdjd6Y2s2c2dzb3l2Z3l3?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQR2xhMGJrUmRibjlEdFFIU3M4M3VmODBNbVZIakhOaDEyYUZGUlVVd0k1NmZjcFNpQm9Lb1N0U2lEUDlVeVh5UGtMNFBnZF84QWhYbzdDU2twb24wTDVqNDV0ZGRFaEQxeS03XzExaXQxY3k3b3p6aXRQMVlNTkpIVUFRMTBBZXJzVVNlV0FWd2Z3c25IbEE4V3BTOTVVXzE0Um5pV3VnV0ctMFdvNmZtX0x3amJZSVZOWkRrc3MzcWd0aEE2M0tPRg?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVEFxN0g1YmtHY09xN0ZwaVBTX2tUR2dicE5pcjhHVWlZTE9yNnFtNjdLT1JfSF9SWDFlR1E4OWxJZExtdEQ5cFBHci1kc2pIUW5fenRKcV8wUktSSU1yZ0dEM053Vkg1eXQtX1hVSWxQWEtBd0pJQS1JZEVCeE5mQVFXNHNKbVdNRkh5aEJjR0pQcHRHVTNuV25LVnlUWWNOQ1BQOFl4OWFfaVY4WFdKNnk4RTdPcTNMU3ZMamMwNA?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPMVZwcV9teE1hRUVPMGcwY1RDOGVvYWJ2RWlFQ1pYYjVWdndITkxJTmctQUNwNDdsaGZlUmx5Y1dqSllqNkFKSmx5TWNfMlVTRFNMdU9fd3JSQTNYWWVkWDhxa1huOFNxcGIwRnJ1YURBNmw3dEVjTmdXM3dlSDgzX2hDcHMtVzRIZHhiQTZwQ0JvX0g3dlh5eHF0Y1BjcmxRX2NFR1dmb19BSEFzcWtGX09KXzl0VW44UWZlanJhaXhsZERHXzlpYW05VDV0V25KWHpNY1hkcXY2eUxIb2NRSFJtSGppQlVNWmtuQUVzVU5WNTQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-19h-2222/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/dois-petroleiros-afundam-se-no-estreito-de-ormuz-apos-colisao-com-minas-navais/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/empresas/energia/detalhe/barragem-de-75-anos-ganha-nova-vida-em-macao-com-aposta-da-edp-no-sol": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://visao.pt/entrevista-sem-agenda/2026-11-15-a-negacao-sobre-gaza-a-negacao-do-aquecimento-global-seria-interessante-perceber-por-que-razao-o-ser-humano-recorre-frequentemente-a-negacao-tenta-proteger-se-de-que/?utm_source=rss&utm_medium=rss&utm_campaign=a-negacao-sobre-gaza-a-negacao-do-aquecimento-global-seria-interessante-perceber-por-que-razao-o-ser-humano-recorre-frequentemente-a-negacao-tenta-proteger-se-de-que": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNmJLRGRCaE5OZ2YwUm1weGFOUlBNOUdfbG9Xa1pCV3hxaUFrZUNXa3BSZll5clZfUzA0b28zLUlNVWRSUURIZUJNUzFub3B3N29MX0ZJRTlxWEdzZDJoQ09lZE1WVldwUENabGpWWkpCUkRwaGF6Y0pueVFlWjhEbTdBWTY3Smx3Z1F2UXVhRXlBY2lHajNHeFJuRDZtMHZXZWxBWXl3YmNYemZYaGZmNTB1bGx1LWVCSC1mM1ZqZw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMijwFBVV95cUxPV3dCSEo4UnpkT0xETXcwWERVdTNKcUlPZFA3VUEzZnJWdmJSbE5QbHNfN1FqdjVxNDIwM082eUxqbzhsSndlSEs5TTJNZzdOTkxxLTlXQkdLUXFKUTBtaDk2aUpNMy1uRVFTU09WMVJqWHpfYXNOT3p4NkpEaE03aFY5SldTUnRpc2pXSlJVNA?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUUo4S3RPUENaU3B3cDV4MlV0a1o3cndRNk9TVC1VbjFncG1LSktsVXJrVVZIMlJfUlA3U01YRmFhaFBNM3cyeER6UFA4MmlZU2h0VWxlVEdSQVpPVlkzeDBSSWx1NVdkYXNRWk93V1dGWDVfRTZjMC1oa3NfQWZTT1VwMTdvMU8wY2JoeFFOWGZPeC1kSkdfaEZEWTEzZFJsempWLWZBTUtDNkF2LWpXUzZjLWZSZw?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeFlSY095NDQySDRVa253RUs4a1RDNmVIRF9XN3FTQ1ZSaXpYMFpJY3VFODBVQUVpUW11eVNqSlpxM2JTeXZraFhMQV9JVFcwRmZUZ21fOVR0M2N4SG5pcjdjbjMwRFFhWkJXcWJiM2dlamdGQVNyc25ubHoyZVpGcmYxZEpwazlpejNTXzVRbHRtVFhXMkR1cA?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/oe2027-ventura-viabilizara-todas-as-propostas-cabiveis-para-menos-custos-com-habitacao-e-combustiveis/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNV9lN3VQQ3h0bTRxN3dqZVgwODFvTmQ1SkdsNlNoTUhPd04xbjZ3NE5TZ3BMV0tsaE1OSGJWam5HTzJzaDdja1dwWlNaM0hHV2M0OWVIa0VqVU5ITXlwNVByYldHbC1GeTJOZmhCd3pva2dub1N2TE1aQjhmcXQtd2NkQi1kVGJYVjJBXzRLNElMdnpKYWEyMXBNTm1wbWVhOVM5eEhjN2s3TDlCQjlaLTdUUGZtUHdtVG1wVy1sRndjRURpcjNJYWRQTjNpMlk?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU1EwWHcyeEhnNElLUWV0eFVjZjRVdXVudGJUbUswWWlnSkxyUUtwVzZJcjhQMWoyTUNkUlVtNmFaclVwTWJtYVJ1RUUtRUs4ZUt6OUtMb20zVWl5R2VrLU9NVVRfQ0ozaHVTS3d2aHROczMtbGF4aUtYcTdnM3ppSmQxdEJCTjZ4WnVsWFpsdGZGZlpvSzZ4Q0lLTHJTTFJpVVNGcXNTdV94aGNPTUJ5ekItMF9EUnNB?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/pais/3084507/oe2027-ventura-viabilizara-todas-as-propostas-cabiveis-para-menos-custos-com-habitacao-e-combustiveis#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/economia/noticia/comboios-regressam-alcantaraterra-segundafeira-2195049": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/factchecks/fact-check-foi-provado-que-a-nanotecnologia-das-vacinas-mrna-afeta-o-esperma/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-18h-2189/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQb2tvOUVwSlR1TExZSFFDWmZ0amRMOFZnLXk3YkpybUoxRzBfcXlpbjhUZjdvTk12U3VDZXBVQTFMZXFHSTkxS2VzWEVKMjlmc1I4TUhTRVBsRzMwYzNpRXM0SlpnM3VvTmlnaUFyY1VFMWx4ckJVUTVqVjB1eXhWdzJGT0lwY2I2bXdBa01HUldpQU1heHM2UWpSMDJLZVVNVkNqSjAxb1lmYmtvOEZubDhLbWlTbU9ydzAxT0FmSXNHd1ZsM2s1RjltOGpMOEpCTHFTZlV6ZnpEZkNLU0paLWYweFc4eE96S1BUbWpR?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXJHcEFuajQ4YV96bmVXUmxVWWNWdlVXdkdWXzZWR1NaV3VSVlFkNVg2N3NsS3hRVk8tMGlNRHp3LTA0cm14XzBnd0M0dGVjRkNKa01XR3FIU2JvT0o1QjNob1A3eVhwUDdqVmlhMjFHamdsLWlQdVVxNkhsbHdaOTdvcUNiTzd1SHFpQ0RUZkNUcVNIMjhUMzkzbDl6aVlZdm9CX1JtX192QzJJVXh0NXJiU1VDa3Y1STFIcg?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzFoXzY0clVJVUFuU2RHQ0RqRnEtdW02WDdQeEdaZEVIZGNPNGRqRnRTTS1PZTVoTERNV0c1dzNqSFNkOHBWOFg0MUNXd1BXTzJzOTlCLTM2WERSa2FkUW5TbWpCR1pYVEpwNUFuTTFYWFlISUlTSVdpWUJvT09RUmJXZnRzNEhIbVZUUmpEb1hrSE9Nb0tmY3lqTUVUV3RFeVFZM1Z5MTJYOGZBMVVWOEE0blo1cHoz?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZ2VVaktmdWlFZmd4TEFINmlsekhFVnlubGM2a0NTN1Nkd1lXWmVzdS1fQnlHY0s0OE5RdXNKVUFvODczVjE4QzU5MnFyRWxjMERrUFpuNURDZ1F2OVZtVk9SOUsyQjBuMEJKbFRTeXlRUzR5SkFzWUNvcWdsV0Z2Qm9Ka1dFdXNIVDNIMk9OYk5EUDk3MkFRNXlIYzNObDFWNDlRRFJBOG1TRDZod09LM19ZeVdzS1c3cFF3?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/2026/11/15/checos-contra-plano-do-governo-de-financiamento-dos-meios-de-comunicacao-publicos/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/factchecks/fact-check-ricardo-sa-fernandes-esta-a-receber-honorarios-dos-manifestantes-das-acampadas/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR2dIVUZfVkY1QXNGUkZpRFI4QXFHTWFKalRfVlJ1NVlSaXA1R2xDVi15ZHNpSi1rWDNNQk8zYjhtaWJpUXBoLV9nT1Nma0pHaVI2SWdGN2staWFYRTNybnNUQ3F6R1lwT19veTVZMXdiSDM2TUs0Q2wwMm16TllzaUZCdzZtUHdIVzRSMEE0NnAyeThVWU92azBEZG4tb3A2QWZzNDZGYlQzRnVtUDN1cXE2YW9UMnhaY2c?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/2026/11/15/eco-da-semana-contas-da-nvidia-ipo-da-anthropic-e-reuniao-trump-xi-putin/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHJJeXp1NjRudXlxYmxWc0RSUnhlSERlZ0k5dXZIOHdIQ3dranVrNkpwd0tvbWZGeExDY1hiNDc1bW5fdW5HVDFIRTUtYWJCX3VqRXM4SnpFODlhallFLVBDZHN6TXRES3VWMGVxZHk5SHhPZnpqTnMyYXFwZE55TkUtVXJ0NmtUUFE5b3JIY0VFUThFQ2QyOThPWjk?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMGFUblhUdDNXbUlidlBRNGpUM0pDN25FeFhyRWZtUWlQd3dCaXJ6X3JTQS12dVhrQ3ZqQUFwcldpZXVTSnhwUkVLeDRiM3c4RW5BdUNzZmdjYWhLVjBMelFkVktJc2JJRXZkZXQ3SlhTUVN3VmU2a3ItY3NBU2VqU1hIN0w1MmNrNGZMRE9vRGNZWm1teDhSVFkzS1FBZGpX?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPNjV4dkRFVkdOMC1Xc0ozblRyc0pFbnVrSTdnWmFEcHlIUnJYZ2dSREM0Z0kzSS04SVRaSXhfT3pJZjA3YVhVdUtuaWIxWFFkSEh6QUtSTGwyY1hXQUItR0RRQ0RXNlNULVdIRFp0ZnY4WmhkZWtibmFMTEw1QmkwOUMtQ002OVA2N01xdkE1S0J0dTFTNmo3SlA5bVhLX2ozeDBadVJrUy1NOVh1RjZON2JlLVB5SGlGUjFNSjhVYmw4QTd1dF9yM3Q0bEdBck1lOXN1RE11WXZmbEU4QXhkOENEVlZaNVU4N1JDbHFLOWljekU?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVDBaM1lGRHVZZnlFTVhaRndHbUdCQjl5OFQzc0lPOEJvWE5ma0JUQ3hxU0FfeWlBSjJTRF96TUlob1d2X3o2VHVuS0hpeWVicXdid3UzMjFYWGp5NFR6NE44MzR1cEtyazBFOTQ5R1FZQkdUYmg5d0hFT3IweFh0MElYeWhEMWV0SU5TU3MxTzZfNWJoTXA1YkFkaWNlcUxWUE1qRG9qZGFKXzl0U2hwclJxbjZ2MFBGNVpWS0FHeEtNa2R6U3FlQTdfbWVTcjZI?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMDZ5QWRlRnc1T0hyT3RWYnVmZGF5U1BtWG5lTlc3Mnh4YWZtbklSRy0zak51V0YxcklqWlZQY1pOZ1RFZENkVUNDeVEyM1JmQWV2Si1CRTJxVmx5dWZMb0x6a2FJTW13ODJkZFFQZGFfQ2ZsZnBrbS00eUt1dXB5OTVNOWNXbmxVRnZ1cTFFaWZFdzBKSUgwRl9xalVRT3BTZFZnNFVQb2ltMnMxckpOeFlyNGZ5bWRYN3N5OFJTYTVzWVpwRGdlSFNqejZBRUxBUXRMVWtpV2VkT0NLeWtUajZCQUJkTXZWMjV4Rnk0a3JTN2tsSWRiQg?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/sociedade/noticia/liderar-escolas-maiores-empresas-200-directores-voltam-sala-aula-2194703": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/convidado-extra/andre-morais-em-11-milhoes-so-1-saberia-o-que-fazer-numa-catastrofe/": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMinwNBVV95cUxNNUthT3liVVJWb3FidG44RFpLWmxxOXlZRHVLdHk0OTFaaU5tdzMxbUN1aGNielFCRFhnamd4ZU5PdWt4bEhyQU9yX2NCMmtTLTBUdGNQSjNEZFlZaWh3NHVVa2syOHZ1bGpkMENPSnd6a3RjbXY4ZHlhTEVXWEpqT0VVSEpnMmxVVGlLcnJmWkRqUlF3VUVHSlp2S29NdGF6WUxnTEtiaDBPODdaVk1CQ2I2cXhWcFU3M0Z2cjVTUUFEMnUyaXJEZEFmTFdoVjZxRmV6SGR4dVJEcG5GZVRPUkh4SkdPbGoxTU81MlEzVUhYc3ZMR1p1NlNqM0hJak83dXVubHdGUTZiN29UWXh6cW02OFFqTHlFR2NwYklGNVlsZkk4aEZLTk1MNEo2VHFuSmRMdjc3YTJnTnJITEtvU2lLbDNSbUs4cjBkbnlack1RaFVCOEg1WXpPY01TU1lBcXp2Y2NpbF9XRHg2RVluRTB0UGVtMHdGQ3NzaTV2TVJVSjdWM1Z4RmRjcTRxRmNGd0lUZzd4Q3F1RG9uNFpn?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/mundo/estonia-vai-fechar-fronteira-com-a-russia-apos-nova-tentativa-de-sabotagem_n1779337": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbEZyWUJ5TE9vT1c2ODJ0N29VUkpDU1FlbGZqaldmVGtBczRFQ18zSUgyNjFSZ085VHlvcDdDVEg0VXVsMnByWUtoQ2lVdGtRdEVTWnBqeEZVdDdRVFlOSUdkQ0lfV21lVFp6SWxlX2tWMmhQN1R5UXFocWVUNWItVm5tUE5BQVItRU8xclo4RG1pek5yZE95a19XRzNLYVZaQlhwOGd6enN6dTNvb0dYeVVnNTR3OTVuX2ZVcnh3?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084479/estonia-pondera-fechar-fronteira-com-a-russia-apos-alegada-tentativa-de-sabotagem#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/economia/orcamento-do-estado-chega-vai-aprovar-medidas-do-ps-de-descida-de-iva_v1779340": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPcWpBOUV6V3Z1WkJfMUd3LVl2QVpSLTdzWkQ5d191SlR5bFZ4bmF3RUhPeVozb3FuQk41T2dWeUNEUll6S3BGRnJBNFB0dDFuR2t4al9YdkNIVWttTno1cHpfd2pRQlh0a1NtSDBGT0RPS2Q3dFVBY0stV0dQcURMWVVjLXZzbHhkVVRSOV9NRzR0SFNKZXpxYlUxUmVmTXRreS1mWWpLWlYtOEJVVHdSZ1k5U01aVXAyNEIxUnVvRWNIemxTWGZIX3k1TmxsYkFYY1BMZFhyVkd0TE56Z1JrZnNYZUQ5VDJG?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMilARBVV95cUxOblA3RUE2YWRXMElsNHdFUGFBTUZ5a1hxYkZUU04wS0Nqd3cxSTJVUE9weTdhZXltNHJSczBlSGxaX1pJT3FtYjBwYlpVM21hWXVQUzlqQ0JHZkd6T083aHc4YUc2dGE0c0d2VnRnWkl3VFI0RE0zaDhDVWxFZFBxcl9yekdEV09sQWI0UnBDSVJOWDdTR2FOSVRPSkNkT2R2NUtNbjBvbjI1ZVp0dm5KTVItcmNHMHliUTBoMDk2UWZNMzBMUUlubjJXWG9CS2t4R254OVZnbFVEVEMwMVRuay1HbUsyalNBeUowNzZLQjdGY1N0X3VSQnZEeGZlU3o5dmM4TUdTN3V4VXU3a3p0ejB5S2NpUmc5TFVkamo0ODBUX19PWnNPbjBmaHc3RTNRb3d2REhJaU1NbTdOcUltQWc5VEF6dXBEWERna044QjJTQlFMbHdveFJsTVY4ZzFiSUZybUdLQnBRQzBTemItNVNqR0laNEFpSFFHcloxekFuRzBzNTZpbW1RSFBiX1V3bWlWV2MzVUQ5LTZNVHhwYVpEdTRyd0p4U1AyQUVHSHJCaGM0d1JwQ0ZtV2NuT1Y3NERCTkNscnR2dFNfdFFzeWdvbTU5WWRHaVpJLVN0NE5GeXE1MWVuY3VNTno2NVY0eFl5RFdZdmctdlN5MXZ2NkM2Q3ppRXZEXzNKM0Qyd2JmUlBX?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/portugal-sobe-no-ranking-dos-paises-com-melhor-desempenho-climatico/": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/pais/3084484/governo-e-coreia-do-sul-reforcam-cooperacao-maritima-e-pescas#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/como-o-escandalo-do-ex-ceo-da-nvidia-esta-a-colocar-pressao-no-secretario-do-comercio-dos-eua": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/especiais/um-plano-para-portugal-o-anuncio/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUWNjYWFob3hNT18zcHNKcF9EbUtENFVORTdUOFBoZnFYNGFuMnRmT3VfTzNmSnlJd1Y0NFBVeHlDZ240M1lmemN2Q1JaVHlmTk1LWXBLY0IxYWk5YXdtX2o2UWhDQnVCdHBEVlFJc3FDQVRQcXRpQ1ZTZEVxZTNsZkN6WWZiYWF2MV9SVTR1OE1IUkhFR3gyamZLTWdGMFBSM2lnRDRQVkthMzhxSXNFay1meElJTEE5VWd3?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaGhZZ0laSlg0U2thUHIwN2M3R2Y3bDJ5Q05DVXV5cjVlVHhqRU9NN1NUOW5FMW5jN2F6bXRwMFhCWWFTd1lBemMwV2gzb0o4N1J0amoya05hWUROc3hUN1JJQm43X1lsUTlGTFFvcExCQTRfYmd5Q09sRFhLYnFvcVBYck5LSFhYb19tX2dOVUtfMjU5dlJQX0F5NEUzV2dzZjRIWjdEU2tSRkJsekVxWDR2RkM?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQbi1rYkVQTGlYRlVIQkpXX1JtSUdfcGFJRXVMNDJpVkZ2eGZDTGFQeHlYeUszRWFlZTBJWUFFbEtYeVZRTDYwR2x6TjlMOVZZN0NIQnJDX0RuQmxXQzhyX2R3SjR4NGgxMGFoa2tlSXhWcmluSUJPZkd4TFFwekhnazZHWjM3QnN5dVp0Q3N6dUVJSURGU1RFRnF6STZzX184aTRSSlNYTHY3M2s1cVpGTXpqb0lYRHp4Y1FLZi1DdjRpcGtITENZNkF6ZlI1SWdYcHhzeVFKblY2NW9INWZkYzZzSVJxXzR4RkxLRjBXNA?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitANBVV95cUxQREhqREd1QlN2a2RVZ25SM1JlUUlKV0g2VHBSeUpXQ1BITk92Uk93N3I0bXJCZUVNT0pXMGh0aGFOTW1OeF85ZGpzNDRsRG5rUVZJdDZubGFOTEJ4Z1JsVThBZDVoMUtvd1VHSGs0X2FfVktBY0tueU5qdXJ1SGtjNThMbzJrNU9mZlFLSWtsX1d6ajVWMzQwNUdkTG9ROTBNUFdZUkpiYzc1Tk13eVAyVDJvV250VHpJci01dW5NSUFTcVlzSU1BVFlpN0pjWWRseDdpT3YwZHRQaW1yQUlyVVV1YVJNOWNxTjNuWTBpUU94bzY1Vld0QXphcmdNREwxUVhhc0ZQbmhWeFVvSlNpSEUtbFg4NEZrNGplRkxiNk5fRktOOHRCS0cyRGZKVUlGV3paWVY1cDMyekpGQUtsMXoxN2VQdTVNaEg0NXA0MUNjbFB0MkRGdTR6MEZoY1lZaDN0N3lMWWdDRHBteU43U2wzVlE4TU5qSU1ia1JUU3hObkpsLUNBNWluRVN4LWttQVNySmExMVFMMDduOTMyaEwtWjd2RjBmZkc4cHJfLW4teDlH?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbExDa0ktb0lCcEtEM3Vmc3lSckg2YXBBV18zM2NKcVlwczBMZlNOSVN5SzFVWUREaDVOQWJxZFZxYS1WVWhuZXptck93RTVQbERoZnJDNWkyY1hYRUdpQ1RYODdPNXhVZnktY2psS1F0NEYyQ2U5LVZnTl9KaEJ2TGl3NnRuSXNEbFJaNGw1RGR1UzRaYVl4dDFfcXR5WjRjdVlxb0ZKcWx4TTV3Tk5PLXU5YUcxMG5WeDdXMGJuYUZUaVp2NFhOcm42ZjYzQVlSR3I5U1JNdzB2TFM1SmMyVEU0UGM0QzI3ckZHSS0xNXVjODRKSGNtbkV3?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084477/espanha-recebe-quase-2200-migrantes-nas-canarias-em-2-dias#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHlHanF1UFRCOXA0TzVEQ1RjbDFZcEF1TWJQaDdmQW12RUJnVDlJbkQxaDFoNTdSdjlDb3BfZkdyb2NWb2dNYkNEV0JfdWZqbWVobW9NSW5RajFvNndnc3huUDQ3QVA3eFJvX21ZMDFVWXFycVV2MDMyMjNBYnJoOFJrelNpNklmQzhHTVFvZThGdl9UYVhBRFFqRmVZSTFldkV3N0JQVFFVRV82UDhSZlln?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/ciencia/noticia/medida-edicao-genetica-surdez-avanca-universidade-gallaudet-manifestase-2194727": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/mundo/noticia/maratona-cimeiras-asia-vai-acabar-trump-xi-putin-podio-2194786": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMikAJBVV95cUxOXzNWR3NrN2tmVmR3Mkd6RVF3T0JhZnMzdGg2bzhxYmhwb0QtOU5kcC1BenhlbEh2RFdNZUhtaGV3TlZnOW0xdi14QjNTcEhvM1ZmbVNqenN4NmF1S1Y5Sm0tcW1vZElaNl9fYTB5bHNRdzdET1M5S0V5S0dicUkxS0dwZFp6bU5VaDlSYWk0c191R05CdU4tY3lvcFJadUY4dmtVYUNYOHU3TnBVYXVPOUk3VjlIM3FnaXVGb09EelJSbEJhY2lmSXN6SXZHQXBHWU5rcHM5WE53SzJTSlhVZjV4bjA4YTZZc2JsTXd1TURiWFZvWVZ4MTM2SDJiOW83WXJ3dTFYYkVwb1dlYnk4QQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/publico-brasil/noticia/cplp-brasil-ajuda-financiar-cinema-lusofono-acordo-propos-segue-papel-2195035": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/tenis/andreeva-e-svitolina-disputam-titulo-das-wta-finals_d1779331": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://healthnews.pt/2026/11/15/comissao-pro-casa-do-medico/#utm_source=rss&utm_medium=rss&utm_campaign=comissao-pro-casa-do-medico": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOW0yUm1jWm1BWTE0ckl4czRYNGVUY1dob25weGIwRE94cTZkWHVZZXlDT1Z5dGtPbkJMaFJRdFhzbXZBWDZ4VTJibG85LVN0R2loc0ZzX1RGYmxNX05qT2NjT0tvaEhhaHJ3T1FqZGVWa1dHZzE2aGJzdnFEMHN3cWVpOWdqdS1lTmdfMTdGU1AteFRDS2w5QUpFSFdPQmE3RmtMcTBYcUNPYTJDb1RoaWFR?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-15h-2517/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQVVWQnVrVkVpenk5Wmg2ejJOOUtkOXluRHhneDQwOGVNckVuRndzSTV5TldjenhaMWxLTHNuR3FzOW81OWZtMXRfSTBOY2ozSGp1VTJrRzVKdWxDMFlQYUVqc2RxQnl1TU5LLW9uQ2N2eTZ3bVZScmhveTROSDl3czlsOEdoMFlvRzNSRkRaTWV5ZTJSakRsaWpUYkt4blBoM2xqQ29WYzc3cFFNTHUya2RfWjZiZ09sWmc?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJOUHQyS215alJURnhtWGIwZm52cHNFeWZxSHdFU183YjNlM3dYRkFMTjVaeUVKWmdoaVRaQWdwQjVPWHVzR0t4MlIzYXdlMXV6VWFaMm9MS1BfcHEtT29kOHdKYjBEd0szWUdsc1o0ZmFCYzFjWFQycFM2RGNKelEyLWUwRW11R2Z5Rm1jV1Rjc2lXTGsycTdnRWtnRDVUTE54WHlULWxBQQ?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivAJBVV95cUxNN0dFVFZRWEZyVFVuN0p2SlpEOGt3WjZMS19vUmtSaTM5V05pX1A2M0stUnRKdi1IeGphUEFyZ01leGtvU3VLYllzVnRiS1ViM1h1VG1SQW5WbVplNXJva2hwcXJjSlhWbzc1TFNzSmY0U3Z5aTFpMDE1MDlfVV9XdEp5YTZhR0lRanJNenlEblRELVZsSGV5YkcxYng0T003YmVUQUdCUm1KaWpTWUFHcGdhUEZtNE9LaElCSHhjR1ZzSXA5Q1NaVzA0eFFRdjd4bmV5MzAxMUd3aHFISk1hbGdiaEIzLUFkMktxSktWa0ZRZnVmc2h3bDBSMlp6WkJaRzFPM2FZbVJ1SG51MUlORC1sUkNXUHZfTDh2d2dWU0ZlTU5veW9Ccm13cE80am5hUDFWbG4tZjlEa0xM?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTljeDNSU3ZVeXZXbm1VdHllR1lRMlA3R3oyVE9pc0FUYzYzOTRvTGt1M1QtaktMdkk4Nl9yWTZQWEFZRjNVUjdNRUxpaTFja0I4ZjlIRjZlU1lwSDJPdmVTc2FzcTA5QTR2VEh0Sy1QbnlJdmRRNDkyOTlSUmZ3NmVBWmdXMEF2OTk5ZWFxbWtDVFZ1eFlablpZM0Y4Y0hrelVXRXN2anVzaWhjakRMcHR2eUN5aW1BZHkw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdG5abDI2S1MwUEE0SWNiUEZQX3k0Z3BqeWRJeXRXOGQwUHhwOGp0Z3V1amVyYTZRcG8tWmRrSUJ1NUM4eGRCZ0hyWmttSHpPYUN1YkhfeFROdmtOQUdRRU5qcTEwbVVzcWlvS0xjRExfZnBiU2dYTVFsUUtMakRHcER6UTZ4ckNEU1QwYnlHUlFyalJISl8wNUhwYmhaSEdSVFhUTGlBYllQUmk1U3hOc0xTTV95YjdmcW9QcTFYYWZhT09jdDNGX2k3aXFTNDVWaDJjekIyT0FQMkFCTVlTbmJvMUFlTXU3MERxY3FxU2podnNZSWFHWlc0VHMxS0NheG1mMDRrbzlQV3FFMmxQVWphNA?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSHJCNjJWcjdldmZaV05HbjdfZkNvZkNLcG9GRDQ2eXBlVndobFh2S2UzSGw0ODRySEd5TmwydlNJcDRlNGZoTUd1QmRGNW1YMTBoME1peXFCZDVtRGpGNW1nWmZvd0dFcUZzLU1ZelZFNlVvMTdrbHdydG55NUpRV2JBYXp6U25EZHFETFNQVk1DS0lsRHZZanZNMGdVemNlX2dlb1RSLUc0MEZ3TFVNaTEzSHNJdExGOFE5cm1CaGQ4ZW5fNV95dHpfRFEzd3JjNW9tOVRpbFE4YXQwdG9z?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/2026/11/15/cabo-verdianos-ja-votam-para-escolher-presidente-da-republica/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOXAyZWxYbjRPTTRkcGhobk5FN2xHVTl4cmxwY0ZsSHFVeE40MGhxZDhVRnNDMzdZdXB6OFJ5UGFpZlhKLUtkRkIxYldvV3ZVQVNnSWNRYlBtZVZUeWNfTDNQRW1KVkJSUDdGdlBoRDk4YWMtNTUzY0MzR2lLQmYwZS1QN0lWZnlFVXRXWnBhMlZtSk9HaVhFdmxOdHYxYnduMTdRM0ptVU5EdXBYSUZj?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOW5MS2xyazdUU1JKcUVZYlZ1dXVJRHFkVHoxNmhuSkRuNWMtc0NiSG1nWG5vdGdRRU5OTm10b29IemJ1UkxubDZYaUdWQWFTT2w3UmRuYk5iak9ib0doajFGSWl4T0NINVAwSXNYS2FIakhOVnVaTzNtSWg4UXNZVkxtVUx5bjlyTjU1RHl3d3NBdUQ3YkZ1NDRUcFJCSkRhV3FVU3FqNGlSZlFGSFR0M2Fn?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/entrevista/portugal-e-olhado-como-uma-das-jurisdicoes-mais-apeteciveis-para-as-acoes-populares/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMixgNBVV95cUxNYjhOQV9yWVNrSldMSFlYeVVaLTdTTVpwa1FmWE5VcE5nYWg1WW14bm83WlMzbkNfMVU2elFxa25RenBxSGc5Ql9mTVJyMjA4d28wMlF5amlNdHY5cGxKLXdIMF9vcHg2ZC1BQk56b0tKUzRURlZKT0RQNXlVUWZjTTMtd0ZmOFVaTHpUckxMQ3lteXhrUXd6a1RTVHF2X2lWVGgzcy1VcnlBY01FNlEyb2twaW9aUXV3NklnSmY3RTd4UFZyQ3VxTWZqalZOczlzVEZTM2tyMzZKSDlGNDZHTHAtM2phWGVMWGh1Tjh4NlhSME5TTmtUMWpUWVQzR0Y4Ump3TGpQa2Rsd2taSVNwb1NDUVpsOXdTbmFDYkZndUhVRlZ1T29zYmZjbTFKMkNiaFAzbW9QSlZQX0lNRkFNS3pZckVBS1J6eGs5cm9GT2tJTkpEMFBwZjB2M2tCSDI0VkdqZTBEZFQwY2ZSWnFqQl8tMFJGYk5EbXdIZ2RhcDJNUjBHazV2MGRpeFZRVnpWbFJzUERVMnhQS1NPZWQ0TWRMOXlYTmg3S1hBSlFodlk2U3JLd0RGeFBVWEV3WktOVC1NRUVB?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/cultura/caminhos-do-cinema-decorre-em-coimbra-ate-ao-proximo-sabado_v1779323": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/2026/11/15/espanha-e-lider-europeu-do-consumo-de-cerveja-sem-alcool/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-14h-2534/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOY1l4b2RTRURtczRoSXdhQm5xRE9nclpScHlFS0NORWltdTV0eUk4elNyMThNRkhlLUhZd0NRZ19seWUxOHhkMkRqel9qUlpKdEdJaHBFcDFWMDBFTmFJZmhqeWE4M1dtSVNvUXczTVNvU002bnIxazVOc0ROdjB5bjA1ZzgwcFlvUzJfRVVLamJNWkJYd2JNRng2S3VqSFp0VjJFMUlsT2h0OTBZd1lOVUhoRmFqRHNZZjhfX3VOVVE5RFJBV1JfZjZMUlBLU0tSRFhr?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNOWdTSnY2M2kydEw1X1Jsc0pPaG1FM0NqNjdSdlNfTGd2cnVKZHJ5QXNEVlpLaEJrdEMxblVxbUJkemZabnk5QzUxZGlMdXhoRm8zWHo2a2lTZk0zb2ljLXdfd1c2azlhYmVabmw3R25WYldYRjZDUmdlRFV0ZG5ERlF6Skd6OUp0bXVYMVRST212dkZZbjZZZ256RjVRVG5LeWtVaW1FR2tibWJyTm1rUnVrX0tjM3pOYXdUY0p0dmMxdmpFS2VYTlNLZXZkeTZWOTh4VlJMd0NockpvR05XR2gwTmZzY3ZmZVlF?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/politica/mai-promete-maior-aumento-de-sempre-para-os-bombeiros_v1779319": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMijgJBVV95cUxNem9NYjl2eWlOeDNuWjJIbWRkQldTUDVwdnUtZXlGNjNVaVFRcHVBeENCTE5XejczR3RKNXlzRlFtbmR4anJYWXNQM3F0NUx6RlFDMS1ZRHdkdVMwQkZLLWd2SnpHSjFuSWEwa3NnMDc2TmhJZUhJc0U2NEV4TzRXSmMxNXR4V1FIbVlqREIzTGRkeHl4bmpCdTNOQ1RVaGhzSk9vQXUtRXV2MUtDanZHVzJzY2ZSdk5wRjYzdFZnRExoZ3NIM0hzUEZQdnZWdlh6cnMxekNVTjlQZG1VZzVtLUNVUU5fS0NHeTVXdG9wT2h3TnNHaXVrNnBCaFZfMGZRTzJnVXhINzlqWEFSUmc?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/mercados/investidor-privado/detalhe/apesar-de-dificil-e-desejavel-separar-contas-da-familia-e-da-empresa": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOekdDYkhONkFZZ0thbC1HSTFwZmRTcGVpZnZNODdBSEg1eFJxS3ZMUWVqZ3VfSGVJV2VTODZPVlV5MVpqS19Sc0tyeVlMVTVNRUhHM0Z6WFZPVzZuN3h6aW9sQTFkbW9oZEdaUVozLUVrZkRrSHhNLW02b2tQZUNJMFI4NmFpMS1uRDVXNndoUGlUbmt3OWtwd1FkbUp0TUZfanNUdlhLT19haVNBamRjUS1Ha014R056?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/economia/3084454/mocambique-e-eau-assinam-acordo-para-impulsionar-comercio-e-investimento#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc3lZblpRMlVNT2dadXJ6WnpnNW1zbEdtUUtJNTZUSU41cGJDQXFYT0dDUlcyOHp6MDFNRU9kQ1hoZHNCblRHTElSQzNPanVickkyT2FZbWZYOWN2MWR2bkJ6NC0tc0w2MXdXSHAxSWFDaVJSdkFoU294ZHNfVzRUSExrNC1ZR0VoR2ppRWZ0aW0xMHZ1NGVGMEp2N3c5cUdMRUZaN1R5anBvaE44QTdJOXBR?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/pais/todos-os-utentes-do-distrito-de-braganca-ja-tem-medico-de-familia_v1779316": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdTE0RFYwTVZydnNlejIzWlNlYTRGMmxpdEFta0tQeldYaUJrMGJZN2p3R3NJY2ljSDhIcThxREJld1Y5a0s2VlRCRVVmZGtqeXUyeGQ1WURfaF9UeVJHMW9PM1owY3h6MjZlM2Z2UXNpRWtjaWZwVGpQbE5rdmRTY0hhWEc4ZmJHUTlnVUNnSDJhV1VRdTdJQmQyVWJrendMTlRjMG9oTDVrTTRENGhN0gGvAUFVX3lxTFB1MTREVjBNVnJ2c2V6MjNaU2VhNEYybGl0QW1rS1B6V1hpQmswYlk3andHc0ljaWNIOEhxOHFEQmV3VjlrSzZWVEJFVWZka2p5dTJ4ZDVZRF9oX1R5Ukcxb08zWjBjeHoyNmUzZnZRc2lFa2NpZnBUalBsTmt2ZFNjSGFYRzhmYkdROWdVQ2dIMmFXVVF1N0lCZDJVYmt6d0xOVGMwb2hMNWtNNEQ0aE0?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHFxUFJTclFKWGZ5aFdTRFdMTWl2U3lmYjBnLU9CQk9zZU9DaXZ6MXY4cUJIU3ROV3Z3RXJTUk5LdVRPV3hzNmNsZi1PTWNtSkl2eWRWdG5PS1lFT3NWUXpmbG16N29McERJRS1SanU5elp0U2FMSDAxb2s0SEdZYkh1SmE5QWNMX1V1ZTdSN09MQjZfb0dIaGJaSEN5WFNGaWZxZkJwc2pUeTRINmg5Wk8zWks1Q254cjNUaTZ2OA?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVHdPOE1kWGY5eDlHUFF0SXdPcFBsNjJWYkJxS2pVajhpREV5bHZEUjBhcDl5TDJ3WU11dEdRb1UwY2trNHFLVTBKVnZFc1RfVGZXMC1QTDU2WlVEWDA1c25HNlc0YWFiYnF2UnNjcXNzeUJCYXBWbzBOakVHNlpabmxOM21Sb3FLMDZNeENIekcxQVdyRVNFZ1llSl9VdUdvdEtSUzYyMGUtd015?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWS03MllEQnVkOGlVelZENE81MTBSYzV3ME9pcTNGYkk5RjEzM2RQb0JZTTBKQkNxOEpfZENicXNCcmpTU0Z6d0hFZzlVQzlHZ1NsWm83VGMxSVItNEV5VVpFMzdSTExISHVrYXNPRm05WUtTQUNhdkxWbmdyaEhzbXRIWjM5bmdoZl9JMS1FN3ZUb3hUODdsR0UwV2VCcDV1MnJraUpETjFPd1RJLXdqYXpyUTNsaVo2YWg2YS1RTjI1RlBYTDJSeDZ3OE5haWhOMjhQOXZPZw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://visao.pt/atualidade/cultura/2026-11-15-tony-carreira-no-porto-a-musica-que-une-geracoes-e-derruba-preconceitos-aqui-em-testemunhos-e-imagens/?utm_source=rss&utm_medium=rss&utm_campaign=tony-carreira-no-porto-a-musica-que-une-geracoes-e-derruba-preconceitos-aqui-em-testemunhos-e-imagens": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYWhPUG40bWpCb2NMSEc1TTlDQ2tyenYtUmFaZU9jNFJBZ3JEX1QxQ3ZKU1NFZ2ZnQWgxZ3A1eUpDdXBJd25HV3JNTmVFbVJRbDNuYjFyN2JtUUpmNUdwblh1YmxBYTBLMmdxckN5dnNoMWQ5Q21wS2l5UzJPSmd1U1dWVC12TzhtRGpfYWZab1NpVzEzU3ZuNGhmSjRZZmVwSGhUNnJ2U3haaXZjTFJLdnJFdDAtSDFZNWc?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/convidado-extra/filipe-duarte-santos-nos-proximos-6-meses-espera-se-que-chova-muito/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeFlzZ0JLU2VXVWdqSzE4VWxzWHUtbUdndFMzSmlLYU5Kb0R4Y1VMV2lIZFNmejVDZ09FSmNjeTBrc0xDNUZQVTRlWS1iWFJ1dGVwZEZQSkxBdXRWZGVWX0ZmUGZBU3M2S1BEbXdPdEJ5SkhMV05XQXVDWkx3Z1NjbUQxQWNtWTF1NDN2Q21nZnVvU0F1UHg5bDQ3STI4QXRZY1gtYnl0bGM0WU1QbDA4?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-17h-2337/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084493/estonia-vai-fechar-fronteiras-com-a-russia-em-causa-ato-de-sabotagem#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084489/aluno-acusado-de-abuso-sexual-acaba-curso-apos-passar-por-3-universidades#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/economia/mundo/americas/detalhe/california-mete-o-imposto-sobre-os-ultrarricos-na-gaveta-e-as-fortunas-respiram-de-alivio": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/2026/11/15/governo-assina-memorando-sobre-cooperacao-maritima-e-das-pescas-com-a-coreia-do-sul/": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://sol.iol.pt/internacional/noticias/estonia-fecha-fronteiras-com-a-russia-a-1-de-dezembro-apos-alegada-sabotagem-militar/20261115/6afa14e30cf235b99ef5106d": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaUY3QjhKd29zdkNZNnlzYlppX1habXhBMFQzYlJfRlUtM0RzcGNhNHRXakwybHo4RnhyVjBCTERlaWV5TGtSWnRxeXZndEk5Rmd2b3RpQXlPdi1nZ2p0S2pzOXcyNFdod1ByUnFMTWdjWVdrSzlnNU1acDdMRkNrMEt0SnFFS0VXYm1pS0Zsdkl2RTREa0FMRXgxemQ4Q2VHRjhrVUJBV1R0ekVMLVk4UdIBsAFBVV95cUxQaUY3QjhKd29zdkNZNnlzYlppX1habXhBMFQzYlJfRlUtM0RzcGNhNHRXakwybHo4RnhyVjBCTERlaWV5TGtSWnRxeXZndEk5Rmd2b3RpQXlPdi1nZ2p0S2pzOXcyNFdod1ByUnFMTWdjWVdrSzlnNU1acDdMRkNrMEt0SnFFS0VXYm1pS0Zsdkl2RTREa0FMRXgxemQ4Q2VHRjhrVUJBV1R0ekVMLVk4UQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTUg0SXRMR014LW55MmdhQy1ORGg1OFF4d3NuNDZyeXEwWjRIYUlsRUJ4VnFZNklsYnV0WXpvNFRFT2liclpzdldaaFBZZVFVazhQbUQ2Zl9IaVN5NlBKaUhpNlp0Y2E5RDZSazU0ZEpadzBpUHk2dmxVUGZpN1NBcjJNMkVMbE1UMUFnZGVVOUVOQ1FDWm0tWmxwZFh2dlRvWUZTaHFPV2VEbl9VQ29MREVneVBBZ3U3eTVNdWgyQkFZRWxHSGt1QnBNVE8zUQ?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNmdvMDBnb0J5TU44Um53cW92dkRyU29Gd3BJWFVOclY4VE5IcDNabWZoR3lYS3h1eEQ0aTM4SkJUcHRhcHdpSHJfaklKc3VSenpOa0xBcXRwZTB3c0d3TVFQcFVpU1FfTzVWVENPTm1nOGVldHlmbnRQZlhNQkpaejdwc25nTHUyTXhBZUxFc0libnZLOFFsT0xfS2hBc1ZDeFp4VEtqbkpoTE5mQXI3MHdaVGY5b1JLZS1tb1pzMGdtRzFXcFg4S1dfSHBxVm1IQWpSOQ?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/2026/11/15/ventura-viabilizara-todas-as-propostas-cabiveis-para-menos-custos-com-habitacao-e-combustiveis/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/economia/financas-publicas/orcamento-do-estado/detalhe/oe2027-ventura-viabilizara-todas-as-propostas-cabiveis-para-menos-custos-com-habitacao-e-combustiveis": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeUZLa1JDWTk5TG10anVvVW9hNG1HVjJwU29SdmdjUzVGOWljejFNMkxObnBRZU5oano4WjRKNjdZUlE4SVJpSXd1TG5SMlNoZ3A3VlRrZWVZZm8yWUExNlV3VjVkRkcyMExGYzZfYkVLZWtENklYSkl6Z2JYQTN6VllURjcyNEZ0cDhETVE1dUFkaVZnMG14ZjFyS001a3loUlV0V1pJV050SmtzWjh1cndqeHVEWVpvXzF3MFp6eTh0T0NGRzBtX1p5SjB5ajJPUnFj0gHTAUFVX3lxTE95RktrUkNZOTlMbXRqdW9Vb2E0bUdWMnBTb1J2Z2NTNUY5aWN6MU0yTE5ucFFlTmhqejhaNEo2N1lSUThJUmlJd3VMblIyU2hncDdWVGtlZVlmbzJZQTE2VXdWNWRGRzIwTEZjNl9iRUtla0Q2SVhKSXpnYlhBM3pWWVRGNzI0RnRwOERNUTV1QWRpVmcwbXhmMXJLTTVreWhSVXRXWklXTnRKa3NaOHVyd2p4dURZWm9fMXcwWnp5OHRPQ0ZHMG1fWnlKMHlqMk9ScWM?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.acorianooriental.pt/noticia/zelenskyy-alerta-para-restricoes-ao-sistema-de-comunicacoes-por-satelite-starshield-382086": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNktIdmRQZU1BVko3UXU5ZlhJT2otTHNtd1k5Z0lUbXVYSFBtQ2Z4WktLWHhxZXY4M2RSRHd5VDV6bzNPemhYcGlLUHJwcVNXdmUxOWNUZC1PcXk3OXBnNDVNcmhuRzNSZEkxMWdwQnNieVhVLXo1VGxXRzBwSjNwWFRNVWtYd1V0TVppbXpLd3RTU1NLZE9EdFZzU0tzZGpISkxhTnBFcnhIV0x3bmZ4QnVFZUJhRi1lcUtNV3pn0gG-AUFVX3lxTE82S0h2ZFBlTUFWSjdRdTlmWElPai1Mc213WTlnSVRtdVhIUG1DZnhaS0tYeHFldjgzZFJEd3lUNXpvM096aFhwaUtQcnBxU1d2ZTE5Y1RkLU9xeTc5cGc0NU1yaG5HM1JkSTExZ3BCc2J5WFUtejVUbFdHMHBKM3BYVE1Va1h3VXRNWmltekt3dFNTU0tkT0R0VnNTS3NkakhKTGFOcEVyeEhXTHduZnhCdUVlQmFGLWVxS01Xemc?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdmNFNmhRS0JrOGFKMzQ1QlVFYjU0SXcxcTJSLXpadHA0cTdzeWtUS3RiX3lMX2FKa2xfQ2d2NnlRQ3g0c1UzbFhDZ2R4dmg3R2tRQUs0TVVxM19JdW0xTlktYWNITTJ6c3NFeTVfQzlWZ1J2ZGlha3YweUh2cUhGQkpjdnl3M3gxRTdaQlhZLWpzRjBkazNFYTVnSUZNaGtiUzJTZ3YyVTRrUllJ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYm5VZDI4TktfSzlWeUhnM3RGUWRNREhDSF9ZTWlVSEJRLUJFVjN1Rjd4V0luMHF1RlZmekNvb3VKZC1xdlBsQ2tmSGUxMVctMHhFSkVEOXlacFBnZU5wSkhmUzhkMDA4MWlPYnZYYmdSTlpkOV9JcDV2YmR2RXNXajRMS1NZXzhkUG9DSGZxMHF6bDdpZDBMekQwOXl6NWpad05MTWhCeUxkU3p1elF1XzB3NElRaHc?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPbnF4UTlRR244MFZJYXF5ZnNKYmU3MlBFWmxrWC1kOXQyUWg1d2xyMnpOMmVSUkhsZXluRHpacktPWjVKMVVOcU9wWUx1dmtfOGJNa0JtcG1nV2d5bXl6SkdsaVJNbWVJVXVpazBDTzd2dkdBR0Q1cGE5SUdxQWtqR0JLM3hiMXFHMnhfUHpFZmVDaHJZTzJ5NFpjYk4wLWgwUmlDWkRFRG13OTJDb0xlSm1UUTNnYjBjeG80OFNWQllMcmphS0pBMzMyT1M2RjVrVTd6ZC1FU3VOTnBlYmkzTWRzWndUZUNrUlJjenk2LXNEdWt2YVRpR1RxUQ?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://cnnportugal.iol.pt/videos/e-comodo-que-se-fale-de-saude-para-se-deixar-a-habitacao-pacheco-pereira-tem-uma-certeza-o-governo-esta-em-desagregacao/6afa3f0b0cf235b99ef51092": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://cnnportugal.iol.pt/videos/ao-manter-ana-paula-martins-montenegro-e-corresponsavel-da-situacao-na-saude/6afa3dd80cf2aafa0453e9a2": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/mercados/detalhe/asf-quer-cortar-irc-das-contribuicoes-de-empresas-para-fundos-de-pensoes": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.noticiasaominuto.com/mundo/3084542/russia-analisa-decisao-da-estonia-de-fechar-fronteira-a-partir-de-01-de-dezembro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/economia/detalhe/habitacao-acampada-de-lisboa-decide-manter-tendas-na-praca-dos-restauradores-ate-sabado": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/2026/11/15/acampada-de-lisboa-decide-manter-tendas-na-praca-dos-restauradores-ate-sabado/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/biden-descreve-zelensky-como-teimoso-e-nao-tao-grato-quanto-esperava-nas-suas-memorias/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxQWW0xRGJCNm5QUGpldHJWV1JURzZkRmdFQXhHa3M5amZ6cnRxZVhZMG1GTFk1RDlTUmZERkdORWVjb1F5MjEwTG5nSnFDdWsxaUFwc19PZW1VMHRfRU13dUZQejdycW94Szl4SHM2bk9tTFFiX0JtNE95TW9vdFdVenZQdkEzeDR6LWpROGMxREhJeGotWWhOaUVUMVBUdw?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOVdQRm02aWFqNm1QcUw5M21pblZhZkgtZVZSVWlzM19iWms4TFI1ZVNxOXpiYzlJeGR0YjVSN2xoTlVVRTM5WGRxY2VZY2VoRkRtQkwxV3VtellXLUptbldYWHR6X21lT1Zpb1dNUGVTak5mWEdkT1lDOTYzMTZUUzhmUFE3aUVESG1aaHBOdTJmX3hRSHhOUWlkUlM5YVY4OXN5OTVoRnNPcHdnTDFPYURqTQ?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/portugal-e-coreia-do-sul-reforcam-cooperacao-na-agricultura-mar-e-florestas/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/ct-da-autoeuropa-reeleita-diz-que-emprego-e-fabrica-sao-prioridades/": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWkpuSDFJLWwyX3lnWlYweVVDUDV0YTlTRmxGNXlVR05yZlg1V0tNaGFhUUtWN2J0WnlfWWhmWWRaOG5oekJtUkVxTGhxY3dJVnVoZWJiaGc4V3BSNUVEM1F6M2xVTW5raWgwXzJMY2dxNFQtdEJMQmNhMUg3SXI1NmZtbVdYMldrZFFfQzBJTVlJM0U4V3R2aUt0bmRTakNpelZZU0FiZVNsaHYyWTQ4SmY0SzdvYXhTSllMNUxQWlZoMU5OcUVVR2o1NWR0ZWVmVzd2MENQWkw?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMimwJBVV95cUxQVVJTMkU1NWFKeXR6RWRJSVUxcmJoVmV4Zjh1SlFPUHV6dlllSjJvbW9SMHdVbmJXZWVoYmNWN1ZYemFiT0h6VUxETG9mRi1tb2duWEVSMk9ucG1jbmJLMmpaOEhpRHFWdXJxbmdDZDJYRUk4UmN3eXJFWlpqMlVxSzVodm95eHpweG9BNmQyb0R6QjFUZVNKTU1fZWVUd3FReC13dlpFY2tWV052dkZOWlE5Q211cEtPcFd6eWxTZmhkWmcwWmZ2alhFR3JOWTBKTGl2cHpQSmdldFotc3VTbjBlUG1BWTFYUGtNWTVoWHpFdnBKN2t0UzNWWDRxRERwbHZudV8td2RPUzBYSjdJR19EWWhhMVFHaFU4?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://jornaleconomico.sapo.pt/noticias/eleicoes-presidenciais-em-cabo-verde-joana-rosa-reconhece-derrota-eleitoral/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-22h-1899/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcURwMkVmQzB2ZTdHV1NxQ2NaelNpd3g4eEZMeG1SQkJ5dHBQdTB4SkpwaXdNd3VuWmVPUkZCMWNHTmJ2NkFRcVA5VlV4OHlDekZBdDRPdkZyY3NPNTlmT3hCWDRDSm1majMzWVZScVZsNU4wVlVUeTNFSDlEdlZ6ZGxhSG9QX2p1cnQ2WHFlWkhGVm9tUkZmRnZ0V0d1ZWFxRThiRzc1b3FhaFNJeG5SNXdtYklPTVpPMzlBSHdyaEtGZm0tSURnOHRSd0tfYmRoTGFCbm5KNE9TWEdlbmxMa0c4dUt3TllreWc?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://eco.sapo.pt/2026/11/15/nuno-melo-contra-turba-de-radicalistas-que-quer-atacar-a-democracia/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.jornaldenegocios.pt/economia/detalhe/habitacao-nuno-melo-contra-turba-de-radicalistas-que-quer-atacar-a-democracia": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/pais/alunos-cegos-sem-aulas-autarquia-nao-assegura-transporte-escolar_v1779387": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.publico.pt/2026/11/15/local/noticia/junta-exigiu-retirada-normas-mercado-natal-proibiam-protestos-rossio-2195059": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/mundo/negociacoes-de-paz-na-ucrania-mediadores-terao-sugerido-cedencia-do-donbass-e-entrada-na-nato_v1779385": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/economia/crise-da-habitacao-diminuiu-a-construcao-em-portugal_v1779384": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNOVAxMzF5eEtQd3lQWVYtUENvUUR5WkJJcUtVVEQ0amlkUkNjcHYtUVFPcWZXa25TNlRCbWswNnlqM2M3YjlvSWRSNHJFU1hYaWtKQTktTkM1SER5MGRQOUd0Q1RaU0NHb2pHM2dGcmVDNXdsSXhrRFdtTlNNQUpWc0pFVVdaTFk5aEdkZW9INEZ1d1RXeW42dmtDbC1SWXNmTC00Y3FlMGM1QUJFOHJGVU1WakhMbm9ycGtFU2xhZU5nSk91MVoyclh6UWp1SXdSbWxRY0NoWkNURnZ0b1dmYw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMigwJBVV95cUxQWldfSWZiMzByQnR1aHhBT2x2X1hHSnhNM1Y3S25wT1Z5QXZXZTlZTTdoenNBbGpCRWo4RlNSTUVHZEZLbjVFdFR2SUVXQkN3LWJsZVEtSWVyanJCMWVCS2xBcE9idzBoV0VxSTYyYmFUS2hvTHJReE91MExpUVl2SE5mb2J4ZU55aTl2NHdfZUZDZzhVblFLSWtfZnFlNmpkaE5iaGxYM0hTSDV6OU1iM05mc3F3andSRWEyTTM1V3B3NUVwMlBlZlo1N2FoaUNvSWJEYklaajFfUFQ2N0ZZekNJOHpEcUxERmlsN0FwMlA5T29ZZFRiNVlEeXVSck9tYTFR?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-21h-1818/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/pais/medicos-de-familia-em-braganca-cobertura-de-100-aos-mais-de-126-mil-utentes-da-uls-nordeste_v1779375": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcVFHc0I5YUVRSVhKMnNnQ0NFVFQyRGhnRnB2ZFdKMGVkaEJWcHN1Zi0ydVB3NW5CWnVMSHNFb09JejhRdHFHcEhqS1ZGNmZzZHJ6U1VHbkxvMTJCTi05MHN4Uzk4Z3FJR0hVTDg4d1dKM1RkUWp3eHdGSXhRZ1lZblU4d2kwQ0o2Nk5ZcFZqb0RvdGFBUVFYZVpPeGtNNGZsZXJqOVNxRzMxZmhvdFNMRUxTWTVFWFN6Vllmdnc4Nk5UM2RsMUxMQVZPSnp1ZzRnUlVJT0diZnR5aEpVYWZQcU5Pbm9seGw5S19Bc0F1aw?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSlpOQW5mYlIzV1pVSzNETktWWGRUWGZKelBERGxVM29hQ3c4TXdCcWtrMGtjRTJFWERIOFlMa3YwcWtCcGpZOEIyOEp5Z3M3SWItMEI4bS1MMENxUDc3RWxiRXdyS3ZQb0lyMzBnMDUwNEdoMUtsOUFwMHR6TXQ5X2xrWXpadXpFdVF6WUJtMDI?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/factchecks/fact-check-donald-trump-recebeu-flavio-bolsonaro-nos-eua-apos-as-eleicoes-brasileiras/": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.rtp.pt/noticias/economia/movimento-acampada-de-lisboa-pretende-ficar-nos-restauradores-ate-ao-fim-da-semana_e1779157": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcmQ4bTQ4U1hIWTctUWowS1VXVVdIR2ViZUd1ZHJGT0RNNkRIVS1wMDg5Z3VEWmE4ZUtNanRzRUtzNTI0NkJwdmFxTTZmQ3Bxb014VkNKZkJZalVKQmluRVZpb0szZXh3dktWY3pNR3YxQkU5VHRwUVFPUmRqNTlkWnRIcGtaX0NSLU5pN3RSY3NET3A0d1VqN2w4VlE4blBmX2hNbG1vNXFPQUNpVGh5TnV5MWxuRWJma2lQam5NWTRDbS1jb2N2M2hWVzJvb1RzVld4Y2FwRm5RbmF5elHSAd4BQVVfeXFMT3JkOG00OFNYSFk3LVFqMEtVV1VXSEdlYmVHdWRyRk9ETTZESFUtcDA4OWd1RFphOGVLTWp0c0VLczUyNDZCcHZhcU02ZkNwcW9NeFZDSmZCWWpVSkJpbkVWaW9LM2V4d3ZLVmN6TUd2MUJFOVR0cFFRT1JkajU5ZFp0SHBrWl9DUi1OaTd0UmNzRE9wNHdVajdsOFZROG5QZl9oTWxtbzVxT0FDaVRoeU51eTFsbkViZmtpUGpuTVk0Q20tY29jdjNoVlcyb29Uc1ZXeGNhcEZuUW5heXpR?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://observador.pt/programas/noticiario/as-noticias-das-20h-2089/": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmdtdXl6Y2NCbVA3bU1BdUU4Z0NSNlFheHd5ZmV6VVExcHNCRlowWnNJSUV2SzhTcFZrbFlwakl2eVltS0hBSlZfeXZhVkdkWjV6SWQ4UEJpenVfeEkxTUFBSjU4UFFhUFlNaE9ab1ZyY2FnR1drQThEWjdlUzFqczBET0IzX3VRNW5QLVpsdjRYVTNKZ1d6bEFnSnRCcVJsWlJ0OGczdVFQM01FTVhNM1NNSlBfT28?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://www.acorianooriental.pt/noticia/raimundo-critica-obsessao-de-privatizacoes-dos-governos-da-republica-e-dos-acores-382083": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://sol.iol.pt/politica/noticias/oe2027-ventura-promete-viabilizar-medidas-para-baixar-custos-da-habitacao-e-dos-combustiveis/20261115/6afa0fd60cf2cb2507aa8b78": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOUWN3WGZHWnFEWWIxZEdTdzFTQU9iLVBGUHBDSnl0UjFaQ3Y2MlVDWVZXcUEyZ3RnV1VDZjE0bmo0c1FRZnRmcC1PbjVpeTB6cEdjNGs3R2dKdnFOS2ZnWExJQi1lQ1BaQmZXd1NBaFdTQzdfUldvLTBDMG5KSExDb2pXZV8wMU1KbjRnRVVZMWFJY2dWVFhJbVF5N1dBdW9ZeGx0SUl4SXVONXpaSFVSOUlPYTJnYS1WcE1Cc2dMWEtCMUZzSmEzMFJXS1haTEh0ZV9CRUlTMktVNWxXZnc?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSFZDejBNT0pfaW5oSzFzazExNERVbEJ6RS1iZG5VOE5LbGxJbFdRaVJkSUtvMzhfWUxXUU9WSGk2RmJlbWxTR2RYZjVkb0FfYW44dG9IWjRCbWREd2RldGx2VVp1S2JYRm5kY2FCS1VveFEtMFlJdmIwbm9Tam1ZQjZPRFRhdWtxWURsRmZwelFoaDNpU3QwVlc0NEtzQ21QcEI5VmJvVFQ4M0s3U3JqZ01udUpsQ211cS1SLTE4UQ?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYWV5Y0JKemhKU25LZmYzN0psT2loUGg2eFp6MEhMdGpvZGM5UzcxRGJ6UFRSZjJLeWNUdF9adjQ4dmtVU2FoeFRYTTB2LTEyYjIxZHdkcFhaVHNuWEhOX0gtUU1rTWQ2al9NRXA0Z0E2Z1Y3NjVQMGV6b3QxMGJxYUgxMUJIbnktWDFCWmRpT25iWmJHaEFhaEJxX1NtNG9yaWZuci0xZzg2WERpOFBLS2d5R181enM2cnNHZ3V3?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3JIbjBZRGdNZTNCcEp0RFB4STBtLXRaUlZaZXE5VlRiZW9vQkVQRGMza2k2eDRwcHhhLUZpZ2FMMzVMY0pPVkdtVUhmNldBeF9tV2tBUjlJZDJxbkp5VFFxV3NtYU5BdVJLeklWSWpFZVpzMlBIMHd5MkN6Rkc5ZVdDUktaM2l2bkI1Qjd4T2VGNEFWa2fSAZYBQVVfeXFMT19ySG4wWURnTWUzQnBKdERQeEkwbS10WlJWWmVxOVZUYmVvb0JFUERjM2tpNng0cHB4YS1GaWdhTDM1TGNKT1ZHbVVIZjZXQXhfbVdrQVI5SWQycW5KeVRRcVdzbWFOQXVSS3pJVklqRWVaczJQSDB3eTJDekZHOWVXQ1JLWjNpdm5CNUI3eE9lRjRBVmtn?oc=5": {
-   "s": "positivo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVFkxVkYyTjBkUnFBNVJxQlNaQ3VycUctd3U0LUhOWU5GdFk1N1owSGU0WTFVTVRKblhuMTNwUlZ2bWdzSXNYcTVaeGhkdzZsUXl1djRYV0htU1Q2LUZreDdJWm0yRUdONlFySkJiX2pMZ1o4YWo0ajlSa2NoMHc3YlpQVDNaNkJBU2dVeGZ5YWJxRzdxUi1pd3RKTUljcDdfRHVPY0lhMDZiQQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOVVkSC1nVWdVWEdubk5JT01NZ1NsWlNtTnMtcWh0M2ZZb0RRYk1CbENLYURnU04tOFRMdS1zbUJyZTVBRllPUEU5dTVRYXhWMVNNejJaX0xoaWVYUzhuaEplUFR4MFNDaHI4Qi1IU1h6VnNndmlIS0hSUkZLSmNwSnRkeHdUbDhKckhtbDI0MzRJN1FlUkI0Rk1kcGwzd1BZd1FkMmh6MNIBpwFBVV95cUxQOVVkSC1nVWdVWEdubk5JT01NZ1NsWlNtTnMtcWh0M2ZZb0RRYk1CbENLYURnU04tOFRMdS1zbUJyZTVBRllPUEU5dTVRYXhWMVNNejJaX0xoaWVYUzhuaEplUFR4MFNDaHI4Qi1IU1h6VnNndmlIS0hSUkZLSmNwSnRkeHdUbDhKckhtbDI0MzRJN1FlUkI0Rk1kcGwzd1BZd1FkMmh6MA?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGdtVUFoVkVMLTJpSndjSE1YS1RfbjVRcFN5X3hXVlN1Q2d0eXVEN2xkQzVwdGtWMUFWZDIwYUFCOUd4U0RaTkN3dkpGUWlKQVFOSmI3WEo0V0dnUkxkS3hETVo3VkRTVGoxTUFXS2t0RThBSXlxclNEZDZ3ajBvcmNBcWxBcjRic0tFRTNwc2ZERF81ekl1dlBiMTBSNFhNN1gwVXdWVdIBpwFBVV95cUxNRGdtVUFoVkVMLTJpSndjSE1YS1RfbjVRcFN5X3hXVlN1Q2d0eXVEN2xkQzVwdGtWMUFWZDIwYUFCOUd4U0RaTkN3dkpGUWlKQVFOSmI3WEo0V0dnUkxkS3hETVo3VkRTVGoxTUFXS2t0RThBSXlxclNEZDZ3ajBvcmNBcWxBcjRic0tFRTNwc2ZERF81ekl1dlBiMTBSNFhNN1gwVXdWVQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYzM0TDNTOVEzd3BvakdfSTdUa2dnU0JMbHotZk1fWnRMZVo2RjRtV2x1VUcxQ1g3Yld5SFZ1eHZ3R3dzQzBLV1dIbGZfSHhFM1VwbVRjNG9NeXlFdFVJd0p1RHRfLVgyV1BUSXU2ZTVSN2NQaXpUdVJGLWlVNnNyakwwLWVFOXNJLUhHaDJkOFR0a1BNVTcwcDdhQlZDcHJHTUxyZ244X0dLLXk1Xzd0UTRzVdIBswFBVV95cUxQYzM0TDNTOVEzd3BvakdfSTdUa2dnU0JMbHotZk1fWnRMZVo2RjRtV2x1VUcxQ1g3Yld5SFZ1eHZ3R3dzQzBLV1dIbGZfSHhFM1VwbVRjNG9NeXlFdFVJd0p1RHRfLVgyV1BUSXU2ZTVSN2NQaXpUdVJGLWlVNnNyakwwLWVFOXNJLUhHaDJkOFR0a1BNVTcwcDdhQlZDcHJHTUxyZ244X0dLLXk1Xzd0UTRzVQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
   "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtbnpGeTBpeC1CTEFPb3Jpb3lVYTctSnVSUHlkSmNzMkJkMUtTNFA4ZzhJdnpGUWNvbEoyMmZ6UXZ4YWZiQnhEdjFQeHJXcEVYQWlBcXNHRGpqX1B4MTNfdlZJeWxXXy1DcXdueTRUcVRrMDNWQ1R2Zy1FeHZZUQ?oc=5": {
    "s": "neutro",
    "d": "2026-11-16",
@@ -1494,34 +59,9 @@
    "d": "2026-11-16",
    "v": 2
   },
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE5kRzNhckxMRHV4RG5BMWdMVTZ4WWVHa0lLNjlYVU9EYTF1RjR6Zld3bm5LX3ZkcmpUZllaRjEzOXV2UmVrcDlCN0RVdEtqQ0l5eUVSZWpEUm9aZkc3UnIwTG5NM21PanNVVl81S0k3VFV4emxwUGc4?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiygFBVV95cUxORVNlS1VjdXdIR3BRb0FabFZIT0hWcjVjVXVudTBRMnhzN3dqMG5UWFRKdTBBQ3JKN1ltY2NyVEE3V244Rk5NODRVdnJibDNQbmo5MUZXdHV5eFl4ZC11VHdXYm9oVlhVMjZONWZZYVNHc1FGVWs2cjU4VkpMNDdkVmo5Tm9FOXFadkVWXzloNjlJZUNiSW5ENVhCdktVYkg5bVEtdS15SWlDamVlTzJ6U1loUXJ2SkVyZGVYUEpBa1h4enlHX1VFaFR3?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeW1MX1ZjdG1VYkNwd3lyWkFhRXNCVnMzRThzdkpyNzlfUVNsaDNvVGF4MVpJWnpXVlFwNTJMYWQwcU5mZ2V2eWNTUlhfdmpfVUcyNEdNcC1NMnJpSi1HN29sU1ZSY3lTTXlfaG1jR2RHWUl6VGRkcjJNczdKamN4RkViaWlOa3dKY0NEQ3BEX2owcUJ1NlMwU3JXeHBHM2tXYWM0cmV5WW40S0xjZFNiTXEtWERsc2ZNUVZzU3Zn?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
   "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhU3NDT21iWERwY0NobVhhWTA1bXA0TjA0b2MwWng3QXJmdUpqRDR3bEFETVg5NG1nczE2N0N6MWs5dUtfQTlDYldSZG1ZRUw0c1A2eUVYZEFGZksta3pfTUhn?oc=5": {
    "s": "negativo",
    "d": "2026-11-16",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelVXWXRicl8wSE4zb3JITXJXcm9SUFpmMUJfOFNhQ05kMHQ3TDZsOUx5MC1rWW9fVlU4Nk00a0xWRmo3YXViWjRDdU01SXVwanItSDROOV9JUVA0bEFiaVNkekdRbmVTRF90SEFZanB2ZkhLZWlnYUhMdk5PajR0alZtbUdzQzVGQTBNX2lYd01nVHRyV0twaGxvLWsxOFBXQTlMbHpENUVpeWZidmRHaTVMbFd1QQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1zWnlxQ3VieVd5QUFndmI0ck1CMUY5MTRYeHY4NFYzekkyQjdDZ3FrUkpnaGlrS1ZwZV9UZHpKR3psNFZzbmd1ZTl0dEIxN19vLW4xZm9Na0dYMzJWdUptMVl4Mi1pTzN5bGhoVEhZZ1hLSG8xS3RV?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
    "v": 2
   },
   "https://observador.pt/programas/e-o-vencedor-e/habitacao-as-autarquias-lucram-e-culpam-o-mercado/": {
@@ -2247,21 +787,6 @@
   "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZ1l6OXY2VG5rcFkzMjlvdFhBTUVfSS1lb2lOaXhWMkVhbGdqc1lqZ1JqVHExVWMwTE1RNHNRN0FoWDNLV3VWMm9pTmgwbFlldXp6TW1qclU1Rkd6dmlDamwxQnpWOW9EVnhUdVdXeDFCbnZpX1JHcktiY2VaNDNfUGhKY3FQYkhpMTlWXzljeVgzR0w2MEdwdjRDTHBjVFZwVFRENFFycENvVEJoOC1YZVR0dUg5cXJrX3I0TW56NURLR0Q4bnp3dU9CQkhLRmZhR2xSZDlja2wxZw?oc=5": {
    "s": "negativo",
    "d": "2026-11-16",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOYXUwS0ljRWRIa05nRG1lOUwyOWRuUEx3ekNhdkVqUnFFMkdkNUFiTU9YR3E4eXBUbkI4Rk9XUnVGX2t0TndkSXZBSmJKZXhJVTdkeWhqcU5udkRld2h6ekN3TUhOeGVZWV9rclQxOEN0LWVlTEZNYjc1djVIX1VHN0xaaDNuZ1NBXzg2cFM3X0ExUS1ZOTdqazd6djRTejh1bkt0YzhtdXNKQ0ZwekZvVXZkOWVvZlVKYmZWZm9pcGhOMnBrWXZ2bFFmWW1hNGFyV2NOZXhBSnk3aS1sZ3B0Z21IWjFiWmR4MllXLV9JajhpaGNISmc?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdGxETm9TeVQtSE40ZmpZb1VTamkyNHFoOFRPcDJlV18ydjFqNUlWNG16OTNwN0dqUW5sclI2VDRreGdpaGtJX0x4QXNDQmNpS3hvRnpCOEY2M281NGdUNElRX3puYUlqa3drbU95ZE5ZSFNLRF9GcWhZWWl4eWpNVm83V2liWGJ6a0ZjdjBkbk4tb05vLUdldEVzNW5GVGt2RVZIMGlJLXlUcDBzeXFsRmt3ckdtQdIBtgFBVV95cUxPdGxETm9TeVQtSE40ZmpZb1VTamkyNHFoOFRPcDJlV18ydjFqNUlWNG16OTNwN0dqUW5sclI2VDRreGdpaGtJX0x4QXNDQmNpS3hvRnpCOEY2M281NGdUNElRX3puYUlqa3drbU95ZE5ZSFNLRF9GcWhZWWl4eWpNVm83V2liWGJ6a0ZjdjBkbk4tb05vLUdldEVzNW5GVGt2RVZIMGlJLXlUcDBzeXFsRmt3ckdtQQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQXBvM2RqUXhzcnJUblQ3T0tWLTNDWDBza2ZnY3hBZTYwZXZQY0xHU2loT0YwMFY1T2w1M1V1RV9kd0VvZm55aXkxc1JiUGNZenZhZ0s3cl9ZY3B3anpCUWIyMTI0cnh0blpTMmhSMlowSkFybEY4YVZWdHliNFp1QVNfS05STnRXcnlmdzZaXzJhU01rVGF6cjMyMmRISllheEhab0h6WWtHYWtHZkkzaXEtLTB6YzVmQWx1T2hYUWVsQQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
    "v": 2
   },
   "https://www.rtp.pt/noticias/mundo/antonio-guterres-pede-cessar-fogo-e-respeito-pela-integridade-territorial-ucraniana_n1779445": {
@@ -3199,16 +1724,6 @@
    "d": "2026-11-16",
    "v": 2
   },
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUHlzMG9QbHFLTWxfak5sWW9lVlFkMkMxdTQwNUxNb3dkclFuY09FNjNwRG9Iamh4ZzZSRWRaT3dSY2xIUjZ0RDlFMGtiZWw0WTBhQ0tOcmtMSXJXaXFFckF0bjZNTXZFNnF4MTNiRmZxQUc3MkJXc1g1MUJTRlJKd0NyRkQwcmFUbUxQYndHUzVKUzhsTmRVN3N3RWVvSnpibW1hUUFSbkYybGh6bnJOVUdaQdIBswFBVV95cUxOUHlzMG9QbHFLTWxfak5sWW9lVlFkMkMxdTQwNUxNb3dkclFuY09FNjNwRG9Iamh4ZzZSRWRaT3dSY2xIUjZ0RDlFMGtiZWw0WTBhQ0tOcmtMSXJXaXFFckF0bjZNTXZFNnF4MTNiRmZxQUc3MkJXc1g1MUJTRlJKd0NyRkQwcmFUbUxQYndHUzVKUzhsTmRVN3N3RWVvSnpibW1hUUFSbkYybGh6bnJOVUdaQQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkoxUUZ3NWRBVzdmbHl6M0tsWl9EVTRmSTBwcDRHWVpPcVhLQ3I3NExrcXVrYjJVLURiV1k1dkw0X2VWQVRfdFo4WHNwNG1zVWMyUU51SEszeGdTX1FsWFVTUTJyQzExQnZHbWpHRTRCU0ExdjRHbS1RVTdNX1dLdGZkalNtbmZYNlNIaTdzRmY3dGhZTW5nV9IBmAFBVV95cUxPZkoxUUZ3NWRBVzdmbHl6M0tsWl9EVTRmSTBwcDRHWVpPcVhLQ3I3NExrcXVrYjJVLURiV1k1dkw0X2VWQVRfdFo4WHNwNG1zVWMyUU51SEszeGdTX1FsWFVTUTJyQzExQnZHbWpHRTRCU0ExdjRHbS1RVTdNX1dLdGZkalNtbmZYNlNIaTdzRmY3dGhZTW5nVw?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
-   "v": 2
-  },
   "https://jornaleconomico.sapo.pt/noticias/habitacao-montenegro-alerta-que-manifestacoes-podem-dar-ideia-errada-do-pais/": {
    "s": "neutro",
    "d": "2026-11-16",
@@ -3552,16 +2067,6 @@
   "https://www.acorianooriental.pt/noticia/nuno-ribeiro-lopes-classifica-estado-da-cultura-acoriana-como-um-desastre-total-382091": {
    "s": "negativo",
    "d": "2026-11-16",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMGhNQ2R5OFZhbnNyZDdaUjBUZWQwS0JvdUxBbzdVTkh4ZFM3WDBjTEVrZTlrUEo4a0dRV0VJMTBYYks4VkFoOWtDZzV4eEhrMEh1MDZHSG9PY1hSM2FJV3RkS2x5dDgxSGxPbTVmREJHRklTSDZ4dHJRSENzY0x4V3JHVi1pX090TmFlYnFlZXByVjZmUVR5djRTQ244bTUxcHdHVlFBY2hIcXlRS281WWhiNXlmejN5Qk9ueg?oc=5": {
-   "s": "neutro",
-   "d": "2026-11-15",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWVJVWUotODQ2TVpYN19jcVdNUHdKUFJabE1jWUliaHRnZHk4UVhqdjRpdXk3SDhpNlQzanFVYzQzd0FsYWpzTWllWnVoUUpmT2dzakVqaWFNdDFfaUQ0VFh0RGVORzduWEU5QXBZWHk3NktpNElHYzg3al80WjMwQUEtalFPNlpVanpIak91dTZMS3F2V1Bvc3hYMzZuSnpwTTVSOWVuS1BiZXZBSGVpZWk3Y0JncTN5dW9wNW9qaXA?oc=5": {
-   "s": "negativo",
-   "d": "2026-11-15",
    "v": 2
   },
   "https://news.google.com/rss/articles/CBMigwJBVV95cUxQcTRPd1BINWZYX2VkQ0N5X0VLOFZKN3BVXzM0cTlwbGl2cnVRMG1udHRwYkM4QU9Hc2Nhck5YeHlTTmRVek94cjBOMWpYX1JreVNvY3F0Nk91UkduSHhEMmo2eGRjaFNPVWlmUERmUEFPMDVLYVBHUjNwOHFyUzBWQ0JIY2NYcFNiNmlENU1MLWZhV3hiclNLa0Q0X1RrSjdrTjduWTZSeVQ1eVBMTjdkWmx2NDFpY2t5RmQ1NUE2UFRHcFB1bkg4X21XeEwxa1VwRlRLSTBGak9zMkkwR1NRa0tkQm5tdWx5XzZudGhqU2JGRmxMTUpWTzhvbUZTSFhJeEhJ?oc=5": {
@@ -108464,120 +106969,6 @@
    "d": "2026-12-20",
    "v": 2
   },
-  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUUhma2NWMlZVSjZxN2lFcDJMNUotYzh4aWJscl9MS3I4QXJFUDQ3TjlHMUJTemowXy05VVkyYVpXR0lDX2dfRFI0c2o3dEFxVW1OS3U2VXUtWk9Lajg4WnZfajk5aE1tNUUza3JGOENoMWNuQWhRRTA3WWx4c2Q5UHZmSUtoRnU2NjFReEpha3luSmRzTzlDb1R5WkZ1cFhQdDBfMWYzb3RxZw?oc=5": {
-   "s": "negativo",
-   "d": "2026-08-23",
-   "v": 2,
-   "h": 1
-  },
-  "https://www.noticiasaominuto.com/mundo/3039862/pelo-menos-uma-pessoa-morreu-no-ataque-com-espada-em-escola-na-suecia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-08-21",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMingFBVV95cUxNUW9UdWFRRTZjXzN5QlNXTGNSNVcxa0U3V3hNdmJPU3lUVGNrbGptRnY0U3RoT1liVGU3ZkdfcklxRXNxUkJmY2JxU0lrUllLTl9zRzVJOGZUd2NiUFlUZkZyUFFGZmtlWXhFblBuNE9vZzl2VHZweHlNZC1DdDA3aHZWVm50ZVZodmJQOTRxU3ZmNGRGUXJ3UXhEQUV1Zw?oc=5": {
-   "s": "negativo",
-   "d": "2026-08-21",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOEY5MjB1eEJQQUQyUFlSQllBNEpWZncyZEt1Z3FEcUxXUVVfdmdqQnpqclBwQ3NtVEpyX05RVXNuUnNzeWZ1YWZqRTRva0Y2NGFDdmJIS2c5UEtBZFpEUUZxa1hweGRMM1AycUpSTjhLRHZOMzhibHlFT2gxanVlMktvbmV0ckdCNkZjVUZYaTVkOTNJelhKcDR3VGdrOHF5MGtYcg?oc=5": {
-   "s": "negativo",
-   "d": "2026-08-21",
-   "v": 2,
-   "h": 1
-  },
-  "https://www.rtp.pt/noticias/mundo/ataque-com-espada-em-escola-secundaria-na-suecia-faz-varios-feridos_n1760810": {
-   "s": "negativo",
-   "d": "2026-08-21",
-   "v": 2,
-   "h": 1
-  },
-  "https://sol.iol.pt/internacional/noticias/ataque-com-espada-em-escola-na-suecia-faz-varios-feridos-uma-pessoa-foi-detida/20260821/6a885df10cf2f6a1a1e74d79": {
-   "s": "negativo",
-   "d": "2026-08-21",
-   "v": 2,
-   "h": 1
-  },
-  "https://observador.pt/2026/08/21/suecia-varios-feridos-em-ataque-com-espada-numa-escola-um-suspeito-foi-detido/": {
-   "s": "negativo",
-   "d": "2026-08-21",
-   "v": 2,
-   "h": 1
-  },
-  "https://www.noticiasaominuto.com/mundo/3039631/varios-feridos-em-ataque-com-espada-em-escola-na-suecia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-08-21",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUFVRNXVlWWNuYUk1bFNIakhCVk5valBwRERGcFA0aTRkSkdya253TW5ENEJ2TFVVTGhsZ2FneUZfUzBaa24xT2VUWjRBMDVGckNabHVJT3pWajlXaEIyRTZpMFhHckdnUEtPbVp4S3Q4WkJQNUhlUnJhTDBOYTVjNEwtV1JKNkRBZDVuWV95WmRPRUnSAZMBQVVfeXFMT1BVUTV1ZVljbmFJNWxTSGpIQlZOb2pQcERERnBQNGk0ZEpHcmtud01uRDRCdkxVVUxobGdhZ3lGX1MwWmtuMU9lVFo0QTA1RnJDWmx1SU96Vmo5V2hCMkU2aTBYR3JHZ1BLT21aeEt0OFpCUDVIZVJyYUwwTmE1YzRMLVdSSjZEQWQ1bllfeVpkT0VJ?oc=5": {
-   "s": "negativo",
-   "d": "2026-08-21",
-   "v": 2,
-   "h": 1
-  },
-  "https://www.dn.pt/internacional/novos-ataques-deixam-nove-mortos-na-ucrnia-e-quatro-na-rssia": {
-   "s": "negativo",
-   "d": "2026-08-23",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWxNVHNma3VxZkJWSUQxZFpiVjBsaGMzUTNZLUVkQnRTemhiU1ZmZmFlalE0eEpSSjZTNGhvTXdXeS1Fd2xNdXpCZFpnZ0VmYlY3SjVHaE9hcEtZX0szWDg2cFNxMUhiTHVGUkxFTExFM0FnVXluTEVhU1JFejBpbHlPd3gzUVhac2dHSGVMWUtXZDJqUTlR?oc=5": {
-   "s": "negativo",
-   "d": "2026-08-23",
-   "v": 2,
-   "h": 1
-  },
-  "https://www.noticiasaominuto.com/mundo/3040205/nova-jornada-de-ataques-deixa-nove-mortos-na-ucrania-e-quatro-na-russia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
-   "s": "negativo",
-   "d": "2026-08-23",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUZxTFZIU1JHQWlZbFBVUUcwMHBEOUZuSGp1ZEZuc0lTV005RFVCX1pOV0oxYzJyOFlRSTI0WVEzUVNyZG81X0pNWTBZYmFzaUFWOTRKckFlS1pfaGlfLVhSUWtSMnl6MXloWW9kTVdQUzlpLUhIZFZ4a21vUUI1MnczZlYxc1I0WUctS0ZuVUlKa2phc0ppTGt5eERFdXJaamZKTlUwWFdNZXBmaGEw?oc=5": {
-   "s": "negativo",
-   "d": "2026-08-23",
-   "v": 2,
-   "h": 1
-  },
-  "https://www.rtp.pt/noticias/guerra-na-ucrania/nova-jornada-de-ataques-cruzados-deixa-nove-mortos-na-ucrania-e-quatro-na-russia_n1761064": {
-   "s": "negativo",
-   "d": "2026-08-23",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzN3clJEVUNnbmRxWDcyaDRGalNDYkdCbkFCSEFGNjNzX05CYUh0REtndHhBb3dkWktTYzZ4Q3VrRnRGdVRhMXdYaFN4VTFMU3FvcjRiS05vX2VXcG95Y2VFNFAzTGVGSk42Sl9CUEJYN05kMTUyX0Q0eGZNcjlva0czS2ZOc0RNNFJBX3h2RXBoR1M2MFJxcy1tY3hoZEItbHNIV3AySnItZDNOVUVCZVNkSzB3SmpUaWZTeDI0LS03N2tIcXNueWxLdU8ySnVsc1d5TGpLRXB1RGpx0gHcAUFVX3lxTFBnM3dyUkRVQ2duZHFYNzJoNEZqU0NiR0JuQUJIQUY2M3NfTkJhSHRES2d0eEFvd2RaS1NjNnhDdWtGdEZ1VGExd1hoU3hVMUxTcW9yNGJLTm9fZVdwb3ljZUU0UDNMZUZKTjZKX0JQQlg3TmQxNTJfRDR4Zk1yOW9rRzNLZk5zRE00UkFfeHZFcGhHUzYwUnFzLW1jeGhkQi1sc0hXcDJKci1kM05VRUJlU2RLMHdKalRpZlN4MjQtLTc3a0hxc255bEt1TzJKdWxzV3lMaktFcHVEanE?oc=5": {
-   "s": "negativo",
-   "d": "2026-08-23",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWcyNnRvaWwxanp6MUdrQWtDWGFFS2F5MDZrR0k4dm5ldnF5dzQ4NE9uMWJrMlM2TXNlUWUzc2U4VVk2d3NxVF84T2J5a2J1a2xSQnBjQ0cxbXdrNUJOekdTVGpIRjM5eURaeFRuTmlrbXIxUHRTLWV0dWJoT1dXcTNtWFlHaEEwdXZ3X2VJV0dHUnd0ZmQwaUdCd0ptYzBKX0lMNzVJQUxhOWtyNlJqSTJmVQ?oc=5": {
-   "s": "negativo",
-   "d": "2026-08-23",
-   "v": 2,
-   "h": 1
-  },
-  "http://pt.euronews.com/my-europe/2026/08/20/ucrania-pelo-menos-nove-mortos-e-33-feridos-em-ataques-russos-a-kiev": {
-   "s": "negativo",
-   "d": "2026-08-20",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3FSZDJZcnN5TDBvaWZUSVRPdkhpc2xuRmFNWmNoNGlEcXhuaG5XQjl5UzE2N2tHXzhPN3NlRkdmQjZLNjlhcXZ3d0JWeElmclVJU29UUlRpYkdiUGxGV1h6Z3BsV1J2dzQta2dyRGtLMlhWeEFiU2lJVHRGc3ZqOVJNTnJHdFpyMTJKaEVWb3lUQU5CdHBDbzQ3WkZUS2xYcThiYWdNWlZwNDZrNkdsQUd3?oc=5": {
-   "s": "neutro",
-   "d": "2026-08-22",
-   "v": 2,
-   "h": 1
-  },
-  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM1hCcE9Lc2FEVnNja2k1RTdIT1U2XzN6Slhrb0N1UXNYYVJwZU1mSWh6MTA0YUpWOHFDSks5TjdHaGJ1SkNnMHNBNnRuZlVvQUxjRHlSRnVSNVYxRWxBMkpQNEtiN0F2a3o1X3JMbnp2WjlJUEkxUGpmWHBWcllLQ25MTEVqUjBJU0Y3N1lvbkd1UjJ5WTlrdmRSazU0emhwQlhic3p1ckNEU0tOQXp3Z3Vwbl93TVJEdlE?oc=5": {
-   "s": "neutro",
-   "d": "2026-08-22",
-   "v": 2,
-   "h": 1
-  },
   "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRnpobFo5cG9RdEZzSzVqc2JsNGVRLWdKVnE2MlVaS3NrR25CLUlWLTE4aWhGQVl3cUMxQ1pkajl2OUVDaDRhNUh0eXNhWUtOWTRJX0xMd3BXY25pZ3BIXzc1eUJ6WThraXNldmJES09ETWk1cGVITEJoRC1YeFZqV2x3b2dJT1F1Rk9nVVBuUVU2bnNGSURmTDRsaThZWFNmVHlaaU56UDRjQWJldnhBN2xGZ21uYXhmQVROYXo2ZGJPSHo4SmNMUE9VT0MzUQ?oc=5": {
    "s": "negativo",
    "d": "2026-12-19",
@@ -108681,11 +107072,6 @@
   "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2NjV2FHcWlSUF94NU9vTEhEcEdsWUNGbk80QkFiY3V0ZFRYSXlFZ3BPNGIyT1RYdGd4SXhzZUJCNW1MMWZzVVV0NmFWYXlNUExmLVNGNlJPWWE0Vm9JSHp4SUZQaFpzM2Mtdjc5ZURPeWUwUWhqNEQwdUJOdU5ZLVdHNW5veVdYanFQYndIRUxDcUZjYjdYdWNVMUkwWk44ZUR3YnJpd0Fza1JCNFE?oc=5": {
    "s": "negativo",
    "d": "2026-12-20",
-   "v": 2
-  },
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IeXNQWENPSG1JcHU5UXJ1c2ZTeV93cGxNeHAxU2x5aU9MQ3VsTlFBWTFMWUdsN0F4c0RkUDNsOTRqVWVFc1ZwM1pjWUNZdE5lRVBQWUo4OXBwbnhXUUFGY2kwZ21RMkhs?oc=5": {
-   "s": "neutro",
-   "d": "2026-08-17",
    "v": 2
   },
   "https://www.noticiasaominuto.com/mundo/3102810/oposicao-garante-que-venezuela-tera-em-2027-um-supremotribunal-renovado-e-democratico#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
@@ -109041,6 +107427,380 @@
   "https://visao.pt/entrevista-sem-agenda/2026-12-20-a-memoria-nunca-volta-exatamente-da-mesma-forma-nos-ate-podemos-achar-que-e-igual-mas-nao-porque-nos-proprios-vamos-mudando/?utm_source=rss&utm_medium=rss&utm_campaign=a-memoria-nunca-volta-exatamente-da-mesma-forma-nos-ate-podemos-achar-que-e-igual-mas-nao-porque-nos-proprios-vamos-mudando": {
    "s": "neutro",
    "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUUhma2NWMlZVSjZxN2lFcDJMNUotYzh4aWJscl9MS3I4QXJFUDQ3TjlHMUJTemowXy05VVkyYVpXR0lDX2dfRFI0c2o3dEFxVW1OS3U2VXUtWk9Lajg4WnZfajk5aE1tNUUza3JGOENoMWNuQWhRRTA3WWx4c2Q5UHZmSUtoRnU2NjFReEpha3luSmRzTzlDb1R5WkZ1cFhQdDBfMWYzb3RxZw?oc=5": {
+   "s": "negativo",
+   "d": "2026-08-23",
+   "v": 2,
+   "h": 1
+  },
+  "https://www.noticiasaominuto.com/mundo/3039862/pelo-menos-uma-pessoa-morreu-no-ataque-com-espada-em-escola-na-suecia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
+   "s": "negativo",
+   "d": "2026-08-21",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxNUW9UdWFRRTZjXzN5QlNXTGNSNVcxa0U3V3hNdmJPU3lUVGNrbGptRnY0U3RoT1liVGU3ZkdfcklxRXNxUkJmY2JxU0lrUllLTl9zRzVJOGZUd2NiUFlUZkZyUFFGZmtlWXhFblBuNE9vZzl2VHZweHlNZC1DdDA3aHZWVm50ZVZodmJQOTRxU3ZmNGRGUXJ3UXhEQUV1Zw?oc=5": {
+   "s": "negativo",
+   "d": "2026-08-21",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOEY5MjB1eEJQQUQyUFlSQllBNEpWZncyZEt1Z3FEcUxXUVVfdmdqQnpqclBwQ3NtVEpyX05RVXNuUnNzeWZ1YWZqRTRva0Y2NGFDdmJIS2c5UEtBZFpEUUZxa1hweGRMM1AycUpSTjhLRHZOMzhibHlFT2gxanVlMktvbmV0ckdCNkZjVUZYaTVkOTNJelhKcDR3VGdrOHF5MGtYcg?oc=5": {
+   "s": "negativo",
+   "d": "2026-08-21",
+   "v": 2,
+   "h": 1
+  },
+  "https://www.rtp.pt/noticias/mundo/ataque-com-espada-em-escola-secundaria-na-suecia-faz-varios-feridos_n1760810": {
+   "s": "negativo",
+   "d": "2026-08-21",
+   "v": 2,
+   "h": 1
+  },
+  "https://sol.iol.pt/internacional/noticias/ataque-com-espada-em-escola-na-suecia-faz-varios-feridos-uma-pessoa-foi-detida/20260821/6a885df10cf2f6a1a1e74d79": {
+   "s": "negativo",
+   "d": "2026-08-21",
+   "v": 2,
+   "h": 1
+  },
+  "https://observador.pt/2026/08/21/suecia-varios-feridos-em-ataque-com-espada-numa-escola-um-suspeito-foi-detido/": {
+   "s": "negativo",
+   "d": "2026-08-21",
+   "v": 2,
+   "h": 1
+  },
+  "https://www.noticiasaominuto.com/mundo/3039631/varios-feridos-em-ataque-com-espada-em-escola-na-suecia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
+   "s": "negativo",
+   "d": "2026-08-21",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUFVRNXVlWWNuYUk1bFNIakhCVk5valBwRERGcFA0aTRkSkdya253TW5ENEJ2TFVVTGhsZ2FneUZfUzBaa24xT2VUWjRBMDVGckNabHVJT3pWajlXaEIyRTZpMFhHckdnUEtPbVp4S3Q4WkJQNUhlUnJhTDBOYTVjNEwtV1JKNkRBZDVuWV95WmRPRUnSAZMBQVVfeXFMT1BVUTV1ZVljbmFJNWxTSGpIQlZOb2pQcERERnBQNGk0ZEpHcmtud01uRDRCdkxVVUxobGdhZ3lGX1MwWmtuMU9lVFo0QTA1RnJDWmx1SU96Vmo5V2hCMkU2aTBYR3JHZ1BLT21aeEt0OFpCUDVIZVJyYUwwTmE1YzRMLVdSSjZEQWQ1bllfeVpkT0VJ?oc=5": {
+   "s": "negativo",
+   "d": "2026-08-21",
+   "v": 2,
+   "h": 1
+  },
+  "https://www.dn.pt/internacional/novos-ataques-deixam-nove-mortos-na-ucrnia-e-quatro-na-rssia": {
+   "s": "negativo",
+   "d": "2026-08-23",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcWxNVHNma3VxZkJWSUQxZFpiVjBsaGMzUTNZLUVkQnRTemhiU1ZmZmFlalE0eEpSSjZTNGhvTXdXeS1Fd2xNdXpCZFpnZ0VmYlY3SjVHaE9hcEtZX0szWDg2cFNxMUhiTHVGUkxFTExFM0FnVXluTEVhU1JFejBpbHlPd3gzUVhac2dHSGVMWUtXZDJqUTlR?oc=5": {
+   "s": "negativo",
+   "d": "2026-08-23",
+   "v": 2,
+   "h": 1
+  },
+  "https://www.noticiasaominuto.com/mundo/3040205/nova-jornada-de-ataques-deixa-nove-mortos-na-ucrania-e-quatro-na-russia#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
+   "s": "negativo",
+   "d": "2026-08-23",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWUZxTFZIU1JHQWlZbFBVUUcwMHBEOUZuSGp1ZEZuc0lTV005RFVCX1pOV0oxYzJyOFlRSTI0WVEzUVNyZG81X0pNWTBZYmFzaUFWOTRKckFlS1pfaGlfLVhSUWtSMnl6MXloWW9kTVdQUzlpLUhIZFZ4a21vUUI1MnczZlYxc1I0WUctS0ZuVUlKa2phc0ppTGt5eERFdXJaamZKTlUwWFdNZXBmaGEw?oc=5": {
+   "s": "negativo",
+   "d": "2026-08-23",
+   "v": 2,
+   "h": 1
+  },
+  "https://www.rtp.pt/noticias/guerra-na-ucrania/nova-jornada-de-ataques-cruzados-deixa-nove-mortos-na-ucrania-e-quatro-na-russia_n1761064": {
+   "s": "negativo",
+   "d": "2026-08-23",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZzN3clJEVUNnbmRxWDcyaDRGalNDYkdCbkFCSEFGNjNzX05CYUh0REtndHhBb3dkWktTYzZ4Q3VrRnRGdVRhMXdYaFN4VTFMU3FvcjRiS05vX2VXcG95Y2VFNFAzTGVGSk42Sl9CUEJYN05kMTUyX0Q0eGZNcjlva0czS2ZOc0RNNFJBX3h2RXBoR1M2MFJxcy1tY3hoZEItbHNIV3AySnItZDNOVUVCZVNkSzB3SmpUaWZTeDI0LS03N2tIcXNueWxLdU8ySnVsc1d5TGpLRXB1RGpx0gHcAUFVX3lxTFBnM3dyUkRVQ2duZHFYNzJoNEZqU0NiR0JuQUJIQUY2M3NfTkJhSHRES2d0eEFvd2RaS1NjNnhDdWtGdEZ1VGExd1hoU3hVMUxTcW9yNGJLTm9fZVdwb3ljZUU0UDNMZUZKTjZKX0JQQlg3TmQxNTJfRDR4Zk1yOW9rRzNLZk5zRE00UkFfeHZFcGhHUzYwUnFzLW1jeGhkQi1sc0hXcDJKci1kM05VRUJlU2RLMHdKalRpZlN4MjQtLTc3a0hxc255bEt1TzJKdWxzV3lMaktFcHVEanE?oc=5": {
+   "s": "negativo",
+   "d": "2026-08-23",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYWcyNnRvaWwxanp6MUdrQWtDWGFFS2F5MDZrR0k4dm5ldnF5dzQ4NE9uMWJrMlM2TXNlUWUzc2U4VVk2d3NxVF84T2J5a2J1a2xSQnBjQ0cxbXdrNUJOekdTVGpIRjM5eURaeFRuTmlrbXIxUHRTLWV0dWJoT1dXcTNtWFlHaEEwdXZ3X2VJV0dHUnd0ZmQwaUdCd0ptYzBKX0lMNzVJQUxhOWtyNlJqSTJmVQ?oc=5": {
+   "s": "negativo",
+   "d": "2026-08-23",
+   "v": 2,
+   "h": 1
+  },
+  "http://pt.euronews.com/my-europe/2026/08/20/ucrania-pelo-menos-nove-mortos-e-33-feridos-em-ataques-russos-a-kiev": {
+   "s": "negativo",
+   "d": "2026-08-20",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3FSZDJZcnN5TDBvaWZUSVRPdkhpc2xuRmFNWmNoNGlEcXhuaG5XQjl5UzE2N2tHXzhPN3NlRkdmQjZLNjlhcXZ3d0JWeElmclVJU29UUlRpYkdiUGxGV1h6Z3BsV1J2dzQta2dyRGtLMlhWeEFiU2lJVHRGc3ZqOVJNTnJHdFpyMTJKaEVWb3lUQU5CdHBDbzQ3WkZUS2xYcThiYWdNWlZwNDZrNkdsQUd3?oc=5": {
+   "s": "neutro",
+   "d": "2026-08-22",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxOM1hCcE9Lc2FEVnNja2k1RTdIT1U2XzN6Slhrb0N1UXNYYVJwZU1mSWh6MTA0YUpWOHFDSks5TjdHaGJ1SkNnMHNBNnRuZlVvQUxjRHlSRnVSNVYxRWxBMkpQNEtiN0F2a3o1X3JMbnp2WjlJUEkxUGpmWHBWcllLQ25MTEVqUjBJU0Y3N1lvbkd1UjJ5WTlrdmRSazU0emhwQlhic3p1ckNEU0tOQXp3Z3Vwbl93TVJEdlE?oc=5": {
+   "s": "neutro",
+   "d": "2026-08-22",
+   "v": 2,
+   "h": 1
+  },
+  "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYUF1UzJWbHFjeXk3N0hTZzBOSEN3NEw0MTZBX0lhR2NJMzlBYVM1aVJHdzZHMTJQX0dkNWlTRGpMVjFFdnF1RDA1VHFENFY3V3BEdTNCYk5OYWtXSVQzUjJZbkQxU1B2UFpwcFdZb241R0hieHMyemljYjJtS2FyTF93dE9JcGN5dGRhRTlfN1J4dVY1UE9YUGdrbjFER24tdExrUlVCZ01DSGdTdTJXXzhYVUxHLXhPMXMxcGRDWHBPMFZNU3R3?oc=5": {
+   "s": "positivo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://jornaleconomico.sapo.pt/noticias/governo-preve-que-portugal-se-aproxime-dos-35-milhoes-de-turistas-internacionais-em-2026/": {
+   "s": "positivo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://www.rtp.pt/noticias/economia/maquinistas-acusam-cp-de-manipular-dados-da-greve_n1786990": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://sol.iol.pt/politica/noticias/andre-ventura-ja-teve-alta-hospitalar-mas-continua-em-recuperacao-apos-cirurgia-urgente/20261220/6b28458e0cf294b9345ee8d1": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://www.publico.pt/2026/12/20/culturaipsilon/noticia/biblioteca-antonio-lobo-antunes-podera-demorar-dois-anos-disponibilizar-acervo-2198890": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiuANBVV95cUxNUjRLdXh5S0htYWNqR1doTTc1YjVWVEdwMWl2X2NIWEJsQkpGTkZVNXhWb3lvVVlScWhOaFdpaXoxZkZTUHVSdFhHTHlMNkt3ZWM2VGl3RWMyR1EwbWdQeWQyNWs1NFVBWEFJWm1VcHZYbEQ5elUtUERXUzM1a2dMYk03YldNSU43WVI1OGU0a0lwb2ljNGQ1OEFBUzNVUndoVnp1TkEwMGRiWXZvUHVzT1MyYTB1d1o0SHRWZHZ4dFpaVl9CMUVEY0NSZjRtcVlYRXphcVo2RlRndXNEUVQ4eEM3R2VOSVlIN2xUdHpYOTFXVkRHazhUaW9hanRyNjJhLU9hdmYzb1daYnNvbmZmQ3lTbGlGbGJhOUl1SjFsaXdzUWJpSEs3Sk56X3ZabTcwVXN6UTFwWmtKOEZ3Ymx2Q0kxMGZ5VHNTMHItaHVGUXFnSTNqVU04RHk3QUp0THVtZmF0ajJkTktqNldoMlRsTEVHdkg5Q21CVThjOFpYZkxDWW1tZk1YNnNjZm1GZzRwc0l6Z2hBVWgySWpJazcyczl4a1huNHlzcVlKTWtJX05ITTBtbEZYaA?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWllfWTRMelFaeV9wNFJnRFVrV2xsOExDV0FidDY2TzdpUzlCN0RqbFFFRVlTdmNBb3ZTWWFUemV1R2tPT3MyV3c1aUhmVmJ3NEtHTWxhRjVqcl9JX21FWmhYMGxVdXZmTEJWcThNb3pvZm02MXltWFJTY3RHb3RCdzZQMTlEWU5BdTg1RjZVdlBiSWdSNHBBY1libkNTenpRUjFUZFlJQ2R6Z9IBpAFBVV95cUxOY29sSS0yQUZZQkUzMzBYWU5fLXlzV0NkX1ZYaHNmTEVXX3NqZGF6Y0Vpd0xWWXJvQkI3VlpiTmk5MG1vakFfMGg1QXFuWWtoSEVXYlBSZlZKc0Z3Z1ZCQl9CcTB1NnBVbG1UOXJXd25zTjJ5NTlNOWo2YlF1QjRzVi1OZ1dieldYZTF4TmRXWmdWYjUzd1Q1V2tsMVFpUlRQTDhTVQ?oc=5": {
+   "s": "positivo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdExHM1ZncTRVaFRUdlJDNm4yVkV3X2J5bnhEamh2cjh3VzhaaEJaNXo1Z1A4RERabklEeVlGX2ptWE9GN2o0VUt6ekVtbF9hZXBvcFBKWm5yRmN4blJ4RVlxc3BWdmF5M3ktNzJKLW56ZUNCck9uNmQ5UGRrTENBLV9QbXR2ODlsSUJZR3AtaGZHdWh3dzRYR0VUNmdkVzBZRFJwY0xic3NTX0FwdVNr?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcXNaVndXazd5U0x1dWRwZEJDLWdMMlRCeEhfQkJuQ2EtZFlJWHBUNXZLbDN3Wnp1NDltVU51RWJzMFM3SU9WLUlJa1hKUHBRYktNSjJkVi1SR1RCS0JnTkxKaE5QWk05eHNHazNLQ0ZGV2JaWXdkRW5jVkY1U0RlZDY5UXZYOFV2cC01aXdqYXRocVVyNGt5ZWlDTVdNM2NOOEE1aDliRzR3czN6bWc?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5IeXNQWENPSG1JcHU5UXJ1c2ZTeV93cGxNeHAxU2x5aU9MQ3VsTlFBWTFMWUdsN0F4c0RkUDNsOTRqVWVFc1ZwM1pjWUNZdE5lRVBQWUo4OXBwbnhXUUFGY2kwZ21RMkhs?oc=5": {
+   "s": "neutro",
+   "d": "2026-08-17",
+   "v": 2
+  },
+  "https://www.noticiasaominuto.com/politica/3102840/be-quer-ouvir-ministros-da-administracao-interna-e-da-justica-e-pj-sobre-jornalista-detido#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://www.publico.pt/2026/12/20/politica/noticia/detencao-jornalista-be-quer-ouvir-luis-neves-rita-judice-director-pj-urgencia-2198982": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUjB2Q2FGZGU2RHVXcVRQc3ZKTFZETTFuc1RKY0staVFLLWFoQ0tNb290LWRpVXNWMDRTcU51Sy1aUVBoa2ZCU2ZJTU9UcHhKSnRvT0xvQmxEdzkyR2U3Q2ZZajJLZWYxYWhHWWNWNWdmU3JaRjJhMjZDTWE2dElaR0hPQ2x6eTlIVWRmX2xZRG1Qb19R?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLVJjTTFxSHFRUjJiWkR4SkFwOFVNclU3a3ZOTEpWLUZCRFp1UHlIMy1KbVJOVmo3aHBUUjJrb1VxN3RQVlRvUTNjbEJnaEoteXRaV1NIeGV6MTRWaHdXNS14QVU0aUdtNWlFbzZSMkdhRTVfVnVPUGhBeG9YTk80ZE1vdnJWMFVmbjdLYlBzSkVJWlVUSXFfNHdlUHlBMDF6cGhkcG1nQUhiX1pnNnJXMEctWTBOU2c?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVHhyNHBwbHZTSXgzTE5BaWowQmU5eWxlSVdRX2Z1aUt3aVNSUWdfN1J0bk5vMHY3N1F5aHEtb0NWMFVXekNSUEcxMklrZE5WZEQxS0xTS1F4VzZDYXg0dGo1MTdXWWoxaENETXZDRXA4ZUlObzNTU0pXMldZTWlWSWNjMlJxRnRIdjhqd2htdHJEUi1XM1BLTmhXVUhta19sSWx4VWx4blFsY1pZYVJDRUFqaFlsSWpS?oc=5": {
+   "s": "positivo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://observador.pt/programas/noticiario/as-noticias-das-23h-2229/": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://observador.pt/2026/12/20/casa-memoria-de-camoes-vai-ter-investimento-de-177-milhoes-e-abrir-como-museu-em-2029/": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://cnnportugal.iol.pt/videos/putin-esta-a-assumir-que-o-seu-inimigo-esta-na-nato-europeia-e-nao-do-outro-lado-do-atlantico-isto-e-gravoso/6b284f000cf29f111c0f77c3": {
+   "s": "positivo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMilgRBVV95cUxOWHc0V1BTSWgycWQ3RGdHVkRMa3pwVDdjU2U1OU9DQk1rQ1hIdmNPRlNiWm5XaFI2QlZoX2V5cGZVVEZEaFpLczB5eGI2S3BTd29aR1RjdFN5VmZuWGpXMDJHbFZTZVdRQ19aV2VieGttTUJ5bDBiRUlOMUw4M29BVVpiSERQZWdVNkNqRk5yNzZSdzNZY0haMkwxMExMRnl4THg4OHBTWDBiQllkSksyajF1Vm1uTVR4V2w3ZWhzMFFQSXM5M0JMeVF1SjZhMWxueFl2MVl0aG0yUHVyUDFDdmoyd1dHUjVVQmFucTVRdDV4elVjWXpnbm9wWHdodWpuQzFERWxhYkhLWDdjcjJZbHVqTGtfWmU5YmtmZXJHLU1YTEVwNUpEQlZSU1hfT2l5SExFZTRFRGMwTHR5TGJ2ZnIzQjB2RUN0MHRiN2xvZVQ5OHVKRzZQT2wtS0R5dUs0eUFjMF9SWXp2MWFzMkMzckNqQ0UxZ242V25qRnlnZmtSRDYwN1c2MXczRnQ2SHd5azR1Uy1sbV9sNmNmQnhZTlY2eHo5ckIwNmdScjAzVk4zNlFYd3pyR0t4MlhiUlYwcmQ4bXZMNlctb3E1M2FrS2l1d1d6YlhXSW5WYllERkhnSjN3OG4xNm9HMGw5bVlqa3otMy1WUGdKeGJiT2d2cHd1TFpHYUkwMGRJM21EeHBpc3ctN0E?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaHNPREFpdUpmQzRpaFpsY3puU011MTVHWTZUZktvRTFBN0FSUlVUcnNlUkFqSVFkLWNKekI4bm9sOHhOUDdRTWZDX0Z1WFk5RzFzWHBkWnBpUkZmSUVwdlhMZW1haFJXcWlTZ0lSemtMOEtWeEtJYjZzNFEtUlRqZU1WQ0hOTzZpSmdKanNFeEVkUko1TjdtdHdfTDhwV2RsQU5iTlpGRnFyUkpLUzlrX3VmYlRPVjljd2Ryb2lkRDRJY0FLM21VbGstbDByWWxxU2gtY0JPNA?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMihAJBVV95cUxQXzl0Ykk1OVhwd1VvZTdhc1pWdzd0OWNDM29ydEtaVm5EWGdXcm9wbVZZdnEzeWMwOHE5VWIyYzNRaU5pSWFrTGlFYTlvNXRoMjNzNC1uNF9oYmNHc0E5dUF0UXBqSm1EN1h3dEtzdzUteVVxQTNfeTd3ZGJMaFlGNnBzOGt6dEU0UzVUYUJIcFl0Uy16MW9remdUWEV5MUM5cnJRWEtwZVpqdzhUcE9DdHR6Qk5MM0xnZFBpMzBoU3hOWVIxSlJmd2k1ZHlOUXpQbTN1VGF5a2c2NVk2dVBXMDB3VThKcHI5c0VEM25jNWRPdm0tVXNUb2ktRmE3eFhwbmlKdQ?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLXBua0QtM0xFNjRZM1ppeVFFMlp5QTd4M0ZGU1NvTkhsMU5vZkNjZXVadEo0cXRZVVB5bzlnNXBYeFdKeFZncUQ2NnQteUNob0xMNUV0cmJvMzBrdkRNbk5idnNURmROVXBXT1RGY0F0ZHJGZVF3N0xQU0tUTzhuaUpzVVpudmhpWlVQUXpzcjF0TkNPNHU2OVR5cVUtQnVYbkdpUUN0Um9PWURxbjAwUE9uMHJreEpHdm1TZkxoWnBiNjh2VDRTbjl4Y3l4dUVO?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://cnnportugal.iol.pt/videos/ainda-nao-temos-militares-europeus-aos-tiros-mas-ja-estamos-em-conflito-aberto/6b284b7e0cf2c0fc744ba64a": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQlY3a1U1bDJMVkhhZ0NyZnlzM3IzbGQ1ekJRNGdTd0NscEE4Rm5sckJoUk5nUG9sRzJfYzFFY2NLSTUwT1JyWVlRaHlFRnpjN1prUlBza2hralQwc2VsNDJxbHB6T2V0UzM4R3poTGNjSkpzTnhpSmRBSW9IYmJQUUUyNHBpdHFPd1VFZmVEUTRwQTJpTFBlU2ZCdHh0QTBqOWc?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://observador.pt/programas/noticiario/as-noticias-das-22h-1918/": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://www.noticiasaominuto.com/politica/3102824/mentalidade-ronaldo-curioso-para-ver-mensagem-de-natal-de-montenegro#utm_source=rss-ultima-hora&utm_medium=rss&utm_campaign=rssfeed": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://cnnportugal.iol.pt/paulo-portas/politica-migratoria/paulo-portas-deportacao-ou-remigracao-so-se-as-pessoas-estiverem-zucas-portas-defende-politica-migratoria-do-governo/20261220/6b28504d0cf22114c912bb94": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOHVhX2ZLSmtISDZXNEFLS1FyMEdBckg5aEhnUllMZS1DMndmMUZOblh1Q2p0dmtYYzJDNnF1ZDRHcTduWXVCZnh2NTM5MGlsTDJhaktZaUMzNldhOTFDZE1mT0RfX3E5Yk0wQlkxLWdNNExneVBQbzJoRm1IMkhHT1ZZcU9mRHlrcFBJUXc5RU9VQk10dWl0OXhZYlg1ZDJ2MU90czBOcFFpU3EtUUVSY0VaYTZmbWQyel9NLVBLRGlUUFdSNHdXV2Nn?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMizgFBVV95cUxNc0l6cmlSVGwya2lBX3VRUWFJcUxYLUJqZk9rWjhkUTdDWGdhZTFMT0VPSlRoMnh4V3ozUG16LW9BUGFXUG50RnVuT0xOZURXc2F5akp0d243VVpOb21YT0x0UWNkOTlDSkdMeVdfRWQ2ZTN3OUpHUjJvaVhoeDZEUXdWd1lLWllxTFlVT2ZqMkR0Wi1YeE5HdXYyWkV6a1pvV1libVZLSUlMdmN1UnhQX19XMlRzMjF1Y0UzZ0xTT2tramFFd3g4RnhZZEctUQ?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5XSlJEMUFJLWUxZlFrQ2t3cUw4bzBLQkpvb3pub1ZzakhzOElTQ3pzVEhrNGF6RW9ldEpnRkJ5WFBUbUU3eXlnS055cjNSZGdZYWRXN1EzM0FFNU5mVXRsUGRJYTRET012TjhSTklBcWw?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNkRWYXpRSFQzdy05MWJRblJiX2d6dU10VFB4M0RMdmtDeTA0TGt2d2F4RUZnUGlpdHNUQXJoYmhoTFZmUnhSTVNsZGplcmtNVkFLWEVFcmFoV2Z6cUVJWTJudnNRMmV0Y3Rqd3J4a3J5MXBTNWFrRHZmaDlYNC0tTkg4czFuY3JlZjZZd1ZDUlBSWlFEZFNRZTlrVkVFRVpZT1VSQ0htVjhfcEY4NkdfNGtQWF9aems1cndkNnBhY0czamhHRGQ5N24yeFdBaW1zMExpQi1ubjRKWFpGX05leGFraGhIUW16TmFkaHN2bVM3OUIxSWo3bHVnRHA?oc=5": {
+   "s": "positivo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://observador.pt/2026/12/20/sergio-godinho-anuncia-segundo-concerto-na-meo-arena/": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://jornaleconomico.sapo.pt/noticias/agencia-para-reforma-do-estado-corrige-problema-de-seguranca-no-autenticacao-gov/": {
+   "s": "positivo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNTnVNcDJ4ZDJveDg5WF9sMkFySTkxSkhXbXVqQmJoM2FyNzdyLW1XMFhZdVQtRWVRSHZjS0NyTGo0MHZCMWZTaVk3UjJBelpudzFxOGVhWDVBb3Bya3RoY2NFRlotWlpZcWkzZkNjOXdXWHdfS1J5dVBOU1RJVF94a1QzdkpqSlNpM2M1Tm9HZGNFUVhPYnp4QWMtWG1Cb3E2TUZrUkJQYTIxamo4U2g3QTdRX1B5VkJwYkdUQ2lZNHRoUkplMEpGODVZU0w0MVhOVmE4eFdfTTd4eTlDa1ZjRHIzQWIwSUZGVDlMcVh5eUJSNEk3aHZseFZpY1doSWhmY3RNMTBaNC02R2c?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNSnFfU0x6OHpyeGtwcmJkbU5jZVFEcG43SGs2MlNnYWNOZVpMSVZXYnhHZGdldXlmTkxzOGhra2M1U2M4U1BOeVgtemxWYmRoZ2RJd211aEF2eGNnNnFHeFpOaDJXQVVCakhUMFptbzFSdEhsZl9ZbEhGd0RBckg3djcwZ0piOVE0c1RJckhqR2VNVzFERklQWmV2cUI2NWo0LUNxczRJQkthV3BXZTJ3SlpyMEpxcDRrZ0tkLURXb2JEbXRXX3A0SV9FVjR3b2J5OWFiUHBpZlh0YWlkYWZ0NngyZUxfOWJoc01KZdIB5wFBVV95cUxQQXliVWNfX0Q0VV90ejluelllb2hLemJmall4NWs2NVJDb0haQ2hBTUNWTTh2MkRKTVcxSnRuNXB5anRrV2NMdERVVlJoNVJVZER2NS1oX0oxOUVyUjNQZlZPaHpUSzZOaXhhLWxGVVR6bUtRRWVJS2VLMmtZNXVUZ3lReWR4Y2Y1amhPWEl6Zmdjd0wyZnJrWGFXSXdDRi1XUUV2Ml9ERE1sODNISnEzbGhlTXZYeFMyUGYzUGdwYzR2Q1gxczlUTXF2NzFrUXRjSXdTdGF6MkZ1VHZNa1BMVWZCdE9BUjQ?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://eco.sapo.pt/2026/12/20/juros-dos-eua-mudam-apostas-nos-mercados-emergentes/": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://observador.pt/2026/12/20/lula-nomeia-um-dos-seus-conselheiros-mais-proximos-para-chefe-da-diplomacia/": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcmJnaTFDd2x1MGhLdVAxMk9jRnJ5aGJQd2hNLWpLaTJRUk9VYXZUd1czck5wWl9HRUNUZndUcUFkSmZVWHdNd2ozdHFzNHhlNURsWTZfS3JNTHMyY2JTT2Z0OEdqQ3pqdVp1QXBRRjNOcFVpX3FPX1J2ZU5Pa0tOeVduZUVkcmF0?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://observador.pt/programas/noticiario/as-noticias-das-21h-1851/": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0NVR3VjVnY5bkxXTlBEZXBtS0VlbWI3WnNkMGlSYzV5aWtJM0ZydXV2OEFZQnl1c3k4OW83R05kOWttWkVuQm50NzdNZjYxcWZYLUpDM3lsdjVxdDJxSUdyMnpvM2RwaFk4dDlhSmlGcG1KYjdUZ3Z3OUdOMWZCMTdXQmwyV1hCT0ZNdVZxVkEtQ3R2dW5OQTQyUGJhTUdNbUttWGVBd0FSX1RSanNOSTlEd0ptLVR0Skw3TVhnZ2Q?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRkJrYWh0a21OV05NMXVZUTcybndSUXE2NFRlM0RXckdXaVRic2FXSTBhb1BZMTJ6ZHhXRVBEUG9temllTjZ3OHh5dUM0RTkydGRNRm1wR29JX2NiNXU4cW1kUllTc2N5eU9saHBScDk2azg2ZTk5UWZWOHFLaWZLT0hYRzN6dGprcVFUNHZKVGRqUmtXNzYxckdhekJFR0ZYNTdkaXdNNDN1U0REa1lyVHJteXdSM0Z5QlZoUmVOM0LSAbsBQVVfeXFMTkVSU2xJWm9ScExveGlSbElILUk0T3ZiN3J3Y0VWOU9SMU5SOVU1WnZ1VUgxT3BXaUJBV0FOUGFnekdERmdhckNWZ2hMTUhPYUJVTkw2VkhHVjBkTDZ2bUc1b05wcF9YYjlwSnpib0RSbVp0M1N4Y05XYUlDQWlEVHZ5WE5rSk44SzhqaG92XzZMSy1INDBjRXhFVXhNaDhxNW95ZUtWU1lLZTdEM2FjNGdlR0ZvZVFwZWFUdw?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNHMydjVYY1NJM0M5QkxqdzhiM2lOVk44b3FpcXEwUGdzVWNYMjdsTWlNbXB6WnQwZjZ1TFZyalJIQmQxZG5nUjZ0ZGluN2RpYWg5VUNydGw0OURpSkVWLUNOSmNmeWNRMTlvMzY0ZGFhSUpwZndIV3VWOGoxcXNVRmJndXhSdXYwaThVdUdXdTJubTdIMFZPTllib2hoRDZWR2tyTlZuU1E0NGJjUlY0OEcyTGhQRUFSLWxPb1pyLVQ?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNLUloaUVNRW45eFZicXFOeXNWUTJqSm1vQjFQT1VtTjNoU1B2TW9ZSTBrQTM3VDQ4WVVIVjQ4NlhtTTZpcDB4S18ycUFMMDFjUzNIN3llRl9OdVh2OFo1akxULW80S0lEXzhqNjlmWFFfU0ZNTVZTVHFfZ2xTYVFMeFFZMFNOOEZvSjhZMzltRFoyQU5zbFVfc3czUFE3dW9TR1pWTEtDcXMzQ19yR1JiekN6VFJfOXJmajlkWkZmZnFNU1o4NXdIY3VNcmcxVmpvaTlYY9IBzwFBVV95cUxOdC1hQ2FaYlpRQk8yOUtUMTg2aUpxQ2ItXzlOTW9FSGNXd3pYZDZvSXBhVUZTN1BQbGRtaEtYdGxaWVBZbi1jRlRUc3J0RnhjV0dGdUl4dkY3ZFRqNll5RGhNWjZEelgyWFcwbU9jb1RkUE5hZlc1QVhXRzd3VHBhQjJBazZRQkI0R2VmV1E1MmZpVG1HSXRxWEhud1B6aWV5cGxWVjFsU2ZiaXFPSm1Hd0lKOElPeHRFNlNQajRrV2V5REF4VjZUVTh4NklBbjA?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMie0FVX3lxTFBCZVF1aDUtOUZuVnVLN3h6dU1NM1U1RXlhb0djOHJuSmRYMk1reXhrS3Fhc0FiNUZfN0tMR0J4NjBOWEpmMjd2OUoydVBEeDRibU9uYW1PU2dPS3diM1E0OUpTNUZ3Q0d6UkxCQ2JCVnRtTDRVM2s2TnlwVQ?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-20",
+   "v": 2
+  },
+  "https://observador.pt/opiniao/os-filhos-que-nao-temos-e-os-imigrantes-que-nao-queremos/": {
+   "s": "neutro",
+   "d": "2026-12-21",
+   "v": 2
+  },
+  "https://observador.pt/programas/noticiario/00h-santa-clara-empata-1-1-com-vitoria-de-guimaraes/": {
+   "s": "neutro",
+   "d": "2026-12-21",
+   "v": 2
+  },
+  "https://observador.pt/opiniao/o-g20-e-a-liberalizacao-do-comercio-internacional/": {
+   "s": "neutro",
+   "d": "2026-12-21",
+   "v": 2
+  },
+  "https://observador.pt/opiniao/casas-aborrecidas/": {
+   "s": "neutro",
+   "d": "2026-12-21",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3M3c3pQTDc2amF5ZWgwa3MtaWUxZ3M4QlhsQnhsR0hHLWZvOGNWR2pKbTlxdkJ2MlRKWE9Ta3VnTG1YeVY3N2lfYXI5NElqSjczdWcxX2Fad0F6SXJMdmVoSUMtSmVFQWVpRjQwN0R2NFdYQU5Md1FDSHV4SjdnNw?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-21",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5TVWkwMV9maDJmbjBySENIRk0wc2ROcWVCQnByQW9XZUhLcFc5TkFDenozMks3d2ZFWXEzUU5nWjRyYWN6UC05akdQZU1WVTM0U1ZYenlfOEFOT19EOHRJa1lCcVpobk0y?oc=5": {
+   "s": "negativo",
+   "d": "2026-12-21",
+   "v": 2
+  },
+  "https://eco.sapo.pt/opiniao/carreiras-primeiro-s-a/": {
+   "s": "neutro",
+   "d": "2026-12-21",
+   "v": 2
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc0ZhUFpEOXJUWVBTd0dwMHdhRnp0QWtzcmczcS1PelB3VEdjUFdiRnBHbk9ZUk9MMWhGNld6bWpnbnBiZ1lXNXBqN2xZZzRaeV9aMThBUmlOdzVWWFpUN0IxTVZhMDhtTHY0SjZJNS1vYXROcWQ5LUlKU2tmVjVMdWVxR2NWNy1ya09hQU5QSWJJNEx6c0l4ZU9YTk5RQ3JYcWx1cGNmSTVrQXJPb2htMDlvOA?oc=5": {
+   "s": "neutro",
+   "d": "2026-12-21",
    "v": 2
   }
  }
