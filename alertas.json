@@ -1,12 +1,63 @@
 {
- "atualizado": "2026-12-21 01:05",
+ "atualizado": "2026-12-21 09:30",
  "dia": "2026-12-21",
- "corte": "01:05",
- "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 01:05, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "corte": "09:30",
+ "dias_base": 27,
+ "regra": "Tempestade quando a contagem do dia, até às 09:30, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [],
- "momentum": [],
+ "momentum": [
+  {
+   "area": "Trabalho, Solidariedade e Segurança Social",
+   "hoje": 28,
+   "mediana": 20,
+   "limiar": 64.5,
+   "excesso": 8,
+   "variacao_pct": 40,
+   "dias_base": 27,
+   "tempestade": false
+  },
+  {
+   "area": "Infraestruturas e Habitação",
+   "hoje": 21,
+   "mediana": 15,
+   "limiar": 32.8,
+   "excesso": 6,
+   "variacao_pct": 40,
+   "dias_base": 27,
+   "tempestade": false
+  },
+  {
+   "area": "Administração Interna",
+   "hoje": 16,
+   "mediana": 12,
+   "limiar": 26.8,
+   "excesso": 4,
+   "variacao_pct": 33,
+   "dias_base": 27,
+   "tempestade": false
+  },
+  {
+   "area": "Negócios Estrangeiros",
+   "hoje": 11,
+   "mediana": 10,
+   "limiar": 24.8,
+   "excesso": 1,
+   "variacao_pct": 10,
+   "dias_base": 27,
+   "tempestade": false
+  },
+  {
+   "area": "Saúde",
+   "hoje": 11,
+   "mediana": 10,
+   "limiar": 21.9,
+   "excesso": 1,
+   "variacao_pct": 10,
+   "dias_base": 27,
+   "tempestade": false
+  }
+ ],
  "historico": [
   {
    "data": "2026-08-11",
