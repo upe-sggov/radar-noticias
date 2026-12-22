@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-22 13:55",
+ "atualizado": "2026-12-22 20:25",
  "dia": "2026-12-22",
- "corte": "13:55",
+ "corte": "20:25",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 13:55, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 20:25, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [
   {
    "area": "Primeiro-Ministro",
-   "hoje": 31,
-   "mediana": 9.0,
-   "limiar": 25.3,
-   "excesso": 22.0,
-   "variacao_pct": 244,
+   "hoje": 55,
+   "mediana": 19.5,
+   "limiar": 50.6,
+   "excesso": 35.5,
+   "variacao_pct": 182,
    "dias_base": 28,
    "tempestade": true
   }
@@ -20,21 +20,31 @@
  "momentum": [
   {
    "area": "Primeiro-Ministro",
-   "hoje": 31,
-   "mediana": 9.0,
-   "limiar": 25.3,
-   "excesso": 22.0,
-   "variacao_pct": 244,
+   "hoje": 55,
+   "mediana": 19.5,
+   "limiar": 50.6,
+   "excesso": 35.5,
+   "variacao_pct": 182,
    "dias_base": 28,
    "tempestade": true
   },
   {
-   "area": "Economia e Coesão Territorial",
-   "hoje": 44,
-   "mediana": 42.0,
-   "limiar": 89.4,
-   "excesso": 2.0,
-   "variacao_pct": 5,
+   "area": "Justiça",
+   "hoje": 65,
+   "mediana": 64.0,
+   "limiar": 142.6,
+   "excesso": 1.0,
+   "variacao_pct": 2,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Ambiente e Energia",
+   "hoje": 35,
+   "mediana": 34.5,
+   "limiar": 74.5,
+   "excesso": 0.5,
+   "variacao_pct": 1,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1548,9 +1558,9 @@
   {
    "data": "2026-12-22",
    "area": "Primeiro-Ministro",
-   "hoje": 31,
-   "mediana": 9.0,
-   "limiar": 25.3
+   "hoje": 55,
+   "mediana": 19.5,
+   "limiar": 50.6
   }
  ]
 }
