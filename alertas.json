@@ -1,70 +1,59 @@
 {
- "atualizado": "2026-12-21 22:59",
- "dia": "2026-12-21",
- "corte": "22:59",
+ "atualizado": "2026-12-22 03:12",
+ "dia": "2026-12-22",
+ "corte": "03:12",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 22:59, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 03:12, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [
-  {
-   "area": "Justiça",
-   "hoje": 136,
-   "mediana": 67.5,
-   "limiar": 131.3,
-   "excesso": 68.5,
-   "variacao_pct": 101,
-   "dias_base": 28,
-   "tempestade": true
-  }
- ],
+ "tempestades": [],
  "momentum": [
   {
-   "area": "Justiça",
-   "hoje": 136,
-   "mediana": 67.5,
-   "limiar": 131.3,
-   "excesso": 68.5,
-   "variacao_pct": 101,
-   "dias_base": 28,
-   "tempestade": true
-  },
-  {
-   "area": "Administração Interna",
-   "hoje": 66,
-   "mediana": 54.5,
-   "limiar": 103.4,
-   "excesso": 11.5,
-   "variacao_pct": 21,
+   "area": "Cultura, Juventude e Desporto",
+   "hoje": 5,
+   "mediana": 3.0,
+   "limiar": 11.0,
+   "excesso": 2.0,
+   "variacao_pct": 67,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Presidência",
-   "hoje": 31,
-   "mediana": 22.5,
-   "limiar": 31.4,
-   "excesso": 8.5,
-   "variacao_pct": 38,
+   "area": "Agricultura e Mar",
+   "hoje": 2,
+   "mediana": 0.5,
+   "limiar": 8.5,
+   "excesso": 1.5,
+   "variacao_pct": 300,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Reforma do Estado",
+   "hoje": 2,
+   "mediana": 1.0,
+   "limiar": 9.0,
+   "excesso": 1.0,
+   "variacao_pct": 100,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Trabalho, Solidariedade e Segurança Social",
-   "hoje": 83,
-   "mediana": 75.5,
-   "limiar": 173.4,
-   "excesso": 7.5,
-   "variacao_pct": 10,
+   "hoje": 3,
+   "mediana": 2.5,
+   "limiar": 10.5,
+   "excesso": 0.5,
+   "variacao_pct": 20,
    "dias_base": 28,
    "tempestade": false
   },
   {
-   "area": "Infraestruturas e Habitação",
-   "hoje": 71,
-   "mediana": 65.5,
-   "limiar": 141.1,
-   "excesso": 5.5,
-   "variacao_pct": 8,
+   "area": "Saúde",
+   "hoje": 2,
+   "mediana": 1.5,
+   "limiar": 9.5,
+   "excesso": 0.5,
+   "variacao_pct": 33,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1567,6 +1556,13 @@
    "hoje": 136,
    "mediana": 67.5,
    "limiar": 131.3
+  },
+  {
+   "data": "2026-12-21",
+   "area": "Presidência",
+   "hoje": 33,
+   "mediana": 23.0,
+   "limiar": 31.9
   }
  ]
 }
