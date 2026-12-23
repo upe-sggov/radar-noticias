@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23 13:55",
+ "gerado": "2026-12-23 19:30",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -1024,12 +1024,6 @@
    "pct": 50,
    "lado": "positivas"
   },
-  "2026-12-22|Justiça": {
-   "texto": "No dia 22 de dezembro de 2026, a área da justiça registou múltiplos acontecimentos de natureza penal e administrativa. Destacaram-se a condenação de um médico de Maradona a dez anos de prisão, acompanhada de outras penas de prisão para médicos, psiquiatras, psicólogos e enfermeiros envolvidos no caso, por homicídio ou homicídio negligente. Adicionalmente, verificou-se a reabertura de uma investigação por burla financeira envolvendo Duarte d'Orey pelo Ministério Público. Observou-se também a detenção e condenação de um jornalista, um médico esmurrando um passageiro em voo, um indivíduo por tráfico de droga, e um grupo de indivíduos por tráfico de estupefacientes. A nível institucional, o Tribunal de Contas confirmou o passivo de 656,5 milhões de euros do Grupo SATA.",
-   "n": 37,
-   "pct": 83,
-   "lado": "negativas"
-  },
   "2026-12-22|Agricultura e Mar|+": {
    "texto": "No dia 22 de dezembro de 2026, o Ministério da Agricultura divulgou uma declaração enfatizando a importância da coesão territorial para reforçar a competitividade do setor primário nacional. Paralelamente, foi lançado um concurso de apoio financeiro a projetos agrícolas, com um limite máximo de 400 mil euros por candidatura. Adicionalmente, a Universidade X promoveu a adoção de tecnologias de drones para otimizar a gestão agrícola. Não obstante, verificou-se um acontecimento atípico na China, com a sobrevivência de um panda totalmente branco, embora não relacionado com a área governativa portuguesa. A animação \"A Raposa e a Lebre Salvam a Floresta\" foi também noticiada pela RTP Notícias.",
    "n": 5,
@@ -1042,10 +1036,22 @@
    "pct": 56,
    "lado": "positivas"
   },
+  "2026-12-22|Justiça": {
+   "texto": "No dia 22 de dezembro de 2026, a área da justiça registou múltiplos acontecimentos de natureza penal e administrativa. Destacaram-se condenações de profissionais de saúde, nomeadamente médicos e enfermeiros, pela morte de Diego Armando Maradona, com penas de prisão que variaram entre três e dez anos, em múltiplos processos judiciais. Paralelamente, verificou-se a reabertura de investigações por alegada burla financeira, com destaque para o caso de Duarte d'Orey, e a confirmação de condenações em processos desportivos, como o referente a Rubiales. Adicionalmente, registaram-se detenções de figuras públicas por corrupção, como o ex-presidente da Câmara de Belgrado e o ex-primeiro-ministro sérvio, bem como condenações por crimes de violência física e tráfico de droga, incluindo a apreensão de mais de 630 doses de estupefacientes pela GNR.",
+   "n": 39,
+   "pct": 84,
+   "lado": "negativas"
+  },
+  "2026-12-23|Primeiro-Ministro": {
+   "texto": "No dia 23 de dezembro de 2026, o Ministério Público deduziu acusações contra um manifestante no âmbito de protestos pela habitação, centrados na habitação do Primeiro-Ministro, Luís Montenegro. O indivíduo é acusado de incitar à violência contra a residência do chefe de governo, tendo sido formalizada acusação por ameaça agravada e, em alguns casos, por incitamento a danos contra o imóvel. O caso concreto envolve um manifestante que, durante um protesto pela habitação, terá apelado a um ataque à casa de Montenegro, resultando na perda potencial da sua autorização de residência. O tema dominante é a desordem pública e a ameaça à integridade física de figuras políticas, no contexto de protestos sociais.",
+   "n": 13,
+   "pct": 76,
+   "lado": "negativas"
+  },
   "2026-12-23|Trabalho, Solidariedade e Segurança Social": {
-   "texto": "No dia 23 de dezembro de 2026, registaram-se múltiplos acontecimentos de natureza laboral e social que afetaram diversos setores da administração pública. Destacam-se a greve dos maquinistas da CP e da MTS, com adesão plena e supressão de 166 comboios urbanos de Lisboa até às 12h00, e a greve da higiene urbana em Lisboa, com serviços mínimos decretados. Adicionalmente, foi confirmada a subida da idade da reforma para 67 anos em 2028 e verificou-se um corte nos apoios da Segurança Social a trabalhadores com salários em atraso, com reduções que atingiram milhares de euros. O tema dominante é a instabilidade laboral e as implicações sociais de decisões governamentais e negociações sindicais.",
-   "n": 32,
-   "pct": 81,
+   "texto": "No dia 23 de dezembro de 2026, registaram-se múltiplos eventos laborais e de serviços públicos que geraram forte cobertura mediática negativa. Destacaram-se greves de trabalhadores dos Casinos Lisboa e Estoril, com paralisação prevista para sexta-feira e 1 de janeiro, motivada por questões laborais. Adicionalmente, ocorreram greves de maquinistas da CP e do Metro Transportes do Sul, suprimindo um número significativo de comboios urbanos de Lisboa, e greves de trabalhadores da higiene urbana na Câmara de Lisboa, com serviços mínimos decretados pelo Colégio Arbitral. Um tema dominante foi a perturbação de serviços essenciais em Lisboa, nomeadamente transporte público e recolha de lixo, em períodos de grande procura, acrescido de cortes anunciados na idade da reforma e apoios da Segurança Social.",
+   "n": 47,
+   "pct": 83,
    "lado": "negativas"
   }
  }
