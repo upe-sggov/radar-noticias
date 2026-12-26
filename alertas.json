@@ -1,32 +1,21 @@
 {
- "atualizado": "2026-12-26 12:54",
+ "atualizado": "2026-12-26 18:48",
  "dia": "2026-12-26",
- "corte": "12:54",
+ "corte": "18:48",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 12:54, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 18:48, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [
-  {
-   "area": "Primeiro-Ministro",
-   "hoje": 20,
-   "mediana": 4.0,
-   "limiar": 12.9,
-   "excesso": 16.0,
-   "variacao_pct": 400,
-   "dias_base": 28,
-   "tempestade": true
-  }
- ],
+ "tempestades": [],
  "momentum": [
   {
    "area": "Primeiro-Ministro",
-   "hoje": 20,
-   "mediana": 4.0,
-   "limiar": 12.9,
-   "excesso": 16.0,
-   "variacao_pct": 400,
+   "hoje": 27,
+   "mediana": 16.0,
+   "limiar": 42.7,
+   "excesso": 11.0,
+   "variacao_pct": 69,
    "dias_base": 28,
-   "tempestade": true
+   "tempestade": false
   }
  ],
  "historico": [
@@ -1541,13 +1530,6 @@
    "hoje": 55,
    "mediana": 19.5,
    "limiar": 50.6
-  },
-  {
-   "data": "2026-12-26",
-   "area": "Primeiro-Ministro",
-   "hoje": 20,
-   "mediana": 4.0,
-   "limiar": 12.9
   }
  ]
 }
