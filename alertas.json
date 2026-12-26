@@ -1,41 +1,32 @@
 {
- "atualizado": "2026-12-26 02:09",
+ "atualizado": "2026-12-26 12:54",
  "dia": "2026-12-26",
- "corte": "02:09",
+ "corte": "12:54",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 02:09, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 12:54, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [],
- "momentum": [
-  {
-   "area": "Justiça",
-   "hoje": 4,
-   "mediana": 2.0,
-   "limiar": 10.0,
-   "excesso": 2.0,
-   "variacao_pct": 100,
-   "dias_base": 28,
-   "tempestade": false
-  },
+ "tempestades": [
   {
    "area": "Primeiro-Ministro",
-   "hoje": 1,
-   "mediana": 0.0,
-   "limiar": 8.0,
-   "excesso": 1.0,
-   "variacao_pct": null,
+   "hoje": 20,
+   "mediana": 4.0,
+   "limiar": 12.9,
+   "excesso": 16.0,
+   "variacao_pct": 400,
    "dias_base": 28,
-   "tempestade": false
-  },
+   "tempestade": true
+  }
+ ],
+ "momentum": [
   {
-   "area": "Educação, Ciência e Inovação",
-   "hoje": 3,
-   "mediana": 2.5,
-   "limiar": 10.5,
-   "excesso": 0.5,
-   "variacao_pct": 20,
+   "area": "Primeiro-Ministro",
+   "hoje": 20,
+   "mediana": 4.0,
+   "limiar": 12.9,
+   "excesso": 16.0,
+   "variacao_pct": 400,
    "dias_base": 28,
-   "tempestade": false
+   "tempestade": true
   }
  ],
  "historico": [
@@ -1550,6 +1541,13 @@
    "hoje": 55,
    "mediana": 19.5,
    "limiar": 50.6
+  },
+  {
+   "data": "2026-12-26",
+   "area": "Primeiro-Ministro",
+   "hoje": 20,
+   "mediana": 4.0,
+   "limiar": 12.9
   }
  ]
 }
