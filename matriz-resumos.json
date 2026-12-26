@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-26 13:17",
+ "gerado": "2026-12-26 19:10",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -1048,24 +1048,6 @@
    "pct": 85,
    "lado": "negativas"
   },
-  "2026-12-26|Defesa Nacional": {
-   "texto": "No dia 26 de dezembro de 2026, a área da Defesa Nacional registou uma série de acontecimentos de natureza militar e geopolítica. A Ucrânia confirmou a retoma das hostilidades após um ataque a Kiev, ocorrido pouco depois do cessar-fogo de Natal, e reportou múltiplos incidentes de ataques com mísseis e drones. Paralelamente, a Finlândia suspeitou de uma violação do seu espaço aéreo por um avião militar russo, e a Ucrânia alertou para uma possível intervenção militar dos EUA, referindo a situação em Cuba. Adicionalmente, registaram-se combates no Chade, com a perda de 56 militares, e ataques russos na Ucrânia, com um balanço de dois mortos e 23 feridos.",
-   "n": 15,
-   "pct": 83,
-   "lado": "negativas"
-  },
-  "2026-12-26|Saúde": {
-   "texto": "No dia 26 de dezembro de 2026, foram registados múltiplos incidentes de cariz negativo no âmbito da área da saúde. Três serviços de urgência hospitalares encerraram temporariamente, afetando a capacidade de resposta a emergências em diversas regiões do país. Paralelamente, verificou-se um aumento das esperas nas urgências de obstetrícia e ginecologia, com três unidades encerradas, e nas urgências gerais, nomeadamente no Amadora-Sintra, onde doentes aguardaram mais de cinco horas. Adicionalmente, registaram-se casos de doentes a chegar a consultas com diagnósticos preliminares efetuados por chatbots, evidenciando potenciais falhas na coordenação entre sistemas de saúde e na qualidade da informação disponibilizada aos utentes.",
-   "n": 8,
-   "pct": 100,
-   "lado": "negativas"
-  },
-  "2026-12-26|Administração Interna": {
-   "texto": "No dia 26 de dezembro de 2026, registaram-se seis ocorrências na ilha de São Miguel, nos Açores, motivadas por condições meteorológicas adversas, de acordo com a Proteção Civil local. Paralelamente, a PSP e a GNR reportaram mais de três mil acidentes rodoviários e onze mortes em oito dias, no contexto da Operação Natal, período que registou um total de onze mortos e oitocentos e noventa feridos em acidentes de viação a nível nacional. Estes eventos evidenciam um aumento significativo de sinistros durante o período festivo, com particular incidência nas ilhas e no território continental. O tema dominante é o aumento da sinistralidade rodoviária durante a Operação Natal.",
-   "n": 7,
-   "pct": 78,
-   "lado": "negativas"
-  },
   "2026-12-19|Economia e Coesão Territorial|+": {
    "texto": "O dia foi marcado por um conjunto de investimentos e acordos que reforçam a coesão territorial e o desenvolvimento económico. Em Viseu, foi anunciada a instalação de uma unidade de produção de aeronaves pelo Texas Aircraft Group, com um investimento de 16,5 milhões de euros, e a transferência de 21 imóveis do Estado para dez municípios, no valor total de 10 milhões, visando dinamizar o tecido local. Adicionalmente, foi divulgado um plano estratégico para o turismo nacional na próxima década, com objetivos de crescimento e valorização, e o apoio a investimentos florestais nos Açores, no montante de 3,4 milhões de euros. O tema dominante é o investimento no território e na economia, com foco na criação de emprego e na promoção do desenvolvimento regional.",
    "n": 13,
@@ -1089,6 +1071,24 @@
    "n": 5,
    "pct": 50,
    "lado": "positivas"
+  },
+  "2026-12-26|Defesa Nacional": {
+   "texto": "No dia 26 de dezembro de 2026, a área da Defesa Nacional registou uma série de acontecimentos relacionados com a continuação das hostilidades na Ucrânia e a atividade militar russa. A Ucrânia denunciou a retoma das hostilidades, com ataques a Kiev com mísseis e drones, pouco depois do cessar-fogo de Natal, demonstrando a fragilidade do acordo. Paralelamente, a Rússia violou novamente o espaço aéreo finlandês, sendo suspeita de ter sobrevoado o território, e o país escandinavo manifestou suspeitas quanto a uma nova incursão. Adicionalmente, foram reportados ataques russos contra a Ucrânia, resultando em danos a edifícios residenciais e em baixas civis. O Exército do Chade reportou a morte de 56 militares em combates, e a junta militar de Myanmar realizou uma visita à China.",
+   "n": 28,
+   "pct": 79,
+   "lado": "negativas"
+  },
+  "2026-12-26|Ambiente e Energia": {
+   "texto": "No dia 26 de dezembro de 2026, Kiev foi palco de múltiplos eventos adversos relacionados com a guerra e as suas consequências. Ataques com mísseis russos, após um cessar-fogo de Natal, provocaram cortes no abastecimento de eletricidade e água, além de danos em infraestruturas. A crise energética afetou milhares de residências, deixando a população sem aquecimento, e motivou o autarca da cidade a instar os cidadãos a permanecerem nos abrigos. Paralelamente, a acumulação de resíduos nas ruas, resultante de uma greve de recolha, agravou os problemas de higiene urbana na capital ucraniana.",
+   "n": 8,
+   "pct": 89,
+   "lado": "negativas"
+  },
+  "2026-12-26|Trabalho, Solidariedade e Segurança Social": {
+   "texto": "No dia 26 de dezembro de 2026, verificou-se uma greve de trabalhadores da higiene urbana que afetou a recolha de resíduos em cinco concelhos do distrito de Bragança, resultando na acumulação de lixo nas vias públicas. Paralelamente, em Lisboa, foi anunciada uma greve com efeitos até 3 de janeiro, motivada por reivindicações salariais e de condições de trabalho, tendo os serviços mínimos abrangido a maior parte dos efetivos. Adicionalmente, o Sindicato Independente dos Trabalhadores de Aviação denunciou irregularidades na aplicação dos serviços mínimos por parte da companhia aérea Ryanair, num conflito laboral distinto. O tema dominante foi, portanto, a contestação laboral no setor dos transportes e da gestão de resíduos.",
+   "n": 14,
+   "pct": 83,
+   "lado": "negativas"
   }
  }
 }
