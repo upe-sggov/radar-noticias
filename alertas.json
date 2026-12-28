@@ -1,18 +1,18 @@
 {
- "atualizado": "2026-12-28 14:41",
+ "atualizado": "2026-12-28 16:24",
  "dia": "2026-12-28",
- "corte": "14:41",
+ "corte": "16:24",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 14:41, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 16:24, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [
   {
    "area": "Defesa Nacional",
-   "hoje": 88,
-   "mediana": 39.5,
-   "limiar": 66.2,
-   "excesso": 48.5,
-   "variacao_pct": 123,
+   "hoje": 99,
+   "mediana": 47.0,
+   "limiar": 73.7,
+   "excesso": 52.0,
+   "variacao_pct": 111,
    "dias_base": 28,
    "tempestade": true
   }
@@ -20,51 +20,51 @@
  "momentum": [
   {
    "area": "Defesa Nacional",
-   "hoje": 88,
-   "mediana": 39.5,
-   "limiar": 66.2,
-   "excesso": 48.5,
-   "variacao_pct": 123,
+   "hoje": 99,
+   "mediana": 47.0,
+   "limiar": 73.7,
+   "excesso": 52.0,
+   "variacao_pct": 111,
    "dias_base": 28,
    "tempestade": true
   },
   {
    "area": "Saúde",
-   "hoje": 34,
-   "mediana": 25.0,
-   "limiar": 39.8,
-   "excesso": 9.0,
-   "variacao_pct": 36,
+   "hoje": 42,
+   "mediana": 28.0,
+   "limiar": 42.8,
+   "excesso": 14.0,
+   "variacao_pct": 50,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Negócios Estrangeiros",
-   "hoje": 25,
-   "mediana": 17.0,
-   "limiar": 45.2,
-   "excesso": 8.0,
-   "variacao_pct": 47,
+   "hoje": 32,
+   "mediana": 20.5,
+   "limiar": 51.6,
+   "excesso": 11.5,
+   "variacao_pct": 56,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Reforma do Estado",
-   "hoje": 16,
-   "mediana": 12.0,
-   "limiar": 23.9,
-   "excesso": 4.0,
-   "variacao_pct": 33,
+   "hoje": 18,
+   "mediana": 13.0,
+   "limiar": 26.3,
+   "excesso": 5.0,
+   "variacao_pct": 38,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Economia e Coesão Territorial",
-   "hoje": 41,
-   "mediana": 40.5,
-   "limiar": 87.9,
-   "excesso": 0.5,
-   "variacao_pct": 1,
+   "hoje": 48,
+   "mediana": 47.0,
+   "limiar": 106.3,
+   "excesso": 1.0,
+   "variacao_pct": 2,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1585,9 +1585,9 @@
   {
    "data": "2026-12-28",
    "area": "Defesa Nacional",
-   "hoje": 88,
-   "mediana": 39.5,
-   "limiar": 66.2
+   "hoje": 99,
+   "mediana": 47.0,
+   "limiar": 73.7
   }
  ]
 }
