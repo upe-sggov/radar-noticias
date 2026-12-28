@@ -1,39 +1,70 @@
 {
- "atualizado": "2026-12-28 02:01",
+ "atualizado": "2026-12-28 10:11",
  "dia": "2026-12-28",
- "corte": "02:01",
+ "corte": "10:11",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 02:01, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 10:11, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
- "tempestades": [],
+ "tempestades": [
+  {
+   "area": "Defesa Nacional",
+   "hoje": 43,
+   "mediana": 18.5,
+   "limiar": 34.8,
+   "excesso": 24.5,
+   "variacao_pct": 132,
+   "dias_base": 28,
+   "tempestade": true
+  }
+ ],
  "momentum": [
   {
-   "area": "Cultura, Juventude e Desporto",
-   "hoje": 4,
-   "mediana": 2.0,
-   "limiar": 10.0,
-   "excesso": 2.0,
-   "variacao_pct": 100,
+   "area": "Defesa Nacional",
+   "hoje": 43,
+   "mediana": 18.5,
+   "limiar": 34.8,
+   "excesso": 24.5,
+   "variacao_pct": 132,
    "dias_base": 28,
-   "tempestade": false
+   "tempestade": true
   },
   {
-   "area": "Saúde",
-   "hoje": 3,
-   "mediana": 1.0,
-   "limiar": 9.0,
-   "excesso": 2.0,
-   "variacao_pct": 200,
+   "area": "Reforma do Estado",
+   "hoje": 12,
+   "mediana": 7.0,
+   "limiar": 15.9,
+   "excesso": 5.0,
+   "variacao_pct": 71,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Primeiro-Ministro",
-   "hoje": 1,
-   "mediana": 0.0,
-   "limiar": 8.0,
-   "excesso": 1.0,
-   "variacao_pct": null,
+   "hoje": 5,
+   "mediana": 2.5,
+   "limiar": 10.5,
+   "excesso": 2.5,
+   "variacao_pct": 100,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Educação, Ciência e Inovação",
+   "hoje": 16,
+   "mediana": 14.0,
+   "limiar": 31.8,
+   "excesso": 2.0,
+   "variacao_pct": 14,
+   "dias_base": 28,
+   "tempestade": false
+  },
+  {
+   "area": "Ambiente e Energia",
+   "hoje": 11,
+   "mediana": 9.5,
+   "limiar": 19.9,
+   "excesso": 1.5,
+   "variacao_pct": 16,
    "dias_base": 28,
    "tempestade": false
   }
@@ -1550,6 +1581,13 @@
    "hoje": 55,
    "mediana": 19.5,
    "limiar": 50.6
+  },
+  {
+   "data": "2026-12-28",
+   "area": "Defesa Nacional",
+   "hoje": 43,
+   "mediana": 18.5,
+   "limiar": 34.8
   }
  ]
 }
