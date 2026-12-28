@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-28 15:13",
+ "gerado": "2026-12-28 16:42",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -1132,16 +1132,22 @@
    "pct": 81,
    "lado": "negativas"
   },
-  "2026-12-28|Defesa Nacional": {
-   "texto": "No dia 28 de dezembro de 2026, os Estados Unidos da América efetuaram um ataque militar contra instalações militares no porto de Havana, em Cuba. Este ataque, justificado por Washington com a necessidade de neutralizar capacidades militares cubanas, resultou num ferido e gerou condenação internacional, com a África do Sul, Irão e outros Estados a qualificarem-no como \"crime de agressão\". Simultaneamente, Cuba respondeu com declarações de intenção de retaliação e o debate internacional aprofundou-se sobre as implicações geopolíticas do evento, com alguns analistas a considerarem-no um aviso para potenciais mudanças de regime, enquanto outros o viram como uma ação pontual.",
-   "n": 48,
-   "pct": 86,
-   "lado": "negativas"
-  },
   "2026-12-27|Primeiro-Ministro|+": {
    "texto": "No dia 27 de dezembro de 2026, Luís Montenegro assinalou o cumprimento de mil dias na função de Primeiro-Ministro, tendo-o feito ao anunciar que a governação decorreu sem promessas desgarradas ou ilusões, conforme expresso nos títulos noticiosos. Este evento, recorrente em vários órgãos de comunicação social, consistiu num balanço governativo que enfatizou a concretização de objetivos e a gestão pragmática de desafios. O tema dominante que emerge destes títulos é a afirmação de uma governação focada na realidade e na responsabilidade, em contraste com promessas excessivas ou expectativas irrealistas.",
    "n": 5,
    "pct": 58,
+   "lado": "positivas"
+  },
+  "2026-12-28|Defesa Nacional": {
+   "texto": "No dia 28 de dezembro de 2026, os Estados Unidos da América efetuaram um ataque militar contra instalações militares e portuárias em Havana, capital de Cuba. O ataque, descrito por diversas fontes como de \"precisão\", resultou num ferido e danos materiais nas infraestruturas. A ação foi justificada pelas autoridades norte-americanas com a necessidade de responder a alegadas ameaças e, em alguns casos, para sinalizar um possível apoio à mudança de regime. Paralelamente, Cuba condenou a agressão, reafirmando a sua soberania e prometendo uma resposta militar, enquanto vários líderes internacionais, incluindo a África do Sul e o Secretário-Geral da ONU, qualificaram o ato como um \"crime de agressão\" ao abrigo do direito internacional.",
+   "n": 50,
+   "pct": 83,
+   "lado": "negativas"
+  },
+  "2026-12-28|Finanças|+": {
+   "texto": "Em 2027, a política fiscal portuguesa prevê um aumento do salário mínimo nacional e das pensões, com alterações limitadas ao IRS. A China, no âmbito da sua política fiscal, alcançou uma receita fiscal recorde em 2026, intensificando a fiscalização, particularmente sobre os contribuintes de maiores rendimentos. Adicionalmente, o município de Gondomar implementou uma isenção fiscal e redução de taxas para proprietários que procedam à renovação de edifícios e à criação de nova habitação. O tema dominante destes acontecimentos é o reforço da proteção social e a otimização da gestão fiscal.",
+   "n": 5,
+   "pct": 50,
    "lado": "positivas"
   }
  }
