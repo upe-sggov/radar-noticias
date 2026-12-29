@@ -1,39 +1,29 @@
 {
- "atualizado": "2026-12-29 09:24",
+ "atualizado": "2026-12-29 15:01",
  "dia": "2026-12-29",
- "corte": "09:24",
+ "corte": "15:01",
  "dias_base": 28,
- "regra": "Tempestade quando a contagem do dia, até às 09:24, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
+ "regra": "Tempestade quando a contagem do dia, até às 15:01, excede a mediana dos últimos 28 dias à mesma hora em máx(2 desvios robustos, 8 notícias) e atinge pelo menos 12 notícias; sem alertas com menos de 7 dias de série, contada desde 2026-08-04 (método de recolha atual).",
  "transicao_fontes": null,
  "tempestades": [],
  "momentum": [
   {
    "area": "Defesa Nacional",
-   "hoje": 26,
-   "mediana": 16.5,
-   "limiar": 32.8,
-   "excesso": 9.5,
-   "variacao_pct": 58,
+   "hoje": 49,
+   "mediana": 44.0,
+   "limiar": 75.1,
+   "excesso": 5.0,
+   "variacao_pct": 11,
    "dias_base": 28,
    "tempestade": false
   },
   {
    "area": "Negócios Estrangeiros",
-   "hoje": 14,
-   "mediana": 7.0,
-   "limiar": 18.9,
-   "excesso": 7.0,
-   "variacao_pct": 100,
-   "dias_base": 28,
-   "tempestade": false
-  },
-  {
-   "area": "Reforma do Estado",
-   "hoje": 6,
-   "mediana": 5.0,
-   "limiar": 13.9,
-   "excesso": 1.0,
-   "variacao_pct": 20,
+   "hoje": 24,
+   "mediana": 19.0,
+   "limiar": 51.6,
+   "excesso": 5.0,
+   "variacao_pct": 26,
    "dias_base": 28,
    "tempestade": false
   }
