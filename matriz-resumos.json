@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-29 09:50",
+ "gerado": "2026-12-29 15:21",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -1137,6 +1137,18 @@
    "n": 5,
    "pct": 58,
    "lado": "positivas"
+  },
+  "2026-12-29|Saúde": {
+   "texto": "No dia 29 de dezembro de 2026, a área da saúde registou múltiplos problemas de capacidade e organização. Em primeiro lugar, a construção do novo hospital da Madeira enfrentou atrasos devido a uma ação judicial, conforme noticiado pelo [Notícias ao Minuto] e confirmado pelo [Observador], que também referiu a admissão de atrasos por parte do presidente do Governo Regional da Madeira, Miguel Albuquerque. Em segundo lugar, o Barreiro registou tempos de espera nas urgências superiores a 12 horas, conforme reportado por diversos meios de comunicação social, incluindo o [Nascer do Sol] e a [CNN Portugal]. Por fim, a Região Autónoma dos Açores enfrenta uma lista de espera de 522 idosos para acesso a lares, conforme noticiado pelo [Açoriano Oriental]. Estes factos evidenciam um tema dominante de sobrecarga dos serviços de saúde e dificuldades no acesso a cuidados.",
+   "n": 13,
+   "pct": 81,
+   "lado": "negativas"
+  },
+  "2026-12-29|Justiça": {
+   "texto": "No dia 29 de dezembro de 2026, o Tribunal de Contas identificou 27 situações de ilegalidade em cargos de chefia na área da Justiça, relacionadas com a nomeação em substituição. Paralelamente, registaram-se dois casos de violência doméstica: um em Évora, contra os filhos, e outro na prisão preventiva de um suspeito de agressão à mãe de 81 anos. Adicionalmente, foi detido um condutor com uma taxa de álcool 8,7 vezes superior ao limite legal, e um homem foi colocado em prisão preventiva por suspeita de violência contra os avós, conforme noticiado por diferentes órgãos de comunicação social. O tema dominante é a violência doméstica, com três ocorrências distintas noticiadas.",
+   "n": 7,
+   "pct": 78,
+   "lado": "negativas"
   }
  }
 }
