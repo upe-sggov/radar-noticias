@@ -50400,13 +50400,28 @@
    "data": "2026-12-29",
    "periodo": "dia completo",
    "distintas": {
-    "total": 29,
-    "nacionais": 27,
-    "lusofonas": 2,
-    "internacionais": 0
+    "total": 102,
+    "nacionais": 81,
+    "lusofonas": 9,
+    "internacionais": 12
    },
    "areas": {
     "Administração Interna": {
+     "noticias": 5,
+     "novas": 5,
+     "fontes": 4,
+     "origens": {
+      "nacionais": 4,
+      "lusofonas": 0,
+      "internacionais": 1
+     },
+     "palavras": {
+      "fronteiras": 3,
+      "incêndios florestais": 1,
+      "PSP": 1
+     }
+    },
+    "Agricultura e Mar": {
      "noticias": 1,
      "novas": 1,
      "fontes": 1,
@@ -50416,118 +50431,75 @@
       "internacionais": 0
      },
      "palavras": {
-      "PSP": 1
+      "florestas": 1
      }
     },
     "Ambiente e Energia": {
-     "noticias": 2,
-     "novas": 2,
-     "fontes": 2,
+     "noticias": 5,
+     "novas": 5,
+     "fontes": 4,
      "origens": {
-      "nacionais": 1,
+      "nacionais": 4,
       "lusofonas": 1,
       "internacionais": 0
      },
      "palavras": {
-      "energia": 1,
+      "eletricidade": 2,
+      "energia": 2,
+      "seca": 1,
       "resíduos": 1
      }
     },
     "Cultura, Juventude e Desporto": {
-     "noticias": 3,
-     "novas": 3,
-     "fontes": 3,
+     "noticias": 9,
+     "novas": 9,
+     "fontes": 5,
      "origens": {
-      "nacionais": 3,
+      "nacionais": 8,
       "lusofonas": 0,
-      "internacionais": 0
+      "internacionais": 1
      },
      "palavras": {
+      "cinema": 2,
+      "museus": 2,
+      "desporto": 1,
+      "artistas": 1,
+      "jovens": 1,
       "bibliotecas": 1,
-      "cinema": 1,
       "espetáculos": 1
      }
     },
     "Defesa Nacional": {
-     "noticias": 2,
-     "novas": 2,
-     "fontes": 2,
+     "noticias": 26,
+     "novas": 26,
+     "fontes": 9,
      "origens": {
-      "nacionais": 2,
-      "lusofonas": 0,
-      "internacionais": 0
+      "nacionais": 20,
+      "lusofonas": 3,
+      "internacionais": 3
      },
      "palavras": {
-      "militares": 1,
-      "Ucrânia": 1
+      "militares": 20,
+      "Ucrânia": 6,
+      "Forças Armadas": 1
      }
     },
     "Economia e Coesão Territorial": {
-     "noticias": 2,
-     "novas": 2,
-     "fontes": 2,
+     "noticias": 4,
+     "novas": 4,
+     "fontes": 4,
      "origens": {
-      "nacionais": 2,
+      "nacionais": 3,
       "lusofonas": 0,
-      "internacionais": 0
+      "internacionais": 1
      },
      "palavras": {
-      "investimento": 2
+      "investimento": 2,
+      "autarquias": 1,
+      "exportações": 1
      }
     },
     "Educação, Ciência e Inovação": {
-     "noticias": 1,
-     "novas": 1,
-     "fontes": 1,
-     "origens": {
-      "nacionais": 1,
-      "lusofonas": 0,
-      "internacionais": 0
-     },
-     "palavras": {
-      "escolas": 1
-     }
-    },
-    "Finanças": {
-     "noticias": 1,
-     "novas": 1,
-     "fontes": 1,
-     "origens": {
-      "nacionais": 1,
-      "lusofonas": 0,
-      "internacionais": 0
-     },
-     "palavras": {
-      "IRS": 1
-     }
-    },
-    "Infraestruturas e Habitação": {
-     "noticias": 2,
-     "novas": 2,
-     "fontes": 2,
-     "origens": {
-      "nacionais": 2,
-      "lusofonas": 0,
-      "internacionais": 0
-     },
-     "palavras": {
-      "habitação": 2
-     }
-    },
-    "Justiça": {
-     "noticias": 1,
-     "novas": 1,
-     "fontes": 1,
-     "origens": {
-      "nacionais": 1,
-      "lusofonas": 0,
-      "internacionais": 0
-     },
-     "palavras": {
-      "prisões": 1
-     }
-    },
-    "Negócios Estrangeiros": {
      "noticias": 3,
      "novas": 3,
      "fontes": 2,
@@ -50537,8 +50509,87 @@
       "internacionais": 0
      },
      "palavras": {
-      "diplomacia": 2,
-      "União Europeia": 1
+      "ensino superior": 1,
+      "alunos": 1,
+      "ensino secundário": 1,
+      "escolas": 1
+     }
+    },
+    "Finanças": {
+     "noticias": 3,
+     "novas": 3,
+     "fontes": 3,
+     "origens": {
+      "nacionais": 1,
+      "lusofonas": 1,
+      "internacionais": 1
+     },
+     "palavras": {
+      "Administração Pública": 1,
+      "impostos": 1,
+      "IRS": 1
+     }
+    },
+    "Infraestruturas e Habitação": {
+     "noticias": 5,
+     "novas": 5,
+     "fontes": 5,
+     "origens": {
+      "nacionais": 4,
+      "lusofonas": 0,
+      "internacionais": 1
+     },
+     "palavras": {
+      "habitação": 4,
+      "obras públicas": 1
+     }
+    },
+    "Justiça": {
+     "noticias": 5,
+     "novas": 5,
+     "fontes": 5,
+     "origens": {
+      "nacionais": 4,
+      "lusofonas": 0,
+      "internacionais": 1
+     },
+     "palavras": {
+      "tribunais": 2,
+      "corrupção": 2,
+      "reforma da justiça": 1,
+      "prisões": 1
+     }
+    },
+    "Negócios Estrangeiros": {
+     "noticias": 15,
+     "novas": 15,
+     "fontes": 7,
+     "origens": {
+      "nacionais": 12,
+      "lusofonas": 3,
+      "internacionais": 0
+     },
+     "palavras": {
+      "diplomacia": 7,
+      "Nações Unidas": 4,
+      "ministro dos Negócios Estrangeiros": 4,
+      "União Europeia": 2,
+      "emigrantes": 1,
+      "Ministério dos Negócios Estrangeiros": 1
+     }
+    },
+    "Presidência": {
+     "noticias": 3,
+     "novas": 3,
+     "fontes": 2,
+     "origens": {
+      "nacionais": 3,
+      "lusofonas": 0,
+      "internacionais": 0
+     },
+     "palavras": {
+      "imigração": 2,
+      "migrantes": 1
      }
     },
     "Primeiro-Ministro": {
@@ -50555,43 +50606,48 @@
      }
     },
     "Reforma do Estado": {
-     "noticias": 4,
-     "novas": 4,
-     "fontes": 3,
+     "noticias": 6,
+     "novas": 6,
+     "fontes": 5,
      "origens": {
-      "nacionais": 4,
-      "lusofonas": 0,
-      "internacionais": 0
-     },
-     "palavras": {
-      "inteligência artificial": 4
-     }
-    },
-    "Saúde": {
-     "noticias": 3,
-     "novas": 3,
-     "fontes": 2,
-     "origens": {
-      "nacionais": 2,
+      "nacionais": 5,
       "lusofonas": 1,
       "internacionais": 0
      },
      "palavras": {
-      "urgências": 2,
-      "Ministério da Saúde": 1
+      "inteligência artificial": 6
+     }
+    },
+    "Saúde": {
+     "noticias": 13,
+     "novas": 13,
+     "fontes": 8,
+     "origens": {
+      "nacionais": 7,
+      "lusofonas": 3,
+      "internacionais": 3
+     },
+     "palavras": {
+      "urgências": 8,
+      "Ministério da Saúde": 3,
+      "hospitais": 3,
+      "ministro da Saúde": 1,
+      "medicamentos": 1
      }
     },
     "Trabalho, Solidariedade e Segurança Social": {
-     "noticias": 6,
-     "novas": 6,
-     "fontes": 3,
+     "noticias": 14,
+     "novas": 14,
+     "fontes": 8,
      "origens": {
-      "nacionais": 6,
-      "lusofonas": 0,
-      "internacionais": 0
+      "nacionais": 12,
+      "lusofonas": 1,
+      "internacionais": 1
      },
      "palavras": {
-      "greve": 6
+      "greve": 12,
+      "desemprego": 1,
+      "salários": 1
      }
     }
    }
