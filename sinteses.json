@@ -1,261 +1,236 @@
 {
- "gerado": "2026-12-30 11:26",
+ "gerado": "2027-01-01 13:01",
  "periodo": "24h",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "modo": "local",
  "areas": {
   "Administração Interna": {
-   "noticias": 36,
+   "noticias": 15,
    "origens": {
     "nacionais": {
      "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou, em síntese, ocorrências de âmbito policial e de segurança pública em diversas localidades do território nacional, incluindo Elvas, Lisboa, Madeira e Aveiro, bem como ações de fiscalização e operações de controlo de armas e pirotecnia. Foram registados incidentes de sinistralidade rodoviária, com um aumento do número de mortos nas estradas, e detenções relacionadas com furtos, tráfico de droga e atividades violentas. A PSP e a GNR desenvolveram ações de policiamento em eventos desportivos e no âmbito de operações de Ano Novo, com apreensões de artigos pirotécnicos e alertas sobre a ilegalidade do uso de armas de fogo. Adicionalmente, foram noticiadas operações de fiscalização fronteiriça e ações de proteção civil, bem como detenções por diversos crimes.",
-     "noticias": 30
+     "texto": "A comunicação social portuguesa noticiou, durante o período festivo, um aumento da sinistralidade rodoviária que resultou em 21 mortes nas estradas nacionais. A GNR e a PSP registaram mais de mil acidentes, elevando o balanço para 21 vítimas mortais. A fiscalização intensificou-se nas estradas, com apreensões de pirotecnia e ações de prevenção.",
+     "noticias": 12
     },
     "lusofonas": {
      "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou em defesa da soberania do povo cubano, enquanto a comunicação social de Timor-Leste reportou a recuperação de receita de 147.471 dólares na linha de fronteira. No Brasil, o Ministério reforçou o combate em áreas que levam fumaça a Santarém e a Assembleia Internacional dos Povos considerou que um ataque a Cuba ameaça todos. A comunicação social de Cabo Verde informou ainda sobre a receção de 2027 na Cidade da Praia com um espetáculo de 15 artistas e fogo de artifício.",
-     "noticias": 5
+     "texto": "A comunicação social de Cabo Verde noticiou cerca de 90 pessoas terem morrido ou desaparecido por semana em travessias marítimas perigosas. A comunicação social angolana divulgou que o governo anunciou 100 milhões de reais para o combate a queimadas no Pará. A comunicação social de Angola e de Moçambique informou que o Uruguai ofereceu a migrantes um caminho para residência enquanto países vizinhos endureceram as suas fronteiras.",
+     "noticias": 3
     }
    }
   },
   "Agricultura e Mar": {
-   "noticias": 8,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou a promulgação por parte do Presidente da República de um diploma que cria a Reserva Marinha Dom Carlos, a atribuição de cerca de 500 mil metros cúbicos anuais de água reutilizada à agricultura do Arade e a solicitação de obrigatoriedade de coletes de salvação para todos os pescadores. Adicionalmente, foi divulgada informação relativa à exclusão de agricultores dos Açores dos apoios governamentais, qualificada como opção do Governo do PS.",
-     "noticias": 5
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou que o Produto Interno Bruto cresceu 2,6%, em termos reais, no terceiro trimestre de 2026. A comunicação social angolana informou sobre a ativação da Lei da Reciprocidade por parte do Brasil contra a União Europeia. O Ministério brasileiro reforçou o combate em áreas que transportam fumaça para Santarém.",
-     "noticias": 3
-    }
-   }
-  },
-  "Ambiente e Energia": {
-   "noticias": 41,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou a ocorrência de diversos eventos relacionados com ambiente e energia. Destacam-se a cobertura de ataques mútuos entre a Ucrânia e a Rússia que resultaram em mortes e cortes de eletricidade, a preparação da Autoeuropa para a produção de um novo elétrico com um investimento de 224,5 milhões de euros, e a confirmação por parte da Repsol de um acesso não autorizado a dados pessoais de clientes de eletricidade e gás. Adicionalmente, é referida a realização de um congresso em Lisboa que reunirá o Congresso Ibérico e Ibero-Americano de Energia Solar em 2028, e a Galp a contratar a Morgan Stanley para identificar parceiros em operações de renováveis. A nível regulatório, a harmonização de regras para a venda de plástico reciclado pela União Europeia e o reforço da cooperação em cibersegurança no setor energético são também temas abordados.",
-     "noticias": 27
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou falhas no fornecimento de energia elétrica em bairros da zona sul do Brasil. A Agência Brasil divulgou que a Justiça determinou à Sabesp a normalização do fornecimento de água em Taubaté, após a empresa ter sido multada pela prefeitura de Itanhaém devido à descarga de esgoto na praia. O país de origem noticiou também a recolha de mais de mil toneladas de resíduos sólidos em Icolo e Bengo, Angola.",
-     "noticias": 12
-    }
-   }
-  },
-  "Assuntos Parlamentares": {
-   "noticias": 5,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou, no âmbito dos assuntos parlamentares, a discussão de iniciativas legislativas de relevância para o país. O parlamento português apreciou um diploma que cria uma taxa extraordinária sobre o setor petrolífero, conforme noticiado pelo Jornal de Negócios. A Madeira anunciou a apresentação de um projeto de revisão constitucional, conforme divulgado pelo JM Madeira, com a expectativa de que seja submetido à Assembleia da República até final de janeiro.",
-     "noticias": 4
-    }
-   }
-  },
-  "Cultura, Juventude e Desporto": {
-   "noticias": 54,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social de Portugal noticiou a previsão de inteligência artificial para 2027, com análise de chatbots, e a escassez em Cuba a afetar a vida quotidiana na ilha. Destacaram-se eventos culturais e desportivos, incluindo a abertura do Museu do Romantismo na Madeira, espetáculos de drones e fogo de artifício em Lisboa para a passagem de ano, e a celebração de atletas cabo-verdianos. Foram reportados eventos relacionados com a cultura, como a Bienal de Veneza 2028 e a participação de artistas, e iniciativas desportivas, como o campeonato de jovens pilotos e o Prémio Fair Play para Simão Mousinho. Adicionalmente, foram noticiados eventos como a passagem de ano em Lisboa com condicionamento de trânsito, a atribuição de bónus no abono de família e o investimento municipal no desporto.",
-     "noticias": 38
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Angola e de Moçambique noticiou o desenvolvimento do futebol feminino no Brasil, com a Agência Brasil a referir a emergência de novos protagonistas e a constituição de uma seleção irregular para 2026. Adicionalmente, a Agência Brasil informou sobre o reforço da segurança em Copacabana, com a implementação de um esquema especial que mobilizará 3,5 mil policiais. Em Cabo Verde, o Expresso das Ilhas destacou a edição 1309, enquanto a comunicação social de Moçambique reportou o arranque do recenseamento militar a 2 de Janeiro, com previsão de abranger 221 mil jovens.",
-     "noticias": 11
-    },
-    "internacionais": {
-     "rotulo": "Internacional",
-     "texto": "A comunicação social internacional noticiou, entre outros, a divulgação da Powerlist BANTUMEN 100, que celebra personalidades negras influentes nos PALOP, Portugal e Brasil, por parte da RFI; a divulgação de um programa sobre a herança Peranakan, os jardins icónicos e o luxo do Raffles em Singapura, pela Euronews; a celebração do Hogmanay em Edimburgo com a presença de milhares de pessoas com archotes acesos, também pela Euronews; e a apresentação de uma antiga fábrica de papel que mantém o ofício secular, igualmente pela Euronews.",
-     "noticias": 5
-    }
-   }
-  },
-  "Defesa Nacional": {
-   "noticias": 98,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou, nas últimas horas, desenvolvimentos relacionados com a situação de conflito na Ucrânia e em Cuba. Foram reportados ataques russos a Kiev, instalações militares e energéticas ucranianas, e a capital cubana, com consequências humanas e interrupções de serviços públicos. O Pentágono alertou para avanços chineses na preparação de um possível ataque a Taiwan, enquanto serviços de informação ucranianos indicaram a iminência de novos ataques russos antes da trégua de Ano Novo. Zelensky e outros líderes políticos expressaram preocupações e previsões de ataques massivos, e vários governos e organizações condenaram ações militares, incluindo a intervenção dos EUA em Cuba.",
-     "noticias": 60
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou a declaração de Cuba perante a China, alertando que o uso da força poderá desencadear consequências graves. O mesmo país noticiou a defesa da soberania do povo cubano face a ações externas. A comunicação social angolana informou sobre a condecoração de 80 militares deficientes físicos de guerra pelo Estado-Maior General das FAA. A comunicação social brasileira reportou a condenação de ações militares dos EUA contra Cuba por diversos órgãos e a defesa da soberania cubana por parte do Brasil, Canadá e México. A comunicação social moçambicana divulgou a condenação da União Africana face às ações militares dos EUA contra Cuba. O Conselho de Segurança da ONU reuniu-se para discutir o ataque a Cuba, conforme noticiado pela comunicação social brasileira.",
-     "noticias": 26
-    },
-    "internacionais": {
-     "rotulo": "Internacional",
-     "texto": "A comunicação social internacional noticiou, em vários países, a intensificação do conflito na Ucrânia, com ataques russos a Zaporíjia que causaram vítimas mortais e interrupção do fornecimento de energia, e a persistência de hostilidades apesar de uma trégua prevista para o Ano Novo, tendo o Presidente da Ucrânia alertado para um ataque de maior envergadura. Adicionalmente, foram reportadas reações diplomáticas em torno de um alegado fornecimento de armamento iraniano a Cuba e de um ataque dos Estados Unidos à ilha, suscitando condenações de violações do direito internacional e reafirmação do direito à legítima defesa por parte do governo cubano.",
-     "noticias": 12
-    }
-   }
-  },
-  "Economia e Coesão Territorial": {
-   "noticias": 46,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social de Portugal noticiou a sinistralidade rodoviária e a necessidade de avaliação das causas, bem como a análise de cenários futuros em matéria de energia e inteligência artificial por parte da Generali, com projeções para 2027. Foram comunicadas medidas de reforço da oferta de transportes públicos na noite de Ano Novo em Lisboa, bem como a consolidação de investimentos nos PALOP, com análise específica de Moçambique, e a discussão sobre planos de pormenor em Sintra. Foi divulgada informação sobre a poupança gerada pela operação Zero, com repetições em diferentes órgãos de comunicação social, e registada a atividade turística nos Açores e na Madeira. Adicionalmente, foram noticiados temas relacionados com a renovação de frota de F-16, a eventual participação da indústria nacional nesse investimento, a conjuntura dos mercados energéticos, a conjuntura de preços do petróleo e a situação de investimentos em Macau.",
-     "noticias": 37
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou o crescimento do Produto Interno Bruto em 2,6%, em termos reais, no terceiro trimestre de 2026. A comunicação social angolana divulgou investimentos na água e turismo como dominantes na economia da Huíla em 2026. A comunicação social brasileira informou sobre a ativação da Lei da Reciprocidade contra a União Europeia e a determinação de recolhimento de um lote de água Indaiá pela Anvisa. A comunicação social brasileira noticiou também uma falha na distribuição de energia elétrica na cidade do Rio.",
-     "noticias": 8
-    }
-   }
-  },
-  "Educação, Ciência e Inovação": {
-   "noticias": 25,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa divulgou informação relativa à área da Educação, com destaque para a reforma do ensino e a carência de docentes, identificadas como desafios centrais por diversas fontes. Foram noticiados processos disciplinares solicitados por diretores escolares, suplementos remuneratórios para estes cargos e a entrega de bolsas de mérito na Madeira. A investigação científica nacional teve também expressão, nomeadamente através da participação da Universidade de Coimbra num ensaio europeu sobre realidade virtual e tratamento de autismo. O debate sobre a organização e o financiamento da educação, incluindo a contratação de professores e a resposta a problemas de indisciplina, foi objeto de análise. A discussão sobre a pertinência da escola no contexto social e a avaliação de políticas governamentais complementaram o panorama noticioso.",
-     "noticias": 20
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Timor-Leste noticiou a disponibilização de uma simulação de ensino superior com financiamento público para cinco mil e setecentos estudantes, no montante de mil e quinhentos dólares de apoio a uma universidade privada, e a atribuição de uma bolsa por parte da Universidade KU Leuven a estudantes timorenses, com dispensa total de propinas. No Brasil, a comunicação social noticiou a candidatura de dois docentes ao galardão denominado \"Oscar da Educação\".",
-     "noticias": 4
-    }
-   }
-  },
-  "Finanças": {
-   "noticias": 16,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou, no âmbito da área governativa das Finanças, a promulgação de diplomas relativos a combustíveis e tarefeiros, alterações nas prestações sociais com a introdução da PSU e a possibilidade de isenção nas comissões por amortização em 2027. Adicionalmente, foram divulgadas perspetivas sobre o ritmo salarial, com o Governo a constatar a sua manutenção, embora com recuo nas subidas superiores a 4%. Para o próximo ano, antecipa-se a entrada em vigor de alterações no IRS, incluindo uma taxa de 5% para senhorios de casas reabilitadas, e uma subida do salário mínimo.",
-     "noticias": 7
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou o crescimento do Produto Interno Bruto em 2,6%, em termos reais, no terceiro trimestre de 2026. A comunicação social angolana informou sobre a entrada em vigor do Imposto sobre os Rendimentos das Pessoas Singulares na sexta-feira. A comunicação social brasileira divulgou a receção de um lote da malha fina do Imposto de Renda e a existência de dois pontos facultativos em Brasília devido à posse presidencial. A comunicação social brasileira reportou que os subsídios aos combustíveis impediram o superávit em 2026, segundo o Tesouro.",
-     "noticias": 9
-    }
-   }
-  },
-  "Infraestruturas e Habitação": {
-   "noticias": 27,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou, no domínio da habitação e infraestruturas, a persistência de desafios no acesso à habitação, com a entrega de 79 habitações pelo município de Mafra e a manutenção de iniciativas de arrendamento acessível. Foram reportadas greves que afetaram a operação ferroviária, com supressão de até 74% dos comboios de longo curso, e a ocorrência de catástrofes naturais em 2026. A avaliação bancária das casas apresentou variações regionais, com descidas na maioria do território nacional e um aumento na Madeira, enquanto se registava uma quebra no ciclo de três anos a nível nacional. Foram noticiadas novas regras no arrendamento, dúvidas fiscais e a garantia pública para o financiamento habitacional, num contexto de subida dos preços e procura contínua.",
-     "noticias": 25
-    }
-   }
-  },
-  "Justiça": {
-   "noticias": 32,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou, em diversos órgãos, desenvolvimentos no âmbito da justiça. O Supremo Tribunal confirmou direitos salariais de trabalhadores do IFAP, com pagamento de retroativos desde 2013. O Tribunal de Contas detetou irregularidades em 27 de 35 substituições de dirigentes na Justiça, bem como 27 situações ilegais em cargos. O Ministério Público deduziu acusações por peculato, maus-tratos a filhos, violência doméstica e furto com acesso a pulseira eletrónica. O Tribunal de Contas identificou ilegalidades em chefias em substituição nos institutos da Justiça. O Ministério Público solicitou cópia de gravações de uma câmara apreendida a um repórter de imagem.",
-     "noticias": 22
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou que Moçambique prevê a aplicação de taxas por utilização irregular de hospitais públicos. Em São Tomé e Príncipe, a STP-Press divulgou um anúncio judicial. No Brasil, o Tribunal de Contas da União suspendeu pregões de limpeza e desassoreamento do Rio Tietê em São Paulo, enquanto a Justiça determinou à Sabesp a normalização do fornecimento de água em Taubaté. Adicionalmente, o Brasil registou um caso de um detento que passou mal no presídio e foi assistido no hospital de Brasília, e a PR considerou que o Procurador-Geral da República cumpriu o seu dever ao abrir uma investigação contra o Primeiro-ministro.",
-     "noticias": 6
-    },
-    "internacionais": {
-     "rotulo": "Internacional",
-     "texto": "A comunicação social de Cabo Verde noticiou que o Movimento Revolucionário Pó di Terra saudou uma investigação sobre o Vigário Balanta, na Guiné-Bissau. A comunicação social de Angola e de Moçambique informou que o Ministério Público convocou sete suspeitos no mesmo caso. A comunicação social internacional divulgou que autoridades alemãs investigam um desabamento de edifício em Leverkusen e que o Supremo Tribunal espanhol confirmou a vitória do PSOE em Melilla.",
-     "noticias": 4
-    }
-   }
-  },
-  "Negócios Estrangeiros": {
-   "noticias": 33,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa divulgou informação relativa a iniciativas de política externa e a posições de Portugal perante organizações internacionais. O Primeiro-Ministro português procura a recondução no Conselho Europeu, tendo sido noticiado apoio do Governo português. O Ministro dos Negócios Estrangeiros afirma que a posição de Portugal é \"claríssima\" em fóruns internacionais. O Reino Unido recusa apoiar ação militar dos EUA em Cuba, conforme noticiado. O PS solicita que Portugal defenda a Carta das Nações Unidas.",
-     "noticias": 17
-    },
-    "lusofonas": {
-     "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou o alerta da China a Cuba sobre o uso da força e a manifestação de solidariedade com o povo cubano, bem como a condenação do ataque a Cuba e o apelo à resolução pacífica por parte do Presidente de Cabo Verde. A comunicação social de Angola e de Moçambique noticiou a reunião do Conselho de Segurança da ONU para abordar o ataque a Cuba e a defesa da soberania cubana por parte do Brasil, Canadá e México numa carta conjunta.",
-     "noticias": 13
-    },
-    "internacionais": {
-     "rotulo": "Internacional",
-     "texto": "A comunicação social internacional noticiou a reforma da organização das Nações Unidas, visando a melhoria da sua eficácia e o reforço do apoio. A União Europeia aplicou legislação contra a desflorestação após um período de resistência. A diplomacia de Angola foi descrita como um equilíbrio estratégico entre Havana e Washington.",
-     "noticias": 3
-    }
-   }
-  },
-  "Presidência": {
-   "noticias": 12,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou, entre outros temas, a saída de uma imigrante de uma casa-abrigo e a sua subsequente vitimização por um motorista de TVDE, a manutenção dos campos provisórios de migrantes em Ceuta até fevereiro, a dependência de Portugal de cuidadoras estrangeiras, a existência de campos de migrantes a funcionar até final de fevereiro, a aceitação de três pedidos de estatuto de apátrida pela AIMA, incluindo o de Pedro Sobchishak, a suspensão do PDM do Crato devido à Barragem do Pisão, e a diminuição de 40 por cento nas travessias de migrantes para o Reino Unido em 2026.",
-     "noticias": 9
-    },
-    "internacionais": {
-     "rotulo": "Internacional",
-     "texto": "A comunicação social internacional noticiou, no contexto da União Europeia, que a Coreia do Sul reconheceu a possibilidade de ciberataques terem exposto registos de imigração de viajantes estrangeiros. Adicionalmente, foi reportada a observação de um bando invulgarmente grande de flamingos em lagos ocidentais, no Uzbequistão. Por fim, foi divulgada informação sobre a morte de mais de 5.700 migrantes ao tentar alcançar Espanha em 2026, segundo dados da organização Caminando Fronteras.",
-     "noticias": 3
-    }
-   }
-  },
-  "Primeiro-Ministro": {
    "noticias": 9,
    "origens": {
     "nacionais": {
      "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou a atribuição do Prémio Laranja Amarga, referente ao ano das tempestades, bem como a divulgação de vulnerabilidades de cibersegurança que evidenciam a exposição de chaves de acesso. Adicionalmente, foram registadas referências a dinâmicas políticas internas, incluindo a coabitação entre Seguro e Montenegro, e a perspetivas sobre a estabilidade política para 2027. Observou-se ainda a crítica de Mariana Leitão a atitudes negacionistas e a análise da mensagem de Natal de Montenegro por parte de forças partidárias.",
-     "noticias": 9
+     "texto": "A comunicação social portuguesa noticiou, em síntese, a receção de 2027 na Praia dos Pescadores, em Albufeira, e a antecipação de incerteza para o setor de turismo, agricultura e pescas em Portugal. O regresso de Portugal ao Conselho de Segurança da ONU incluiu a segurança alimentar como prioridade. O fim do apoio extra de 10 cêntimos por litro no gasóleo agrícola foi noticiado como um aumento de custos incompreensível. Agricultores manifestaram descontentamento face ao fim do apoio adicional ao gasóleo agrícola.",
+     "noticias": 6
     }
    }
   },
-  "Reforma do Estado": {
-   "noticias": 28,
+  "Ambiente e Energia": {
+   "noticias": 22,
    "origens": {
     "nacionais": {
      "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa divulgou informação sobre a evolução da inteligência artificial e os seus impactos nos mercados financeiros e na segurança cibernética. Foram noticiados ciberataques à Google, incluindo um incidente durante o Natal, e a divulgação de código de modelos avançados de IA. Destacam-se desenvolvimentos como a candidatura de Espanha para acolher uma gigafábrica de IA e a apresentação de novas iniciativas tecnológicas por empresas chinesas e europeias. A legislação laboral e a regulação da inteligência artificial são temas abordados em debates sobre os desafios da era digital. A comunicação social portuguesa também informa sobre a crescente ameaça do cibercrime e a necessidade de reforçar a segurança cibernética, incluindo a utilização de inteligência artificial para detetar e responder a ataques.",
-     "noticias": 26
-    }
-   }
-  },
-  "Saúde": {
-   "noticias": 38,
-   "origens": {
-    "nacionais": {
-     "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou, em vários órgãos, a persistência de tempos de espera elevados nas urgências hospitalares, nomeadamente no Amadora-Sintra, onde ultrapassaram as 13 horas para doentes urgentes, e no Barreiro, onde se registaram mais de 12 horas de espera. Foram também reportadas situações de afluência às Urgências do Hospital do Funchal, com ambulâncias retidas, e a necessidade de reorganização do SNS, com avisos sobre o impacto de eventuais fecho de serviços. Adicionalmente, foram noticiados atrasos na construção do novo hospital da Madeira, a previsão de aumento de custos com medicamentos e taxas moderadoras em 2027, e a implementação de novas medidas de atendimento pediátrico em Chaves.",
-     "noticias": 33
+     "texto": "A comunicação social de Portugal noticiou a proibição de importações de gás natural liquefeito da Rússia pela União Europeia, bem como o aumento de preços de pão, eletricidade e portagens previsto para 2027, e a subida de preços da luz pela EDP em fevereiro, após um aumento anterior em janeiro. Foram também reportadas a recusa de uma ligação ilegal de eletricidade que motivou uma tentativa de homicídio em Almada, a dispensa de trabalhadores devido a cortes na energia e o impacto de fatores energéticos no desempenho da bolsa de Lisboa em 2026.",
+     "noticias": 14
     },
     "lusofonas": {
      "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou a garantia de inauguração de uma Sala Materna para apoiar colaboradoras durante o período de amamentação, enquanto a comunicação social de Angola e de Moçambique divulgou a determinação judicial para normalização do fornecimento de água em Taubaté, o registo de um óbito de um cidadão cabo-verdiano-americano detido em Cuba e a implementação de um esquema especial de segurança para Copacabana com 3,5 mil policiais.",
+     "texto": "A comunicação social de Cabo Verde e a de Angola noticiaram, respetivamente, a declaração de situação de emergência em Porto Alegre, decorrente de uma temporal, a potencial privação de água e eletricidade em parte da cidade e a preparação de medidas pelo ONS para o controlo do excedente de energia. Adicionalmente, foi divulgado um anúncio governamental de apoio financeiro para o combate a queimadas no Pará.",
+     "noticias": 7
+    }
+   }
+  },
+  "Cultura, Juventude e Desporto": {
+   "noticias": 56,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa noticiou a receção do ano de 2027 com espetáculos de fogo de artifício e de drones em diversas localidades, incluindo Lisboa, Porto, Madeira, Funchal, Doha, Dubai, Paris, Tailândia, Taiwan e outras cidades, bem como eventos culturais e desportivos previstos para o ano seguinte. Foram registados incidentes na noite de passagem de ano em Albufeira, com dois jovens esfaqueados, e observou-se a atividade de atletas como Vasco Vilaça, com perspetivas para os Jogos Olímpicos de 2028. Relatos de eventos cinematográficos, como a entrevista a Arnaud Desplechin sobre \"Espectadores!\", e iniciativas culturais como a mini maratona de leitura no Museu da Baleia, foram igualmente objeto de cobertura.",
+     "noticias": 41
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social brasileira divulgou informação relativa a iniciativas de promoção do desporto e da atividade física junto de cidadãos com 60 anos ou mais, com planos para 2027 e outros anos subsequentes. A imprensa brasileira noticiou também a divulgação de datas e feriados de janeiro de 2027. Em Angola, a comunicação social noticiou a disputa da 70.ª edição da São Silvestre de Luanda por dez mil atletas. Foram também registadas iniciativas de promoção da cultura e defesa de direitos por comunidades quilombolas no Brasil.",
+     "noticias": 9
+    },
+    "internacionais": {
+     "rotulo": "Internacional",
+     "texto": "A comunicação social internacional noticiou, em diversos países, a realização de espetáculos de fogo de artifício e celebrações de Ano Novo para marcar a entrada de 2027. Em Hong Kong, foi divulgado o maior e mais longo fogo de artifício de sempre, segundo os organizadores, enquanto em Berlim, Paris e Londres foram anunciados eventos com fogo de artifício e festas de rua. Adicionalmente, Sydney, na Austrália, registou um espetáculo de fogos de artifício de Ano Novo, descrito como o maior da sua história. Estes eventos foram amplamente divulgados pela comunicação social internacional.",
+     "noticias": 6
+    }
+   }
+  },
+  "Defesa Nacional": {
+   "noticias": 39,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa noticiou a admissão, por Donald Trump, da possibilidade de novos ataques militares contra Cuba. O Comando ucraniano denunciou violações da trégua, com registos de quatro mil ocorrências, incluindo incidentes durante a trégua de Ano Novo. A Ucrânia acusou a Rússia de assassinato de civis durante um cessar-fogo. A UE iniciou a proibição de importações de gás natural liquefeito proveniente da Rússia. A comunicação social portuguesa referiu a presença militar crescente em Havana, em Cuba. A trégua entre a Rússia e a Ucrânia permanece em vigor.",
+     "noticias": 27
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social de Angola e de Moçambique divulgou desenvolvimentos relacionados com a defesa nacional, incluindo a análise de cenários de segurança para 2027 e a cobertura de eventos de calendário relevantes para o ano indicado. Paralelamente, a imprensa brasileira noticiou a situação geopolítica global, com referências a ações de Cuba e do Irão, bem como a alegações de violação de tréguas por parte da Ucrânia. Estes factos foram registados sem especificação de localizações geográficas que não constassem nos respetivos títulos.",
+     "noticias": 5
+    },
+    "internacionais": {
+     "rotulo": "Internacional",
+     "texto": "A comunicação social internacional noticiou a posse do novo Governo na Guiné-Bissau por parte do Presidente de transição, com promessa de rigor, e a troca de acusações entre Ucrânia e Rússia sobre violações de tréguas de fim de ano e de Ano Novo, incluindo a troca de 700 prisioneiros de guerra. Adicionalmente, foi reportada a vigilância por parte da Marinha portuguesa de 416 navios russos designados como “frota fantasma” durante o ano. Por fim, a comunicação social internacional divulgou a remodelação governamental na Guiné-Bissau, aproximando partidos do poder militar.",
+     "noticias": 7
+    }
+   }
+  },
+  "Economia e Coesão Territorial": {
+   "noticias": 17,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social de Portugal noticiou que Pequim ameaçou retaliar contra os Estados Unidos devido a restrições a veículos ligados à China, bem como que uma megacidade com 450 anos, outrora designada como \"o Dubai de África\", se prepara para abrir-se ao turismo. Adicionalmente, foi referido que o ano em curso deverá assistir à concretização de boas contas na vida das pessoas, com as exportações da Coreia do Sul a atingirem um valor recorde, enquanto o setor de turismo, agricultura e pescas antecipa um ano de incerteza. Por fim, o Ministério da Economia informou que as metas do Portugal 2030 foram superadas no ano em curso.",
+     "noticias": 9
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social de Angola noticiou o regresso do Presidente do Fórum Mundial do Turismo a Angola para dar continuidade aos projetos turísticos, a entrada em vigor do Orçamento Geral com aposta no crescimento económico e no reforço social, e a implementação de medidas fiscais para o setor. Em Cabo Verde, o Expresso das Ilhas informou sobre a retirada da África do Sul e Ruanda do programa de livre comércio, enquanto em Angola, a comunicação social noticiou a anulação automática de dívidas do MEI e o apoio governamental ao combate a queimadas no Pará. Adicionalmente, a comunicação social angolana divulgou iniciativas de partilha de saberes por comunidades quilombolas sobre gestão financeira e defesa de direitos.",
+     "noticias": 6
+    }
+   }
+  },
+  "Educação, Ciência e Inovação": {
+   "noticias": 13,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa divulgou desenvolvimentos em inteligência artificial e educação. Uma ferramenta de IA foi desenvolvida para a deteção de inflamação oculta associada ao risco de ataque cardíaco. Foram noticiados debates sobre o papel das universidades e a sua relevância no crescimento democrático e científico. Adota-se uma proibição de telemóveis nos recreios escolares, alargando-se a sua aplicação até ao 9.º ano de escolaridade.",
+     "noticias": 10
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social de Cabo Verde noticiou planos de educação para adultos com mais de 60 anos, iniciativas de corrida de rua como estímulo para objetivos a longo prazo e a partilha de conhecimentos sobre gestão financeira e defesa de direitos por comunidades quilombolas. Estes desenvolvimentos foram registados no âmbito de programas educativos e de promoção da autonomia financeira, com foco na capacitação intergeracional e na inclusão social.",
+     "noticias": 3
+    }
+   }
+  },
+  "Finanças": {
+   "noticias": 30,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social de Portugal noticiou alterações no regime fiscal e energético. Foram divulgadas informações sobre modificações no IRS para senhorios em 2027 e sobre a subida da taxa de carbono sobre combustíveis. O Governo justificou uma subida extra do ISP com um desconto previsto para 2027, enquanto o PSD e outros partidos criticaram a medida e alegaram que se trata de um truque para aumentar impostos. Foram mencionados ajustes no imposto sobre os produtos petrolíferos com impacto nos preços e nos revendedores. O Orçamento do Estado para 2027 foi publicado e entra em vigor esta sexta-feira.",
+     "noticias": 27
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social de Angola noticiou que o país introduzirá dois novos impostos sobre o rendimento a partir de Janeiro de 2027. Adicionalmente, a comunicação social angolana informou que, a partir desta sexta, as dívidas dos microempreendedores individuais serão perdoadas automaticamente. Não foram noticiados desenvolvimentos em matéria de impostos sobre o rendimento no Brasil na comunicação social consultada.",
+     "noticias": 3
+    }
+   }
+  },
+  "Infraestruturas e Habitação": {
+   "noticias": 43,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa noticiou a continuação da greve de maquinistas da CP, com a supressão de quase 200 comboios até às 16h00 em diversos dias, e a supressão de 199 comboios até às 08h00, com mais de metade do longo curso cancelado. O Governo, através do Primeiro-Ministro, elege a saúde e a habitação como principais testes para 2027, enquanto a comunicação social reflete sobre os desafios previstos para esse ano. Adicionalmente, noticiam-se medidas para a identificação de imóveis na Madeira para a criação de habitação, e a ocorrência de incêndios em habitações em Odivelas e Caneças, com pessoas desalojadas.",
+     "noticias": 42
+    }
+   }
+  },
+  "Justiça": {
+   "noticias": 16,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa noticiou a detenção em Almada de três indivíduos por tentativa de homicídio, após recusa de ligação ilegal de eletricidade, e a aplicação de medidas de coação. O Banco Central são-tomense informou sobre o encerramento de atividades financeiras sem licença e a previsão de pena de prisão efetiva. Adicionalmente, foi divulgada a condenação a dez anos de prisão de um antigo Presidente do Panamá por branqueamento de capitais, e a entrada em vigor do Orçamento do Estado para 2027.",
+     "noticias": 10
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social de Cabo Verde noticiou o calendário de datas e feriados de janeiro de 2027. A comunicação social de Angola e de Moçambique divulgou a retirada da África do Sul e Ruanda do programa de livre comércio por decisão de Trump. A comunicação social de Cabo Verde informou sobre a ampliação do prazo para a exigência de biometria nos benefícios sociais. A comunicação social de Angola e de Moçambique reportou a alteração da detenção de um líder opositor para prisão domiciliária em Cuba, após ataques dos Estados Unidos. O Ministério Público do Rio de Janeiro solicitou o bloqueio de 10 mil milhões de reais da Light.",
      "noticias": 5
     }
    }
   },
-  "Trabalho, Solidariedade e Segurança Social": {
-   "noticias": 80,
+  "Negócios Estrangeiros": {
+   "noticias": 22,
    "origens": {
     "nacionais": {
      "rotulo": "Portugal",
-     "texto": "A comunicação social portuguesa noticiou a atribuição de prémios no valor de 3,5 milhões de euros pela Segurança Social no âmbito de uma iniciativa de combate a dívidas, a previsão de impacto da inteligência artificial em 2027 com recurso a chatbots, perturbações nos transportes públicos devido a greves de maquinistas e motoristas, incluindo a greve de cinco dias da easyJet que motivou o cancelamento de 280 voos, e a manutenção de recolha de lixo condicionada em Lisboa com adesão de trabalhadores da higiene urbana. Adicionalmente, foram reportadas medidas governamentais para garantir emprego a pessoas em situação de sem-abrigo ou beneficiárias de RSI, a preparação do sistema de pensões para 2027 e a previsão de alterações no IRS e no salário mínimo.",
-     "noticias": 69
+     "texto": "A comunicação social portuguesa noticiou o regresso de Portugal ao Conselho de Segurança da ONU, com a segurança alimentar definida como prioridade, bem como a manifestação de apreço pelo legado de António Guterres nas Nações Unidas por parte de Montenegro e de outros responsáveis políticos. Adicionalmente, foi noticiado que a União Europeia iniciou a proibição de importações de gás natural liquefeito da Rússia, e que a China reduziu para metade as tarifas sobre o azeite europeu. A comunicação social também registou que a Lituânia assumiu a presidência rotativa da União Europeia.",
+     "noticias": 18
     },
     "lusofonas": {
      "rotulo": "Lusofonia",
-     "texto": "A comunicação social de Cabo Verde noticiou o crescimento do Produto Interno Bruto em 2,6%, em termos reais, no terceiro trimestre de 2026. A comunicação social angolana divulgou que Moçambique prevê taxas por uso irregular de hospitais públicos. A comunicação social de Angola e de Moçambique informou sobre a queda da taxa de desemprego para 5%, menor taxa desde 2012, no trimestre encerrado em novembro. A comunicação social de Cabo Verde registou a edição 1309.",
-     "noticias": 9
+     "texto": "A comunicação social de Cabo Verde noticiou que o Presidente da República dirigiu-se à nação na mensagem de Ano Novo, reiterando o apelo ao diálogo, à tolerância e à cooperação. Em paralelo, a comunicação social angolana e a brasileira divulgaram informações sobre eleições de 2027, com particular destaque para a avaliação do avanço da ultradireita na Europa e a continuidade do governo de Santiago Peña.",
+     "noticias": 4
+    }
+   }
+  },
+  "Presidência": {
+   "noticias": 9,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa divulgou a entrada em vigor, hoje, de um novo regulamento da nacionalidade, que introduz requisitos acrescidos para a obtenção da nacionalidade portuguesa. O Jornal Económico registou uma questão do Livre ao Governo sobre atrasos na emissão de autorizações de residência para pessoas apátridas, enquanto o Nascer do SOL e a Executive Digest reportaram o impacto das novas regras para estrangeiros. A RTP Notícias também noticiou a implementação do novo regulamento da nacionalidade.",
+     "noticias": 4
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social de Cabo Verde noticiou o desaparecimento de aproximadamente 90 pessoas por semana em travessias marítimas perigosas. A comunicação social de Angola e de Moçambique divulgou a ampliação do prazo para a exigência de biometria em benefícios sociais. A comunicação social de Portugal noticiou o calendário de datas, fatos e feriados de janeiro de 2027. O jornal Folha de S.Paulo, de âmbito mundial, divulgou que o Uruguai oferece um caminho para residência a migrantes, enquanto países vizinhos endurecem as suas fronteiras.",
+     "noticias": 4
+    }
+   }
+  },
+  "Primeiro-Ministro": {
+   "noticias": 23,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa noticiou que o Primeiro-Ministro, Luís Montenegro, expressou o desejo de não ter eleições em 2027, reiterando a intenção de governar sem convocação eleitoral até ao final da legislatura. Adicionalmente, indicou que a saúde e a habitação constituirão os principais testes do Governo nesse horizonte temporal. O líder político destacou também o legado de António Guterres nas Nações Unidas, referindo-o como uma referência no serviço prestado à comunidade internacional.",
+     "noticias": 23
+    }
+   }
+  },
+  "Reforma do Estado": {
+   "noticias": 14,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa divulgou desenvolvimentos relacionados com a Inteligência Artificial, nomeadamente a investigação do MIT sobre a cognição de objetos domésticos, a divulgação por parte do Irão de um vídeo com IA que ameaça o Presidente dos Estados Unidos e a apresentação de uma nova ferramenta de IA para a prevenção de ataques cardíacos. Adicionalmente, foram noticiadas declarações de responsáveis chineses sobre a necessidade de garantir que a Inteligência Artificial não escape ao controlo humano nem manipule pessoas, bem como perspetivas sobre os riscos e oportunidades do ano 2027 no domínio da IA.",
+     "noticias": 10
+    }
+   }
+  },
+  "Saúde": {
+   "noticias": 35,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa noticiou, em múltiplos órgãos de informação, a existência de um aumento da atividade de urgências hospitalares, nomeadamente nos serviços de obstetrícia, devido à gripe e à Covid-19, e a persistência de dificuldades de recursos humanos, com alertas sobre a insuficiência de anestesistas e enfermeiros em vários hospitais do país. Foram também reportadas melhorias em alguns serviços de urgência obstétrica, nomeadamente no Hospital Garcia de Orta e no Hospital da Feira, sendo que este último anunciou a atribuição de um passe vitalício para o parque temático de Natal a 150 recém-nascidos. A discussão sobre a centralização das urgências obstétricas e a rede de urgências hospitalares em geral, com perspetivas de alterações em 2027, foi reiteradamente abordada. Adicionalmente, foram registados avisos sobre a suspensão da venda de um fármaco para a tensão arterial alta e sobre tempos de espera prolongados nas urgências de alguns hospitais.",
+     "noticias": 28
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social de Cabo Verde noticiou o primeiro nascimento registado em 2027 no Hospital da Universidade de Cabo Verde. Jornal de Angola referiu que a Ministra da Saúde, Silvia Lutucuta, constatou o funcionamento dos hospitais de Luanda no primeiro dia do ano. A comunicação social brasileira reportou a declaração de situação de emergência em Porto Alegre devido a uma temporal, a ocorrência de corridas de rua como parte das celebrações de fim de ano e a previsão de maior precipitação no Sul do país até 4 de janeiro.",
+     "noticias": 7
+    }
+   }
+  },
+  "Trabalho, Solidariedade e Segurança Social": {
+   "noticias": 54,
+   "origens": {
+    "nacionais": {
+     "rotulo": "Portugal",
+     "texto": "A comunicação social portuguesa noticiou, na presente semana, a ocorrência de greves de maquinistas da CP e da Metro Sul do Tejo, com supressão de comboios em diferentes horários e dias, e a greve na higiene urbana em Lisboa, resultando em acumulação de lixo em algumas zonas da cidade. O sindicato da Metro Sul do Tejo reportou uma adesão de 100% e a ausência de circulação até às 08h00 de sexta-feira. Foram contabilizadas a supressão de quase 200 comboios até às 16:00 e, em alguns balanços, mais de 199 até ao final do dia. A comunicação social registou ainda balanços positivos de greves na higiene urbana em Lisboa e na Câmara de Lisboa, com sindicatos a considerarem a ação produtiva.",
+     "noticias": 51
+    },
+    "lusofonas": {
+     "rotulo": "Lusofonia",
+     "texto": "A comunicação social de Cabo Verde noticiou a prorrogação do prazo para a exigência de biometria nos benefícios sociais, conforme noticiado pela Agência Brasil. O Presidente da República de Cabo Verde reiterou, na mensagem de Ano Novo, a defesa do diálogo, da tolerância e da cooperação.",
+     "noticias": 3
     }
    }
   }
