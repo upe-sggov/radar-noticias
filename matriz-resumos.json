@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-02 02:50",
+ "gerado": "2027-01-02 13:53",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -1168,12 +1168,6 @@
    "pct": 75,
    "lado": "negativas"
   },
-  "2027-01-01|Ambiente e Energia|+": {
-   "texto": "Em 2026, Portugal registou um novo recorde de consumo de eletricidade, conforme confirmado pela REN (Redes Energéticas Nacionais) e noticiado por diversos órgãos de comunicação social. Este aumento do consumo reflete a procura crescente por energia, impulsionada, em parte, pela transição energética e pela atividade económica. Paralelamente, a União Europeia iniciou a proibição de importações de gás natural liquefeito proveniente da Rússia, medida que contribui para a diversificação das fontes de abastecimento energético do país. O tema dominante é, portanto, a procura energética e a resposta estratégica da UE face à dependência de combustíveis fósseis.",
-   "n": 7,
-   "pct": 56,
-   "lado": "positivas"
-  },
   "2027-01-01|Justiça": {
    "texto": "No dia 1 de janeiro de 2027, verificaram-se múltiplos acontecimentos na área da justiça. O Tribunal de S. João Novo, em Lisboa, esteve envolvido num processo judicial. Em Almada, três homens foram detidos e colocados em prisão preventiva após terem esfaqueado um indivíduo que recusou uma ligação ilegal de eletricidade. Adicionalmente, o Tribunal de Matosinhos também esteve ativo nesse dia, embora não se especifique o caso concreto. Não obstante, o caso mais notório foi o da rejeição, por parte do Supremo Tribunal da Califórnia, de uma comutação de centenas de penas de morte.",
    "n": 6,
@@ -1181,10 +1175,28 @@
    "lado": "negativas"
   },
   "2027-01-01|Trabalho, Solidariedade e Segurança Social": {
-   "texto": "No dia 1 de janeiro de 2027, uma greve de maquinistas na CP resultou na supressão de 156 comboios entre as 00:00 e as 16:00, afetando sobretudo serviços de longo curso e regionais. Paralelamente, o Sindicato dos Oficiais de Justiça anunciou uma greve nacional para 29 de janeiro e 1 de fevereiro, e o Sindicato dos Funcionários Judiciais também declarou greve, impactando o funcionamento dos tribunais. Adicionalmente, uma greve de 100% dos trabalhadores do Metro do Porto prolongou-se pelo segundo dia consecutivo, com constrangimentos na circulação. O tema dominante é a ocorrência de greves e perturbações nos serviços de transporte público e na área da justiça.",
-   "n": 56,
-   "pct": 81,
+   "texto": "No dia 1 de janeiro de 2027, verificou-se uma greve de maquinistas na CP que resultou na supressão de 156 comboios entre as 00:00 e as 16:00, afetando sobretudo longos cursos e comboios regionais. Adicionalmente, a greve estendeu-se ao Metro do Porto, com adesão total dos trabalhadores pelo segundo dia consecutivo, impactando a circulação urbana. Paralelamente, o Sindicato dos Oficiais de Justiça anunciou uma greve nacional para 29 de janeiro e 1 de fevereiro, e outros sindicatos, incluindo o da higiene urbana em Lisboa, registaram paralisações que contribuíram para constrangimentos nos serviços públicos. O tema dominante foi, assim, uma onda de greves e paralisações em diversos setores da administração pública e transportes.",
+   "n": 58,
+   "pct": 79,
    "lado": "negativas"
+  },
+  "2027-01-02|Trabalho, Solidariedade e Segurança Social": {
+   "texto": "No dia 2 de janeiro de 2027, verificou-se uma greve na recolha de resíduos em Lisboa, com adesão superior a 90% dos motoristas e cerca de 70% dos cantoneiros, conforme noticiado por diversos órgãos de comunicação social. Paralelamente, foi reportada uma subida generalizada de salários e pensões para os trabalhadores da Administração Pública, num contexto de aumento do custo de vida, nomeadamente nos preços da eletricidade e das rendas. Adicionalmente, os funcionários judiciais programaram uma greve para o dia 2 de janeiro, embora não tenha ocorrido nesse dia específico. O tema dominante da cobertura mediática foi, portanto, a contestação laboral no setor da administração pública e serviços essenciais.",
+   "n": 9,
+   "pct": 82,
+   "lado": "negativas"
+  },
+  "2027-01-02|Defesa Nacional": {
+   "texto": "No dia 2 de janeiro de 2027, registou-se uma operação militar de grande escala conduzida pelos Estados Unidos e Israel contra o Irão, conforme noticiado pela RTP Notícias e CNN Portugal, visando capacidades nucleares e militares de Teerão. Paralelamente, Moscovo derrubou 91 drones ucranianos após uma trégua de 48 horas pelo Ano Novo, conforme reportado por diversas agências de notícias. Adicionalmente, a Rússia e a Ucrânia interromperam as tréguas de Ano Novo, com a continuação de ataques e contra-ataques, conforme indicado por múltiplas fontes noticiosas. O tema dominante foi a escalada de conflitos militares no Médio Oriente, envolvendo Irão, Israel e Rússia, com implicações para a segurança regional e global.",
+   "n": 22,
+   "pct": 76,
+   "lado": "negativas"
+  },
+  "2027-01-01|Ambiente e Energia|+": {
+   "texto": "Em 2026, Portugal registou um consumo recorde de eletricidade, conforme confirmado por múltiplos operadores e meios de comunicação social, incluindo a REN. Paralelamente, a União Europeia iniciou um processo de proibição de importações de gás natural liquefeito proveniente da Rússia, refletindo uma alteração estratégica na matriz energética. Estes eventos, embora distintos, estão inseridos no tema dominante da transição energética e da segurança de abastecimento. Não foram reportados acordos ou medidas específicas de política energética interna para além da confirmação do consumo elevado.",
+   "n": 7,
+   "pct": 53,
+   "lado": "positivas"
   }
  }
 }
