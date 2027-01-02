@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-02 13:53",
+ "gerado": "2027-01-02 19:38",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -1174,29 +1174,23 @@
    "pct": 75,
    "lado": "negativas"
   },
-  "2027-01-01|Trabalho, Solidariedade e Segurança Social": {
-   "texto": "No dia 1 de janeiro de 2027, verificou-se uma greve de maquinistas na CP que resultou na supressão de 156 comboios entre as 00:00 e as 16:00, afetando sobretudo longos cursos e comboios regionais. Adicionalmente, a greve estendeu-se ao Metro do Porto, com adesão total dos trabalhadores pelo segundo dia consecutivo, impactando a circulação urbana. Paralelamente, o Sindicato dos Oficiais de Justiça anunciou uma greve nacional para 29 de janeiro e 1 de fevereiro, e outros sindicatos, incluindo o da higiene urbana em Lisboa, registaram paralisações que contribuíram para constrangimentos nos serviços públicos. O tema dominante foi, assim, uma onda de greves e paralisações em diversos setores da administração pública e transportes.",
-   "n": 58,
-   "pct": 79,
-   "lado": "negativas"
-  },
-  "2027-01-02|Trabalho, Solidariedade e Segurança Social": {
-   "texto": "No dia 2 de janeiro de 2027, verificou-se uma greve na recolha de resíduos em Lisboa, com adesão superior a 90% dos motoristas e cerca de 70% dos cantoneiros, conforme noticiado por diversos órgãos de comunicação social. Paralelamente, foi reportada uma subida generalizada de salários e pensões para os trabalhadores da Administração Pública, num contexto de aumento do custo de vida, nomeadamente nos preços da eletricidade e das rendas. Adicionalmente, os funcionários judiciais programaram uma greve para o dia 2 de janeiro, embora não tenha ocorrido nesse dia específico. O tema dominante da cobertura mediática foi, portanto, a contestação laboral no setor da administração pública e serviços essenciais.",
-   "n": 9,
-   "pct": 82,
-   "lado": "negativas"
-  },
-  "2027-01-02|Defesa Nacional": {
-   "texto": "No dia 2 de janeiro de 2027, registou-se uma operação militar de grande escala conduzida pelos Estados Unidos e Israel contra o Irão, conforme noticiado pela RTP Notícias e CNN Portugal, visando capacidades nucleares e militares de Teerão. Paralelamente, Moscovo derrubou 91 drones ucranianos após uma trégua de 48 horas pelo Ano Novo, conforme reportado por diversas agências de notícias. Adicionalmente, a Rússia e a Ucrânia interromperam as tréguas de Ano Novo, com a continuação de ataques e contra-ataques, conforme indicado por múltiplas fontes noticiosas. O tema dominante foi a escalada de conflitos militares no Médio Oriente, envolvendo Irão, Israel e Rússia, com implicações para a segurança regional e global.",
-   "n": 22,
-   "pct": 76,
-   "lado": "negativas"
-  },
   "2027-01-01|Ambiente e Energia|+": {
    "texto": "Em 2026, Portugal registou um consumo recorde de eletricidade, conforme confirmado por múltiplos operadores e meios de comunicação social, incluindo a REN. Paralelamente, a União Europeia iniciou um processo de proibição de importações de gás natural liquefeito proveniente da Rússia, refletindo uma alteração estratégica na matriz energética. Estes eventos, embora distintos, estão inseridos no tema dominante da transição energética e da segurança de abastecimento. Não foram reportados acordos ou medidas específicas de política energética interna para além da confirmação do consumo elevado.",
    "n": 7,
    "pct": 53,
    "lado": "positivas"
+  },
+  "2027-01-01|Trabalho, Solidariedade e Segurança Social": {
+   "texto": "No dia 1 de janeiro de 2027, verificou-se uma greve de maquinistas na CP que resultou na supressão de 156 comboios entre as 00:00 e as 16:00, com impacto significativo nos serviços de longo curso e regionais. Adicionalmente, a greve estendeu-se ao Metro do Porto, registando 100% de adesão durante dois dias consecutivos, e afetou também os transportes públicos em Lisboa, com paralisações na recolha de lixo em algumas zonas. Observou-se ainda uma greve nacional de funcionários judiciais, com início previsto para 29 de janeiro e 1 de fevereiro, e greves parciais no âmbito da administração pública, nomeadamente na higiene urbana de Lisboa. O tema dominante foi, portanto, uma série de greves e paralisações que afetaram diversos serviços públicos, nomeadamente nos transportes e na justiça.",
+   "n": 59,
+   "pct": 80,
+   "lado": "negativas"
+  },
+  "2027-01-02|Defesa Nacional": {
+   "texto": "No dia 2 de janeiro de 2027, os meios de comunicação social noticiaram uma série de eventos relacionados com uma intervenção militar dos Estados Unidos contra o Irão. A operação, que incluiu ataques aéreos a capacidades militares e nucleares de Teerão, foi confirmada por fontes governamentais americanas e israelitas, e motivada pela alegada aceleração das capacidades nucleares iranianas. A cobertura mediática evidenciou também reações políticas e diplomáticas, com partidos políticos portugueses a condenar a ação e a apelar à retoma da diplomacia, e outros a expressar preocupações com os efeitos da escalada militar. Um tema dominante foi a discussão sobre a legalidade e as implicações geopolíticas da operação, com análises sobre a sua dimensão e potencial prolongamento.",
+   "n": 44,
+   "pct": 81,
+   "lado": "negativas"
   }
  }
 }
