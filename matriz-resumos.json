@@ -1,5 +1,5 @@
 {
- "gerado": "2027-01-01 22:31",
+ "gerado": "2027-01-02 02:50",
  "modelo": "amalia-llm/AMALIA-9B-0626-DPO",
  "limiar": 75,
  "limiar_positivo": 50,
@@ -1168,17 +1168,23 @@
    "pct": 75,
    "lado": "negativas"
   },
-  "2027-01-01|Trabalho, Solidariedade e Segurança Social": {
-   "texto": "No dia 1 de janeiro de 2027, verificou-se uma greve de maquinistas na CP que resultou na supressão de 156 a 139 comboios, abrangendo sobretudo serviços de longo curso e regionais, entre as 00:00 e as 16:00. Paralelamente, o Metro do Porto registou uma adesão de 100% dos trabalhadores, prolongando a supressão total de serviços pelo segundo dia consecutivo. Adicionalmente, foram noticiadas greves de funcionários judiciais e de higiene urbana em Lisboa, com impacto na prestação de serviços públicos. O tema dominante foi, assim, a ocorrência de greves em diversos setores da administração pública e transportes.",
-   "n": 54,
-   "pct": 80,
-   "lado": "negativas"
-  },
   "2027-01-01|Ambiente e Energia|+": {
    "texto": "Em 2026, Portugal registou um novo recorde de consumo de eletricidade, conforme confirmado pela REN (Redes Energéticas Nacionais) e noticiado por diversos órgãos de comunicação social. Este aumento do consumo reflete a procura crescente por energia, impulsionada, em parte, pela transição energética e pela atividade económica. Paralelamente, a União Europeia iniciou a proibição de importações de gás natural liquefeito proveniente da Rússia, medida que contribui para a diversificação das fontes de abastecimento energético do país. O tema dominante é, portanto, a procura energética e a resposta estratégica da UE face à dependência de combustíveis fósseis.",
    "n": 7,
    "pct": 56,
    "lado": "positivas"
+  },
+  "2027-01-01|Justiça": {
+   "texto": "No dia 1 de janeiro de 2027, verificaram-se múltiplos acontecimentos na área da justiça. O Tribunal de S. João Novo, em Lisboa, esteve envolvido num processo judicial. Em Almada, três homens foram detidos e colocados em prisão preventiva após terem esfaqueado um indivíduo que recusou uma ligação ilegal de eletricidade. Adicionalmente, o Tribunal de Matosinhos também esteve ativo nesse dia, embora não se especifique o caso concreto. Não obstante, o caso mais notório foi o da rejeição, por parte do Supremo Tribunal da Califórnia, de uma comutação de centenas de penas de morte.",
+   "n": 6,
+   "pct": 75,
+   "lado": "negativas"
+  },
+  "2027-01-01|Trabalho, Solidariedade e Segurança Social": {
+   "texto": "No dia 1 de janeiro de 2027, uma greve de maquinistas na CP resultou na supressão de 156 comboios entre as 00:00 e as 16:00, afetando sobretudo serviços de longo curso e regionais. Paralelamente, o Sindicato dos Oficiais de Justiça anunciou uma greve nacional para 29 de janeiro e 1 de fevereiro, e o Sindicato dos Funcionários Judiciais também declarou greve, impactando o funcionamento dos tribunais. Adicionalmente, uma greve de 100% dos trabalhadores do Metro do Porto prolongou-se pelo segundo dia consecutivo, com constrangimentos na circulação. O tema dominante é a ocorrência de greves e perturbações nos serviços de transporte público e na área da justiça.",
+   "n": 56,
+   "pct": 81,
+   "lado": "negativas"
   }
  }
 }
